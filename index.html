@@ -1,0 +1,2352 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-i18n="meta.title">Kazakh Compass | Private, all-inclusive tours from Almaty, Kazakhstan</title>
+<meta name="description" content="Private, owner-led tours from Almaty: Charyn Canyon, Kolsai and Kaindy lakes, Big Almaty Lake and a night in a yurt. No strangers in your group. Transport, accommodation and meals included." data-i18n-attr="content:meta.desc">
+<meta name="theme-color" content="#173A2E">
+
+<!-- Open Graph / social sharing.
+     PLACEHOLDER: once the site has a domain, add <meta property="og:url"> and make og:image an absolute URL
+     (for example https://your-domain/assets/social/og-image.jpg). -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kazakh Compass">
+<meta property="og:title" content="Kazakh Compass | Private, all-inclusive tours from Almaty" data-i18n-attr="content:meta.ogTitle">
+<meta property="og:description" content="Private tours to canyons, mountain lakes and a night in a yurt with a local guide. Transport, accommodation and meals included." data-i18n-attr="content:meta.ogDesc">
+<meta property="og:image" content="assets/social/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_GB">
+<meta property="og:locale:alternate" content="ru_RU">
+<meta name="twitter:card" content="summary_large_image">
+
+<!-- Icons from the Kazakh Compass logo pack ("Peak needle"). -->
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
+
+<!-- Optional Google Fonts (both have Cyrillic). If they don't load, system fonts take over. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400..600&family=Unbounded:wght@400..700&display=swap">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TravelAgency",
+  "name": "Kazakh Compass",
+  "description": "Private, owner-led, all-inclusive tours from Almaty to every corner of Kazakhstan.",
+  "areaServed": "Kazakhstan",
+  "address": { "@type": "PostalAddress", "addressLocality": "Almaty", "addressCountry": "KZ" },
+  "telephone": "+7 705 805 4367",
+  "founder": { "@type": "Person", "name": "Serzhan" },
+  "sameAs": ["https://www.instagram.com/kazakh.compass/", "https://www.tiktok.com/@kazakh.compass"]
+}
+</script>
+<script>document.documentElement.classList.replace('no-js', 'js');</script>
+
+<style>
+/* =========================================================
+   Design tokens
+   ========================================================= */
+:root {
+  --sand: #F6EFE3;
+  --sand-2: #EEE3CF;
+  --paper: #FFFBF4;
+  --forest: #173A2E;
+  --forest-2: #0F271E;
+  --pine: #2E5E4E;
+  --sage: #A9C1A0;
+  --sage-l: #E3EBDC;
+  --sky: #8EC3E6;
+  --sky-l: #DDEEF8;
+  --sky-d: #1F5F86;
+  --gold: #E8B44A;
+  --gold-l: #F7E4B4;
+  --clay: #B85A33;
+  --clay-d: #9C4724;
+  --clay-l: #F4DCCB;
+  --ink: #1E2B25;
+  --muted: #4D5C54;
+  --on-dark: #F6EFE3;
+  --on-dark-muted: #C8D3C6;
+  --line: rgba(23, 58, 46, .14);
+  --line-dark: rgba(246, 239, 227, .18);
+
+  --f-display: "Unbounded", "Trebuchet MS", "Segoe UI", system-ui, sans-serif;
+  --f-body: "Literata", Georgia, Cambria, "Times New Roman", serif;
+
+  --r-l: 28px;
+  --r: 18px;
+  --r-s: 10px;
+  --shadow: 0 1px 2px rgba(23, 58, 46, .06), 0 18px 40px -26px rgba(23, 58, 46, .45);
+  --shadow-hover: 0 2px 4px rgba(23, 58, 46, .07), 0 26px 50px -24px rgba(23, 58, 46, .5);
+
+  --wrap: 1200px;
+  --gutter: clamp(20px, 5vw, 40px);
+  --section: clamp(72px, 10vw, 128px);
+  --header-h: 68px;
+  --focus: var(--forest);
+}
+
+/* =========================================================
+   Base
+   ========================================================= */
+*, *::before, *::after { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: calc(var(--header-h) + 16px); }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+body {
+  margin: 0;
+  background: var(--sand);
+  color: var(--ink);
+  font-family: var(--f-body);
+  font-size: 1.0625rem;
+  line-height: 1.65;
+  font-optical-sizing: auto;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+img, video, svg { display: block; max-width: 100%; }
+img, video { height: auto; }
+a { color: inherit; }
+p { margin: 0 0 1em; }
+h1, h2, h3 {
+  font-family: var(--f-display);
+  font-weight: 600;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  margin: 0 0 .6em;
+  text-wrap: balance;
+  overflow-wrap: break-word;
+  hyphens: manual;
+}
+h2 { font-size: clamp(1.6rem, 1.1rem + 2.2vw, 2.6rem); }
+h3 { font-size: clamp(1.08rem, 1rem + .35vw, 1.28rem); letter-spacing: -0.01em; }
+ul, ol { margin: 0; padding: 0; }
+button { font: inherit; color: inherit; }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; border-radius: 4px; }
+.dark :focus-visible, .hero :focus-visible, .site-footer :focus-visible { --focus: var(--gold); }
+
+.sr-only {
+  position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
+.skip-link {
+  position: absolute; left: 12px; top: -60px; z-index: 100;
+  background: var(--forest); color: var(--on-dark); padding: 10px 16px; border-radius: var(--r-s);
+  font-family: var(--f-display); font-size: .85rem; text-decoration: none;
+}
+.skip-link:focus { top: 12px; }
+
+.wrap { width: 100%; max-width: calc(var(--wrap) + var(--gutter) * 2); margin-inline: auto; padding-inline: var(--gutter); }
+.section { padding-block: var(--section); }
+.section--tint { background: var(--sand-2); }
+.dark { background: var(--forest); color: var(--on-dark); }
+.dark p { color: var(--on-dark-muted); }
+
+.section-head { max-width: 46rem; margin-bottom: clamp(36px, 5vw, 56px); }
+.section-head p { color: var(--muted); font-size: 1.1rem; margin: 0; }
+.dark .section-head p { color: var(--on-dark-muted); }
+
+.icon { width: 1.25em; height: 1.25em; flex: none; }
+
+/* Buttons */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: .55em;
+  min-height: 48px; padding: .8em 1.35em;
+  border-radius: 999px; border: 2px solid transparent;
+  font-family: var(--f-display); font-weight: 500; font-size: .92rem; letter-spacing: 0;
+  line-height: 1.2; text-decoration: none; cursor: pointer; text-align: center;
+  transition: transform .2s ease, background-color .2s ease, box-shadow .2s ease, border-color .2s ease;
+}
+.btn:hover { transform: translateY(-2px); }
+.btn-primary { background: var(--gold); color: var(--forest); box-shadow: 0 10px 24px -14px rgba(0, 0, 0, .55); }
+.btn-primary:hover { background: #EEC05F; }
+.btn-ghost { border-color: rgba(255, 255, 255, .75); color: #fff; background: rgba(255, 255, 255, .06); }
+.btn-ghost:hover { background: rgba(255, 255, 255, .16); }
+.btn-forest { background: var(--forest); color: var(--on-dark); }
+.btn-forest:hover { background: var(--pine); }
+.btn-outline { border-color: var(--forest); color: var(--forest); background: transparent; }
+.btn-outline:hover { background: var(--forest); color: var(--on-dark); }
+.btn-sm { min-height: 42px; padding: .55em 1em; font-size: .82rem; }
+.text-link {
+  font-family: var(--f-display); font-size: .85rem; font-weight: 500; color: var(--forest);
+  text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: .3em;
+}
+.text-link:hover { color: var(--clay-d); }
+
+/* =========================================================
+   Header
+   ========================================================= */
+.site-header {
+  position: sticky; top: 0; z-index: 50;
+  background: rgba(246, 239, 227, .92);
+  -webkit-backdrop-filter: saturate(1.4) blur(12px);
+  backdrop-filter: saturate(1.4) blur(12px);
+  border-bottom: 1px solid transparent;
+  transition: border-color .25s ease, box-shadow .25s ease;
+}
+.site-header.is-scrolled { border-bottom-color: var(--line); box-shadow: 0 8px 24px -20px rgba(23, 58, 46, .5); }
+.header-inner { display: flex; align-items: center; gap: 16px; min-height: var(--header-h); }
+.brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; color: var(--forest); flex: none; }
+.brand-mark { width: 40px; height: 40px; object-fit: contain; }
+.brand-name { font-family: var(--f-display); font-weight: 600; font-size: .8rem; line-height: 1.08; letter-spacing: .01em; }
+
+.site-nav { margin-left: auto; }
+.site-nav ul { list-style: none; display: flex; gap: 2px; }
+.site-nav a {
+  display: block; padding: 10px 12px; border-radius: 999px;
+  font-family: var(--f-display); font-size: .8rem; font-weight: 500; text-decoration: none; color: var(--forest);
+  transition: background-color .2s ease;
+}
+.site-nav a:hover { background: rgba(23, 58, 46, .07); }
+.site-nav a[aria-current="true"] { background: var(--sage-l); }
+
+.header-actions { display: flex; align-items: center; gap: 8px; margin-left: 12px; }
+.lang-switch { display: inline-flex; padding: 3px; border-radius: 999px; background: rgba(23, 58, 46, .07); }
+.lang-switch button {
+  min-width: 40px; min-height: 36px; padding: 0 10px; border: 0; border-radius: 999px; background: transparent;
+  font-family: var(--f-display); font-size: .74rem; font-weight: 600; color: var(--forest); cursor: pointer;
+}
+.lang-switch button[aria-pressed="true"] { background: var(--forest); color: var(--on-dark); }
+.btn-wa { background: var(--pine); color: #fff; }
+.btn-wa:hover { background: var(--forest); }
+.nav-toggle {
+  display: none; width: 44px; height: 44px; border-radius: 12px; border: 1px solid var(--line);
+  background: var(--paper); color: var(--forest); align-items: center; justify-content: center; cursor: pointer;
+}
+.nav-toggle .icon { width: 22px; height: 22px; }
+.nav-toggle .i-close { display: none; }
+.nav-open .nav-toggle .i-menu { display: none; }
+.nav-open .nav-toggle .i-close { display: block; }
+
+@media (max-width: 1099px) {
+  .nav-toggle { display: inline-flex; }
+  .header-actions { margin-left: auto; }
+  .site-nav { position: absolute; left: 0; right: 0; top: 100%; margin: 0; }
+  .js .site-nav { display: none; }
+  .js .nav-open .site-nav { display: block; }
+  .site-nav ul {
+    flex-direction: column; gap: 0; padding: 8px var(--gutter) 20px;
+    background: var(--sand); border-bottom: 1px solid var(--line);
+    box-shadow: 0 24px 40px -28px rgba(23, 58, 46, .6);
+  }
+  .site-nav a { padding: 14px 4px; font-size: 1.05rem; border-radius: 0; border-bottom: 1px solid var(--line); }
+  .site-nav li:last-child a { border-bottom: 0; }
+  .site-nav a[aria-current="true"] { background: none; color: var(--clay-d); }
+  .no-js .site-nav { position: static; }
+}
+@media (max-width: 599px) {
+  .btn-wa { width: 44px; min-height: 44px; padding: 0; }
+  .btn-wa .wa-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .header-inner { gap: 8px; }
+  .header-actions { gap: 6px; }
+}
+
+/* =========================================================
+   Hero
+   ========================================================= */
+.hero {
+  position: relative; isolation: isolate; overflow: hidden;
+  min-height: clamp(560px, calc(92svh - var(--header-h)), 900px);
+  display: flex; align-items: flex-end;
+  color: #fff;
+  /* Fallback if the hero photo is missing */
+  background:
+    linear-gradient(180deg, #9CCBEA 0%, #CFE5F1 32%, #A9C1A0 52%, #2E5E4E 72%, #173A2E 100%);
+}
+.hero-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%; z-index: -2; }
+.hero-scrim {
+  position: absolute; inset: 0; z-index: -1;
+  background: linear-gradient(0deg, rgba(10, 32, 24, .86) 0%, rgba(10, 32, 24, .55) 38%, rgba(10, 32, 24, .08) 70%, rgba(10, 32, 24, 0) 100%);
+}
+.hero-content { padding-block: clamp(48px, 8vw, 88px) clamp(40px, 7vw, 80px); }
+.hero h1 {
+  font-size: clamp(2.2rem, 1rem + 4.9vw, 4.6rem);
+  font-weight: 600; line-height: 1.04; letter-spacing: -0.03em;
+  max-width: 15ch; margin-bottom: .4em;
+  text-shadow: 0 2px 24px rgba(0, 0, 0, .25);
+}
+:lang(ru) .hero h1 { max-width: 16ch; }
+.hero-sub { font-size: clamp(1.08rem, 1rem + .4vw, 1.3rem); max-width: 38rem; color: rgba(255, 255, 255, .92); margin-bottom: 1.6em; }
+.hero-ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 22px; }
+.hero-note { display: flex; align-items: flex-start; gap: .5em; margin: 0; font-size: .98rem; color: rgba(255, 255, 255, .9); }
+.hero-note .icon { color: var(--gold); margin-top: .2em; }
+.hero-note + .hero-note { margin-top: .45em; }
+
+/* =========================================================
+   About
+   ========================================================= */
+.about-grid { display: grid; gap: clamp(32px, 5vw, 64px); align-items: start; }
+.about-story p { max-width: 38rem; }
+.about-story p:first-of-type { font-size: 1.2rem; line-height: 1.6; }
+.about-stats {
+  position: relative; overflow: hidden;
+  background: var(--forest); color: var(--on-dark);
+  border-radius: var(--r-l); padding: clamp(28px, 4vw, 40px);
+}
+.about-stats .rose { position: absolute; right: -60px; top: -60px; width: 240px; height: 240px; color: rgba(232, 180, 74, .22); }
+.about-stats dl { position: relative; margin: 0; display: grid; gap: 28px; }
+.about-stats div { display: flex; flex-direction: column-reverse; gap: 4px; }
+.about-stats dd { margin: 0; font-family: var(--f-display); font-weight: 600; font-size: clamp(2.6rem, 2rem + 2.4vw, 3.6rem); line-height: 1; color: var(--gold); letter-spacing: -0.03em; }
+.about-stats dt { color: var(--on-dark-muted); font-size: 1rem; }
+.about-stats div + div { padding-top: 24px; border-top: 1px solid var(--line-dark); }
+
+.pillars { list-style: none; display: grid; gap: 28px; margin-top: clamp(48px, 7vw, 80px); }
+.pillars li { padding-top: 24px; border-top: 2px solid var(--forest); }
+.pillar-icon {
+  display: inline-grid; place-items: center; width: 52px; height: 52px; border-radius: 50%;
+  margin-bottom: 16px; background: var(--sage-l); color: var(--pine);
+}
+.pillars li:nth-child(2) .pillar-icon { background: var(--sky-l); color: var(--sky-d); }
+.pillars li:nth-child(3) .pillar-icon { background: var(--gold-l); color: var(--clay-d); }
+.pillar-icon .icon { width: 26px; height: 26px; }
+.pillars p { color: var(--muted); margin: 0; }
+
+@media (min-width: 900px) {
+  .about-grid { grid-template-columns: 1.45fr 1fr; }
+  .pillars { grid-template-columns: repeat(3, 1fr); gap: 40px; }
+}
+
+/* =========================================================
+   Tours
+   ========================================================= */
+.tour-grid { display: grid; gap: 24px; }
+.tour {
+  display: flex; flex-direction: column; overflow: hidden;
+  background: var(--paper); border-radius: var(--r-l); border: 1px solid var(--line);
+  box-shadow: var(--shadow);
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+.tour:hover { transform: translateY(-4px); box-shadow: var(--shadow-hover); }
+.tour-media { position: relative; overflow: hidden; aspect-ratio: 3 / 2; background: linear-gradient(160deg, var(--sky-l), var(--sage)); }
+/* The photo fills a fixed frame, so tall (portrait) photos never stretch the card */
+.tour-media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.badge {
+  position: absolute; left: 16px; top: 16px;
+  display: inline-flex; align-items: center; gap: .4em;
+  padding: 7px 12px; border-radius: 999px; background: var(--clay); color: #fff;
+  font-family: var(--f-display); font-size: .74rem; font-weight: 600;
+}
+.tour-body { display: flex; flex-direction: column; flex: 1; padding: clamp(22px, 3vw, 30px); }
+.tour-body > p { color: var(--muted); }
+.tour h3 { margin-bottom: .45em; }
+
+.bearing { display: flex; align-items: center; gap: 10px; margin: 0 0 14px; font-family: var(--f-display); font-size: .74rem; font-weight: 500; color: var(--pine); }
+.dial {                                           /* a small version of the logo's peak needle */
+  position: relative; width: 32px; height: 32px; flex: none; border-radius: 50%;
+  background: var(--forest);
+}
+.dial::before {                                    /* needle: sky-blue peak to the north, gold to the south */
+  content: ""; position: absolute; left: 50%; top: 50%; width: 8px; height: 26px;
+  transform: translate(-50%, -50%) rotate(var(--bearing, 0deg));
+  background: conic-gradient(#8EC3E6 0 90deg, #C4892B 90deg 180deg, #E8B44A 180deg 270deg, #CFE4F1 270deg 360deg);
+  clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%);
+}
+.dial::after { content: ""; position: absolute; left: 50%; top: 50%; width: 4px; height: 4px; margin: -2px 0 0 -2px; border-radius: 50%; background: var(--forest); box-shadow: 0 0 0 1px var(--sand); }
+.dial--here::before { width: 10px; height: 10px; clip-path: none; border-radius: 50%; background: var(--gold); transform: translate(-50%, -50%); }
+.dial--here::after { display: none; }
+@media (prefers-reduced-motion: no-preference) {
+  .dial--any::before { animation: spin 14s linear infinite; }
+}
+@keyframes spin { to { transform: translate(-50%, -50%) rotate(360deg); } }
+
+.stops { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin: 2px 0 22px; }
+.stops li {
+  display: inline-flex; align-items: center; padding: 4px 12px; border-radius: 999px;
+  background: var(--sand); border: 1px solid var(--line); font-size: .9rem; line-height: 1.4; color: var(--ink);
+}
+.tour-facts { display: flex; flex-wrap: wrap; gap: 10px 28px; margin: 0 0 18px; padding-top: 16px; border-top: 1px solid var(--line); }
+.tour-facts div { display: flex; flex-direction: column; }
+.tour-facts dt { font-size: .82rem; color: var(--muted); }
+.tour-facts dd { margin: 0; font-family: var(--f-display); font-weight: 500; font-size: .9rem; color: var(--forest); }
+.incl { display: flex; align-items: flex-start; gap: .5em; font-size: .95rem; color: var(--pine); }
+.incl .icon { margin-top: .2em; color: var(--pine); }
+.tour-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 22px; margin-top: auto; padding-top: 6px; }
+
+/* Group-size picker (above the tour cards) */
+.group-picker {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px;
+  margin: calc(clamp(36px, 5vw, 56px) * -0.45) 0 clamp(28px, 4vw, 40px); padding: 16px 20px;
+  background: var(--paper); border: 1px solid var(--line); border-radius: var(--r); box-shadow: var(--shadow);
+}
+.gp-label { margin: 0; font-family: var(--f-display); font-weight: 500; font-size: .95rem; color: var(--forest); }
+.gp-control { display: inline-flex; align-items: center; gap: 8px; }
+.gp-btn {
+  width: 44px; height: 44px; border-radius: 50%; border: 1.5px solid var(--forest); background: transparent; color: var(--forest);
+  font-family: var(--f-display); font-size: 1.35rem; line-height: 1; display: inline-grid; place-items: center; cursor: pointer;
+  transition: background-color .2s ease, color .2s ease, opacity .2s ease;
+}
+.gp-btn:hover:not([aria-disabled="true"]) { background: var(--forest); color: var(--on-dark); }
+.gp-btn[aria-disabled="true"] { opacity: .35; cursor: default; }
+.gp-value { min-width: 2ch; text-align: center; font-family: var(--f-display); font-weight: 600; font-size: 1.6rem; color: var(--forest); font-variant-numeric: tabular-nums; }
+.gp-note { flex-basis: 100%; margin: 0; font-size: .92rem; color: var(--muted); }
+.no-js .group-picker { display: none; }
+
+/* Price block on each tour card (filled in by the script from PRICES) */
+.tour-price { margin: 0 0 18px; padding: 14px 16px; border-radius: var(--r); background: var(--sand); border: 1px solid var(--line); }
+.tp-label { margin: 0 0 4px; font-size: .85rem; color: var(--muted); }
+.tp-line { margin: 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 10px; }
+.tp-line + .tp-line { margin-top: 6px; }
+.tp-name { flex-basis: 100%; font-size: .85rem; color: var(--ink); font-weight: 600; }
+.tp-amount { font-family: var(--f-display); font-weight: 600; font-size: 1.3rem; color: var(--forest); letter-spacing: -0.01em; font-variant-numeric: tabular-nums; }
+.tp-pp { font-size: .88rem; color: var(--muted); }
+.tp-all { margin-top: 10px; }
+.tp-all summary {
+  display: inline-flex; align-items: center; gap: 6px; cursor: pointer; list-style: none;
+  font-family: var(--f-display); font-size: .78rem; font-weight: 500; color: var(--sky-d);
+  text-decoration: underline; text-underline-offset: .25em; padding: 4px 0;
+}
+.tp-all summary::-webkit-details-marker { display: none; }
+.tp-all summary::after {
+  content: ""; width: 7px; height: 7px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor;
+  transform: rotate(45deg) translateY(-2px); transition: transform .2s ease;
+}
+.tp-all[open] summary::after { transform: rotate(-135deg) translateY(-2px); }
+.tp-tbl { width: 100%; border-collapse: collapse; margin-top: 8px; font-size: .88rem; }
+.tp-tbl th, .tp-tbl td { text-align: left; padding: 6px 8px; border-top: 1px solid var(--line); }
+.tp-tbl thead th { border-top: 0; font-size: .76rem; font-weight: 500; color: var(--muted); padding-top: 2px; }
+.tp-tbl tbody th { font-weight: 600; white-space: nowrap; }
+.tp-tbl td { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.tp-tbl tr.is-current > * { background: var(--gold-l); }
+.custom-price { font-size: .95rem; }
+
+.tour--custom { background: var(--forest); color: var(--on-dark); border-color: transparent; }
+.tour--custom .tour-body > p { color: var(--on-dark-muted); }
+.tour--custom .bearing { color: var(--gold); }
+.tour--custom .dial { background: var(--forest-2); box-shadow: 0 0 0 1px rgba(246, 239, 227, .25); }
+.tour--custom :focus-visible { --focus: var(--gold); }
+.custom-note { font-size: .95rem; }
+.tour--custom .custom-note { color: var(--on-dark-muted); border-left: 3px solid var(--gold); padding-left: 14px; }
+
+@media (min-width: 700px) {
+  .tour-grid { grid-template-columns: repeat(2, 1fr); }
+  .tour--featured, .tour--custom { grid-column: 1 / -1; }
+  .tour--featured { flex-direction: row; }
+  .tour--featured .tour-media { flex: 0 0 46%; aspect-ratio: auto; min-height: 340px; }
+  .tour--custom { flex-direction: row; }
+  .tour--custom .tour-media { flex: 0 0 42%; aspect-ratio: auto; min-height: 300px; }
+}
+@media (min-width: 1060px) {
+  .tour-grid { grid-template-columns: repeat(3, 1fr); }
+  .tour--featured .tour-media { flex-basis: 52%; }
+  .tour--featured h3 { font-size: 1.6rem; }
+  .tour--custom { grid-column: span 2; }
+}
+
+/* =========================================================
+   Itinerary
+   ========================================================= */
+.days { display: grid; gap: 40px; }
+.day { background: rgba(255, 255, 255, .04); border: 1px solid var(--line-dark); border-radius: var(--r-l); padding: clamp(24px, 3.5vw, 36px); }
+.day h3 { color: var(--on-dark); display: flex; flex-wrap: wrap; align-items: baseline; gap: .2em .6em; }
+.day-num { color: var(--gold); }
+.timeline { list-style: none; margin-top: 8px; }
+.timeline li { position: relative; display: grid; grid-template-columns: 7.2rem 1fr; gap: 16px; padding-bottom: 22px; }
+.timeline li::before {                               /* the dot */
+  content: ""; position: absolute; left: calc(7.2rem + 1px); top: .45em; width: 11px; height: 11px;
+  border-radius: 50%; background: var(--gold); box-shadow: 0 0 0 4px var(--forest);
+}
+.timeline li::after {                                /* the line */
+  content: ""; position: absolute; left: calc(7.2rem + 6px); top: 1.2em; bottom: -.2em; width: 1px; background: var(--line-dark);
+}
+.timeline li:last-child { padding-bottom: 0; }
+.timeline li:last-child::after { display: none; }
+.tl-time { font-family: var(--f-display); font-size: .78rem; font-weight: 500; color: var(--gold); line-height: 1.5; padding-top: .15em; }
+.tl-body { padding-left: 22px; }
+.tl-title { color: var(--on-dark); font-weight: 600; margin: 0; }
+.tl-text { margin: .15em 0 0; font-size: .95rem; }
+.overnight {
+  display: flex; gap: 14px; align-items: flex-start;
+  margin-top: 26px; padding: 18px 20px; border-radius: var(--r);
+  background: rgba(232, 180, 74, .12); border: 1px solid rgba(232, 180, 74, .35);
+}
+.overnight .icon { width: 30px; height: 30px; color: var(--gold); }
+.overnight p { margin: 0; color: var(--on-dark); }
+@media (max-width: 560px) {
+  /* Stack the time above each step so long labels never collide with the line */
+  .timeline li { grid-template-columns: 1fr; gap: 2px; padding-left: 28px; padding-bottom: 18px; }
+  .timeline li::before { left: 0; top: .35em; }
+  .timeline li::after { left: 5px; top: 1.1em; }
+  .tl-time { padding-top: 0; }
+  .tl-body { padding-left: 0; }
+}
+@media (min-width: 960px) { .days { grid-template-columns: 1fr 1fr; gap: 28px; } }
+
+/* =========================================================
+   Fleet
+   ========================================================= */
+.fleet-card { background: var(--paper); border: 1px solid var(--line); border-radius: var(--r-l); box-shadow: var(--shadow); overflow: hidden; }
+.fleet-table { width: 100%; border-collapse: collapse; }
+.fleet-table th, .fleet-table td { text-align: left; padding: 20px clamp(16px, 3vw, 32px); vertical-align: middle; }
+.fleet-table thead th { font-family: var(--f-display); font-size: .78rem; font-weight: 500; color: var(--muted); background: var(--sand-2); padding-block: 14px; }
+.fleet-table tbody tr + tr > * { border-top: 1px solid var(--line); }
+.fleet-table tbody th { font-family: var(--f-display); font-weight: 600; font-size: .95rem; color: var(--forest); white-space: nowrap; }
+.seats { display: inline-flex; align-items: center; gap: 10px; }
+.seats::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: var(--dot, var(--sage)); flex: none; }
+tr:nth-child(2) .seats { --dot: var(--sky); }
+tr:nth-child(3) .seats { --dot: var(--gold); }
+tr:nth-child(4) .seats { --dot: var(--clay); }
+.vehicle { font-weight: 600; }
+.fleet-table td:last-child { color: var(--muted); }
+@media (max-width: 640px) {
+  .fleet-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .fleet-table, .fleet-table tbody, .fleet-table tr, .fleet-table th, .fleet-table td { display: block; }
+  .fleet-table tbody tr { padding: 18px 20px; }
+  .fleet-table tbody tr + tr { border-top: 1px solid var(--line); }
+  .fleet-table tbody tr + tr > * { border-top: 0; }
+  .fleet-table th, .fleet-table td { padding: 0; }
+  .fleet-table tbody th { margin-bottom: 8px; }
+  .fleet-table td { display: grid; grid-template-columns: 6.5rem 1fr; gap: 8px; font-size: .98rem; }
+  .fleet-table td + td { margin-top: 4px; }
+  .fleet-table td::before { content: attr(data-label); color: var(--muted); font-size: .85rem; padding-top: .1em; font-weight: 400; }
+}
+.fleet-foot { margin: 18px 0 0; color: var(--muted); font-size: .95rem; }
+
+/* =========================================================
+   Guide
+   ========================================================= */
+.guide { background: var(--sage-l); }
+.guide-grid { display: grid; gap: clamp(20px, 4vw, 72px); align-items: start; }
+.guide-intro h2 { margin-bottom: .3em; }
+.guide-kicker { display: block; font-size: clamp(1.05rem, 1rem + .4vw, 1.3rem); font-weight: 500; color: var(--pine); letter-spacing: -0.01em; margin-bottom: .35em; }
+.guide-name { display: block; font-size: clamp(2.8rem, 1.8rem + 4.2vw, 5rem); line-height: 1; letter-spacing: -0.035em; color: var(--forest); }
+.guide-role { font-family: var(--f-display); font-size: .85rem; font-weight: 500; color: var(--pine); margin: 0; padding-top: 14px; border-top: 2px solid var(--forest); display: inline-block; }
+.guide-text .lead { font-size: 1.2rem; }
+.guide-text p { max-width: 36rem; }
+.guide-langs { display: flex; align-items: center; gap: .5em; margin: 22px 0 0; font-family: var(--f-display); font-size: .85rem; font-weight: 500; color: var(--forest); }
+.guide-langs .icon { color: var(--pine); }
+@media (min-width: 860px) { .guide-grid { grid-template-columns: .85fr 1.15fr; } }
+
+/* =========================================================
+   Reviews
+   ========================================================= */
+.review-grid { display: grid; gap: 20px; }
+.review {
+  margin: 0; display: flex; flex-direction: column; gap: 14px;
+  padding: 26px 28px 24px; border-radius: var(--r-l);
+  background: var(--paper); border: 1px solid var(--line); box-shadow: var(--shadow);
+}
+.review::before { content: "\201C"; font-family: var(--f-display); font-size: 3.6rem; font-weight: 600; line-height: .8; height: .5em; color: var(--gold); }
+.review blockquote { margin: 0; font-size: 1.02rem; line-height: 1.65; color: var(--ink); }
+.review blockquote p { margin: 0; }
+.review figcaption { margin-top: auto; padding-top: 16px; border-top: 1px solid var(--line); display: flex; flex-direction: column; gap: 4px; font-size: .92rem; }
+.review-source { font-family: var(--f-display); font-weight: 500; font-size: .85rem; color: var(--forest); }
+.review-meta { color: var(--muted); }
+.review figcaption a { color: var(--sky-d); text-underline-offset: .2em; align-self: flex-start; }
+@media (min-width: 860px) { .review-grid { grid-template-columns: repeat(3, 1fr); } }
+
+/* =========================================================
+   Seasons
+   ========================================================= */
+.season-grid { display: grid; gap: 18px; }
+.season {
+  position: relative; display: flex; flex-direction: column;
+  padding: 28px 26px 26px; border-radius: var(--r-l); background: var(--paper);
+  border: 1px solid var(--line); overflow: hidden;
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+.season:hover { transform: translateY(-4px); box-shadow: var(--shadow-hover); }
+.season::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 6px; background: var(--season); }
+.season-icon { width: 44px; height: 44px; margin-bottom: 18px; color: var(--season-ink); }
+.season h3 { margin-bottom: .2em; }
+.season-months { font-family: var(--f-display); font-size: .78rem; font-weight: 500; color: var(--season-ink); margin-bottom: 14px; }
+.season p:not(.season-months) { color: var(--muted); font-size: .98rem; }
+.season--spring { --season: var(--sage); --season-ink: var(--pine); }
+.season--summer { --season: var(--gold); --season-ink: #8A5A00; }
+.season--autumn { --season: var(--clay); --season-ink: var(--clay-d); }
+.season--winter { --season: var(--sky); --season-ink: var(--sky-d); }
+.season-note {
+  display: flex; gap: .6em; align-items: flex-start; margin: auto 0 0 !important;
+  padding: 14px 16px; border-radius: var(--r-s); background: var(--sky-l); color: var(--forest) !important; font-size: .95rem !important;
+}
+.season-note .icon { color: var(--sky-d); margin-top: .15em; }
+@media (min-width: 640px) { .season-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1060px) { .season-grid { grid-template-columns: repeat(4, 1fr); } }
+
+/* =========================================================
+   Gallery
+   ========================================================= */
+.gallery-head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px 32px; margin-bottom: clamp(28px, 4vw, 44px); }
+.gallery-head .section-head { margin-bottom: 0; }
+.gallery-tools { display: flex; align-items: center; gap: 20px; }
+.slider-btns { display: flex; gap: 10px; }
+.slider-btn {
+  width: 48px; height: 48px; border-radius: 50%; border: 1.5px solid var(--forest); background: transparent; color: var(--forest);
+  display: inline-grid; place-items: center; cursor: pointer; transition: background-color .2s ease, color .2s ease, opacity .2s ease;
+}
+.slider-btn:hover:not(:disabled) { background: var(--forest); color: var(--on-dark); }
+.slider-btn:disabled { opacity: .35; cursor: default; }
+.slider-btn .icon { width: 22px; height: 22px; }
+/* Filmstrip slider: every photo keeps its own shape at one shared height; swipe, scroll or use the buttons */
+.slider-track {
+  display: flex; gap: 14px; overflow-x: auto; overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory; scroll-padding-inline: var(--gutter);
+  margin-inline: calc(var(--gutter) * -1); padding: 4px var(--gutter) 16px;
+  scrollbar-width: thin; scrollbar-color: var(--sage) transparent;
+}
+.slider-track:focus-visible { outline-offset: -3px; }
+.slide {
+  position: relative; flex: 0 0 auto; margin: 0; overflow: hidden; scroll-snap-align: start;
+  height: clamp(300px, 44vw, 440px); aspect-ratio: var(--ar, 16 / 9); max-width: 86vw;
+  border-radius: var(--r); background: linear-gradient(160deg, var(--sky-l), var(--sage));
+}
+.slide img { width: 100%; height: 100%; object-fit: cover; }
+.slide figcaption {
+  position: absolute; left: 12px; bottom: 12px; max-width: calc(100% - 24px); z-index: 1; pointer-events: none;
+  padding: 6px 12px; border-radius: 999px; background: rgba(15, 39, 30, .76); color: #fff;
+  font-family: var(--f-display); font-size: .74rem; font-weight: 500; line-height: 1.3;
+}
+.slide img { transition: transform .5s ease; }
+.slide:hover img { transform: scale(1.03); }
+/* Invisible button over each photo (added by the script) that opens the photo viewer */
+.slide-open { position: absolute; inset: 0; width: 100%; height: 100%; padding: 0; border: 0; background: transparent; cursor: zoom-in; border-radius: inherit; }
+.slide-open:focus-visible { outline: 3px solid var(--forest); outline-offset: -4px; }
+
+/* Photo viewer (lightbox) */
+html.lb-open { overflow: hidden; }
+.lightbox {
+  width: 100%; height: 100%; max-width: none; max-height: none; margin: 0; padding: 0;
+  border: 0; background: transparent; color: #fff; overflow: hidden; touch-action: pan-y pinch-zoom;
+}
+.lightbox::backdrop { background: rgba(8, 22, 16, .9); -webkit-backdrop-filter: blur(3px); backdrop-filter: blur(3px); }
+.lightbox :focus-visible { --focus: var(--gold); }
+.lb-inner {
+  position: relative; width: 100%; height: 100%;
+  display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 16px;
+  padding: 64px clamp(10px, 3vw, 32px) 24px;
+}
+.lb-figure { margin: 0; min-width: 0; display: flex; flex-direction: column; align-items: center; gap: 14px; }
+.lb-img {
+  display: block; width: auto; height: auto; max-width: 100%; max-height: calc(100dvh - 150px);
+  object-fit: contain; border-radius: 12px; box-shadow: 0 30px 80px -24px rgba(0, 0, 0, .7);
+}
+.lb-caption {
+  display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 14px; padding: 7px 16px; border-radius: 999px;
+  background: rgba(8, 22, 16, .92); color: #fff;   /* own dark background, so the text stays readable over anything */
+  font-family: var(--f-display); font-size: .85rem; font-weight: 500; text-align: center;
+}
+.lb-count { color: var(--on-dark-muted); font-variant-numeric: tabular-nums; }
+.lb-btn {
+  width: 52px; height: 52px; border-radius: 50%; border: 1.5px solid rgba(255, 255, 255, .55);
+  background: rgba(255, 255, 255, .08); color: #fff; display: inline-grid; place-items: center; cursor: pointer;
+  transition: background-color .2s ease;
+}
+.lb-btn:hover { background: rgba(255, 255, 255, .22); }
+.lb-btn .icon { width: 24px; height: 24px; }
+.lb-close { position: absolute; top: 12px; right: 12px; width: 46px; height: 46px; }
+@media (max-width: 640px) {
+  .lb-inner { grid-template-columns: 1fr 1fr; grid-template-rows: minmax(0, 1fr) auto; align-items: center; padding: 64px 12px 24px; row-gap: 18px; }
+  .lb-figure { grid-column: 1 / -1; grid-row: 1; }
+  .lb-img { max-height: calc(100dvh - 220px); }
+  .lb-prev { grid-column: 1; grid-row: 2; justify-self: end; }
+  .lb-next { grid-column: 2; grid-row: 2; justify-self: start; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .lb-img.is-in { animation: lb-in .28s ease; }
+  @keyframes lb-in { from { opacity: 0; transform: scale(.97); } }
+}
+
+/* =========================================================
+   Route maps
+   ========================================================= */
+.routes-grid { display: grid; gap: clamp(32px, 5vw, 64px); align-items: center; }
+.routes-text p { max-width: 34rem; }
+.route-start { font-family: var(--f-display); font-size: .82rem; font-weight: 500; color: var(--pine); margin: 24px 0 10px; }
+.route-stops { list-style: none; counter-reset: stop; display: grid; gap: 8px; }
+.route-stops li { counter-increment: stop; display: flex; align-items: center; gap: 12px; }
+.route-stops li::before {
+  content: counter(stop); display: inline-grid; place-items: center; flex: none;
+  width: 30px; height: 30px; border-radius: 50%; font-family: var(--f-display); font-size: .78rem; font-weight: 600;
+  border: 2.5px solid var(--clay); color: var(--clay-d); background: var(--paper);
+}
+.route-stops li.d2::before { border-color: var(--pine); color: var(--pine); }
+.route-stops small { color: var(--muted); font-size: .88rem; }
+.map-frame {
+  margin: 0; position: relative; border-radius: var(--r-l); overflow: hidden;
+  background: var(--paper); border: 1px solid var(--line); box-shadow: var(--shadow);
+}
+.map-frame svg { width: 100%; height: auto; }
+.map-frame iframe { display: block; width: 100%; aspect-ratio: 4 / 3; border: 0; }
+.map-frame figcaption { padding: 12px 18px; font-size: .88rem; color: var(--muted); border-top: 1px solid var(--line); background: var(--sand); }
+.map-label { font-family: var(--f-display); font-size: 14px; font-weight: 500; fill: var(--forest); }
+.map-num { font-family: var(--f-display); font-size: 17px; font-weight: 700; text-anchor: middle; dominant-baseline: central; }
+.map-legend { font-family: var(--f-display); font-size: 15px; fill: var(--muted); }
+:lang(ru) .map-label { font-size: 12.5px; }
+@media (max-width: 560px) {
+  .map-label { display: none; }
+  .map-num { font-size: 24px; }
+  .map-legend { font-size: 26px; }
+}
+@media (min-width: 960px) { .routes-grid { grid-template-columns: .9fr 1.1fr; } }
+
+/* =========================================================
+   FAQ
+   ========================================================= */
+.faq-grid { display: grid; gap: clamp(32px, 5vw, 64px); }
+.faq-aside p { color: var(--muted); max-width: 26rem; }
+.faq-list { display: grid; gap: 12px; }
+.faq-list details { background: var(--paper); border: 1px solid var(--line); border-radius: var(--r); transition: box-shadow .2s ease; }
+.faq-list details[open] { box-shadow: var(--shadow); }
+.faq-list summary {
+  list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  padding: 20px 22px; font-family: var(--f-display); font-weight: 500; font-size: .98rem; line-height: 1.35; color: var(--forest);
+  border-radius: var(--r);
+}
+.faq-list summary::-webkit-details-marker { display: none; }
+.faq-list summary::after {
+  content: ""; flex: none; width: 28px; height: 28px; border-radius: 50%;
+  background: var(--sage-l) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23173A2E' stroke-width='2.4' stroke-linecap='round'%3E%3Cpath d='M12 6v12M6 12h12'/%3E%3C/svg%3E") center / 16px no-repeat;
+  transition: transform .25s ease, background-color .25s ease;
+}
+.faq-list details[open] summary::after { transform: rotate(45deg); background-color: var(--gold-l); }
+.faq-answer { padding: 0 22px 22px; color: var(--muted); max-width: 44rem; }
+.faq-answer p:last-child { margin-bottom: 0; }
+@media (min-width: 960px) { .faq-grid { grid-template-columns: .7fr 1.3fr; } .faq-aside { position: sticky; top: calc(var(--header-h) + 32px); align-self: start; } }
+
+/* =========================================================
+   Booking
+   ========================================================= */
+.book-grid { display: grid; gap: clamp(36px, 5vw, 64px); }
+.book-intro p { max-width: 34rem; }
+.selected-tour {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px;
+  margin: 0 0 24px; padding: 12px 16px; border-radius: var(--r-s);
+  background: rgba(232, 180, 74, .14); border: 1px solid rgba(232, 180, 74, .4); color: var(--on-dark) !important;
+}
+.selected-tour strong { font-family: var(--f-display); font-weight: 600; font-size: .92rem; }
+.link-btn { border: 0; background: none; padding: 4px 2px; color: var(--gold); text-decoration: underline; text-underline-offset: .25em; cursor: pointer; font-size: .92rem; }
+.book-checklist-title { font-family: var(--f-display); font-weight: 500; font-size: .9rem; color: var(--on-dark); margin: 28px 0 12px; }
+.checklist { list-style: none; display: grid; gap: 8px; }
+.checklist li { display: flex; gap: .6em; align-items: flex-start; color: var(--on-dark-muted); }
+.checklist .icon { color: var(--gold); margin-top: .2em; }
+
+.contact-stack { display: grid; gap: 14px; align-content: start; }
+.contact-main {
+  padding: clamp(24px, 3.5vw, 34px); border-radius: var(--r-l);
+  background: var(--gold); color: var(--forest);
+}
+.contact-main h3 { font-size: 1.25rem; margin-bottom: .35em; }
+.contact-main p { color: var(--forest) !important; margin-bottom: 20px; }
+.contact-main p.wa-number { font-family: var(--f-display); font-weight: 600; font-size: 1.2rem; letter-spacing: .01em; margin: -10px 0 20px; }
+.contact-main .btn { background: var(--forest); color: var(--on-dark); width: 100%; min-height: 54px; font-size: .95rem; }
+.contact-main .btn:hover { background: var(--forest-2); }
+.contact-main :focus-visible { --focus: var(--forest); }
+.contact-alt { display: grid; gap: 12px; }
+.contact-link {
+  display: flex; align-items: center; gap: 14px; padding: 16px 18px; border-radius: var(--r);
+  border: 1px solid var(--line-dark); background: rgba(255, 255, 255, .04); text-decoration: none; color: var(--on-dark);
+  transition: background-color .2s ease, transform .2s ease;
+}
+.contact-link:hover { background: rgba(255, 255, 255, .09); transform: translateY(-2px); }
+.contact-link .icon { width: 26px; height: 26px; color: var(--gold); }
+.contact-link span span { display: block; }
+.contact-name { font-family: var(--f-display); font-size: .9rem; font-weight: 500; }
+.contact-handle { color: var(--on-dark-muted); font-size: .92rem; }
+.deposit {
+  padding: 20px 22px; border-radius: var(--r); border: 1px solid var(--line-dark);
+}
+.deposit h3 { font-size: 1rem; color: var(--on-dark); margin-bottom: .5em; }
+.deposit p { margin: 0 0 .4em; font-size: .97rem; }
+.deposit p:last-child { margin: 0; }
+.deposit strong { color: var(--on-dark); }
+@media (min-width: 900px) { .book-grid { grid-template-columns: 1.05fr .95fr; } }
+@media (min-width: 560px) { .contact-alt { grid-template-columns: 1fr 1fr; } }
+
+/* =========================================================
+   Footer
+   ========================================================= */
+.site-footer { background: var(--forest-2); color: var(--on-dark-muted); padding-block: 56px 28px; font-size: .95rem; }
+.footer-grid { display: grid; gap: 32px; }
+.footer-brand { margin: 0 0 18px; }
+.footer-brand img { width: auto; height: 40px; }
+.footer-nav ul, .footer-social ul { list-style: none; display: flex; flex-wrap: wrap; gap: 6px 18px; }
+.footer-nav a, .footer-social a { color: var(--on-dark); text-decoration: none; display: inline-block; padding: 4px 0; }
+.footer-nav a:hover, .footer-social a:hover { text-decoration: underline; text-underline-offset: .25em; }
+.footer-base { margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--line-dark); font-size: .88rem; }
+.footer-base p { margin: 0; }
+@media (min-width: 900px) { .footer-grid { grid-template-columns: 1.3fr 1fr 1fr; } }
+
+/* =========================================================
+   Motion: reveal on scroll (only with JS, only if motion is OK)
+   ========================================================= */
+@media (prefers-reduced-motion: no-preference) {
+  .js .reveal { opacity: 0; transform: translateY(18px); transition: opacity .7s ease, transform .7s cubic-bezier(.2, .7, .2, 1); transition-delay: var(--delay, 0s); }
+  .js .reveal.is-visible { opacity: 1; transform: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
+  .btn:hover, .tour:hover, .season:hover, .contact-link:hover { transform: none; }
+}
+</style>
+</head>
+
+<body>
+<a class="skip-link" href="#main" data-i18n="ui.skip">Skip to content</a>
+
+<!-- Icon sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path fill="currentColor" d="M9.3 7.9c.2-.3.4-.4.7-.4h.5c.2 0 .4.1.5.4l.7 1.7c.1.2 0 .5-.1.7l-.5.6c-.1.2-.1.4 0 .5a6 6 0 0 0 2.6 2.6c.2.1.4.1.5 0l.6-.5c.2-.2.5-.2.7-.1l1.7.7c.2.1.4.3.4.5v.5c0 .3-.1.6-.4.8-.6.4-1.3.6-2 .5a7 7 0 0 1-5.9-5.9c-.1-.7.1-1.4.5-2z"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/></g><circle cx="17.2" cy="6.8" r="1.2" fill="currentColor"/></symbol>
+  <symbol id="i-tt" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M14 3.5v11.2a3.8 3.8 0 1 1-3.8-3.8M14 3.5c.4 2.6 2.3 4.4 5 4.6"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.5l4.8 4.8L19.5 7"/></symbol>
+  <symbol id="i-prev" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M15 5l-7 7 7 7"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="i-compass" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></g></symbol>
+  <symbol id="i-flag" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M5 21V4M5 4h11l-2 4 2 4H5"/></symbol>
+  <symbol id="i-included" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12.3l2.8 2.8L16.2 9.6"/></g></symbol>
+  <symbol id="i-yurt" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 26V17l12-8 12 8v9z"/><path d="M4 17h24M13 26v-6a3 3 0 0 1 6 0v6M16 9V5"/></g></symbol>
+  <symbol id="i-snow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" d="M12 3v18M4.2 7.5l15.6 9M4.2 16.5l15.6-9M9.5 4.5 12 7l2.5-2.5M9.5 19.5 12 17l2.5 2.5"/></symbol>
+  <symbol id="i-spring" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M24 42V24"/><path d="M24 24c-6 0-10-5-10-12 5 0 8 2 10 5 2-3 5-5 10-5 0 7-4 12-10 12z"/><path d="M24 34c-4-4-9-4-12-2M24 34c4-4 9-4 12-2"/></g></symbol>
+  <symbol id="i-summer" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="24" cy="24" r="8"/><path d="M24 6v5M24 37v5M6 24h5M37 24h5M11.3 11.3l3.5 3.5M33.2 33.2l3.5 3.5M11.3 36.7l3.5-3.5M33.2 14.8l3.5-3.5"/></g></symbol>
+  <symbol id="i-autumn" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M10 38C10 20 22 9 40 8c0 18-11 30-30 30z"/><path d="M10 38 28 20"/></g></symbol>
+  <symbol id="i-winter" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 38 17 18l7 10 6-7 14 17z"/><path d="M13.5 23.5 17 18l3.6 5.2M27.2 24.3 30 21l3.3 4"/></g></symbol>
+</svg>
+
+<!-- =========================================================
+     1. HEADER
+     ========================================================= -->
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="Kazakh Compass, back to top" data-i18n-attr="aria-label:ui.home">
+      <!-- Logo symbol (forest tile) from the logo pack; the name next to it is live text in Unbounded. -->
+      <img class="brand-mark" src="assets/brand/logo.svg" alt="" width="40" height="40">
+      <span class="brand-name">Kazakh<br>Compass</span>
+    </a>
+
+    <nav class="site-nav" id="site-nav" aria-label="Main" data-i18n-attr="aria-label:ui.mainNav">
+      <ul>
+        <li><a href="#about" data-i18n="nav.about">About</a></li>
+        <li><a href="#tours" data-i18n="nav.tours">Tours</a></li>
+        <li><a href="#itinerary" data-i18n="nav.itinerary">Itinerary</a></li>
+        <li><a href="#seasons" data-i18n="nav.seasons">Seasons</a></li>
+        <li><a href="#gallery" data-i18n="nav.gallery">Gallery</a></li>
+        <li><a href="#faq" data-i18n="nav.faq">FAQ</a></li>
+        <li><a href="#book" data-i18n="nav.book">Book</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <div class="lang-switch" role="group" aria-label="Language" data-i18n-attr="aria-label:ui.language">
+        <button type="button" data-lang="en" aria-pressed="true" lang="en"><span aria-hidden="true">EN</span><span class="sr-only">English</span></button>
+        <button type="button" data-lang="ru" aria-pressed="false" lang="ru"><span aria-hidden="true">RU</span><span class="sr-only">Русский</span></button>
+      </div>
+      <a class="btn btn-wa btn-sm js-whatsapp" href="https://wa.me/" target="_blank" rel="noopener">
+        <svg class="icon" aria-hidden="true"><use href="#i-wa"/></svg><span class="wa-label">WhatsApp</span><span class="sr-only" data-i18n="ui.newTab">(opens in a new tab)</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only js-toggle-label">Open menu</span>
+        <svg class="icon i-menu" aria-hidden="true"><use href="#i-menu"/></svg>
+        <svg class="icon i-close" aria-hidden="true"><use href="#i-close"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- =========================================================
+     2. HERO
+     ========================================================= -->
+<section class="hero" aria-labelledby="hero-title">
+  <!-- Hero photo: a 1280 px version for phones and a 2000 px version for large screens.
+       The green gradient behind it shows if the file is missing. -->
+  <img class="hero-img" src="assets/hero/hero-almaty-mountains.jpg"
+       srcset="assets/hero/hero-almaty-mountains-1280.jpg 1280w, assets/hero/hero-almaty-mountains.jpg 2000w" sizes="100vw"
+       alt="Green mountain valley below snow-capped peaks" data-i18n-attr="alt:hero.alt"
+       width="2000" height="1500" fetchpriority="high" decoding="async" onerror="this.hidden=true">
+  <div class="hero-scrim" aria-hidden="true"></div>
+  <div class="wrap hero-content">
+    <h1 id="hero-title" data-i18n="hero.title">Kazakhstan, the way a local friend would show you</h1>
+    <p class="hero-sub" data-i18n="hero.sub">Canyons, mountain lakes and a night in a yurt, all starting from Almaty.</p>
+    <div class="hero-ctas">
+      <a class="btn btn-primary js-whatsapp" href="https://wa.me/" target="_blank" rel="noopener">
+        <svg class="icon" aria-hidden="true"><use href="#i-wa"/></svg><span data-i18n="cta.whatsapp">Message us on WhatsApp</span><span class="sr-only" data-i18n="ui.newTab">(opens in a new tab)</span>
+      </a>
+      <a class="btn btn-ghost" href="#tours" data-i18n="cta.explore">Explore tours</a>
+    </div>
+    <p class="hero-note"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="hero.private">Private tours only: no strangers in your group</span></p>
+    <p class="hero-note"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="hero.note">All-inclusive: transport, accommodation and meals included</span></p>
+  </div>
+</section>
+
+<!-- =========================================================
+     3. ABOUT / OUR STORY
+     ========================================================= -->
+<section class="section" id="about" aria-labelledby="about-title">
+  <div class="wrap">
+    <div class="about-grid">
+      <div class="about-story reveal">
+        <h2 id="about-title" data-i18n="about.title">A compass for a country this big</h2>
+        <p data-i18n="about.p1">Kazakhstan is the ninth-largest country on Earth, and it's beautiful in every season: red canyons, glacier-fed lakes, endless steppe and a city framed by snowy peaks. Kazakh Compass is here to point you to every corner of it.</p>
+        <p data-i18n="about.p2">We're a small, owner-led company in Almaty. On every trip, we want you to feel noticed, welcomed the way guests are at a Kazakh table, and close enough to the culture to taste it, hear it and ask about it.</p>
+      </div>
+      <aside class="about-stats reveal" style="--delay:.1s" aria-label="Kazakh Compass in numbers" data-i18n-attr="aria-label:about.statsLabel">
+        <svg class="rose" viewBox="0 0 100 100" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.2"><circle cx="50" cy="50" r="46"/><circle cx="50" cy="50" r="34"/><path d="M50 2v14M50 84v14M2 50h14M84 50h14"/><path d="M50 18 57 50 50 82 43 50z" fill="currentColor" fill-opacity=".5"/></g></svg>
+        <dl>
+          <div><dt data-i18n="about.stat1">guests have travelled with us</dt><dd>500+</dd></div>
+          <div><dt data-i18n="about.stat2">guiding in and around Almaty</dt><dd data-i18n="about.stat2Value">2 years</dd></div>
+        </dl>
+      </aside>
+    </div>
+
+    <ul class="pillars">
+      <li class="reveal">
+        <span class="pillar-icon"><svg class="icon" aria-hidden="true"><use href="#i-compass"/></svg></span>
+        <h3 data-i18n="about.pillar1Title">Local expert</h3>
+        <p data-i18n="about.pillar1Text">We know the roads, the best viewpoints and the stories behind them, and we keep learning more for every trip.</p>
+      </li>
+      <li class="reveal" style="--delay:.08s">
+        <span class="pillar-icon"><svg class="icon" aria-hidden="true"><use href="#i-flag"/></svg></span>
+        <h3 data-i18n="about.pillar2Title">Friendly leader</h3>
+        <p data-i18n="about.pillar2Text">Easygoing like a travel buddy, organised like a trip leader. The group stays engaged, and the day stays on track.</p>
+      </li>
+      <li class="reveal" style="--delay:.16s">
+        <span class="pillar-icon"><svg class="icon" aria-hidden="true"><use href="#i-included"/></svg></span>
+        <h3 data-i18n="about.pillar3Title">Fully included</h3>
+        <p data-i18n="about.pillar3Text">Transport, accommodation and meals are taken care of, so all you have to do is enjoy the trip.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- =========================================================
+     4. TOURS
+     ========================================================= -->
+<section class="section section--tint" id="tours" aria-labelledby="tours-title">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <h2 id="tours-title" data-i18n="tours.title">Tours from Almaty</h2>
+      <p data-i18n="tours.intro">Every tour is private: only you and the people you bring, never strangers. Day trips and overnight trips for 1 to 16 people, whether you're coming as a family, with a friend or on your own.</p>
+    </div>
+
+    <!-- GROUP-SIZE PICKER: every tour price below updates to the chosen group size.
+         The prices themselves are set in PRICES in the script at the bottom of this file. -->
+    <div class="group-picker reveal" id="group-picker">
+      <p class="gp-label" id="gp-label" data-i18n="price.howMany">How many of you are travelling?</p>
+      <div class="gp-control" role="group" aria-labelledby="gp-label">
+        <button type="button" class="gp-btn" data-gp="-1" aria-label="Fewer people" data-i18n-attr="aria-label:price.fewer"><span aria-hidden="true">−</span></button>
+        <output class="gp-value" id="gp-value">2</output>
+        <button type="button" class="gp-btn" data-gp="1" aria-label="More people" data-i18n-attr="aria-label:price.more"><span aria-hidden="true">+</span></button>
+      </div>
+      <p class="gp-note" data-i18n="price.note">Prices are for your whole private group, in US dollars (USD).</p>
+      <span class="sr-only" id="gp-live" aria-live="polite"></span>
+    </div>
+
+    <!-- TOUR PHOTOS: files in assets/tours/ (keep the names). To swap one, drop in a photo with the same name
+         and update its description (alt text): English here, Russian in the RU list (tour.*.alt). -->
+    <div class="tour-grid">
+
+      <!-- Flagship -->
+      <article class="tour tour--featured reveal" aria-labelledby="t-two-day">
+        <div class="tour-media">
+          <img src="assets/tours/two-day-canyons-lakes.jpg" alt="A tour group holding the Kazakh flag on the pier at Kaindy Lake" data-i18n-attr="alt:tour.twoDay.alt" width="1280" height="720" style="object-position:38% 50%" loading="lazy" decoding="async" onerror="this.hidden=true">
+          <span class="badge" data-i18n="tours.popular">Most popular</span>
+        </div>
+        <div class="tour-body">
+          <p class="bearing"><span class="dial" style="--bearing:95deg" aria-hidden="true"></span><span data-i18n="dir.east">East of Almaty</span></p>
+          <h3 id="t-two-day" data-tour-title="two-day" data-i18n="tour.twoDay.title">Two-Day Canyons &amp; Lakes</h3>
+          <p data-i18n="tour.twoDay.desc">Our signature trip: two days through the canyons and mountain lakes of the south-east, with a night in modern yurts, an evening bonfire and dinner at camp.</p>
+          <ul class="stops" aria-label="Stops" data-i18n-attr="aria-label:tours.stops">
+            <li data-i18n="place.charyn">Charyn Canyon</li>
+            <li data-i18n="place.black">Black Canyon</li>
+            <li data-i18n="place.kolsai">Kolsai Lake</li>
+            <li data-i18n="place.kaindy">Kaindy Lake</li>
+            <li data-i18n="place.moon">Moon Canyon</li>
+          </ul>
+          <dl class="tour-facts">
+            <div><dt data-i18n="tours.duration">Duration</dt><dd data-i18n="tour.twoDay.duration">2 days, 1 night</dd></div>
+            <div><dt data-i18n="tours.stay">Overnight</dt><dd data-i18n="tour.twoDay.stay">Modern yurts</dd></div>
+          </dl>
+          <p class="incl"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="tours.allIncl">All-inclusive: transport, accommodation and meals</span></p>
+          <div class="tour-price" data-price="two-day"></div>
+          <div class="tour-actions">
+            <a class="btn btn-forest" href="#book" data-enquire="two-day" data-i18n="cta.enquire">Enquire</a>
+            <a class="text-link" href="#itinerary" data-i18n="tours.seePlan">See the day-by-day plan</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="tour reveal" aria-labelledby="t-one-day">
+        <div class="tour-media">
+          <img src="assets/tours/one-day-canyons-lakes.jpg" alt="Red rock towers of Charyn Canyon" data-i18n-attr="alt:tour.oneDay.alt" width="1012" height="1800" loading="lazy" decoding="async" onerror="this.hidden=true">
+        </div>
+        <div class="tour-body">
+          <p class="bearing"><span class="dial" style="--bearing:95deg" aria-hidden="true"></span><span data-i18n="dir.east">East of Almaty</span></p>
+          <h3 id="t-one-day" data-tour-title="one-day" data-i18n="tour.oneDay.title">Canyons &amp; Lakes in One Day</h3>
+          <p data-i18n="tour.oneDay.desc">The highlights of the south-east in one long, rewarding day.</p>
+          <ul class="stops" aria-label="Stops" data-i18n-attr="aria-label:tours.stops">
+            <li data-i18n="place.charyn">Charyn Canyon</li>
+            <li data-i18n="place.kolsai">Kolsai Lake</li>
+            <li data-i18n="place.kaindy">Kaindy Lake</li>
+          </ul>
+          <dl class="tour-facts">
+            <div><dt data-i18n="tours.duration">Duration</dt><dd data-i18n="tour.oneDay.duration">About 17 hours</dd></div>
+          </dl>
+          <div class="tour-price" data-price="one-day"></div>
+          <div class="tour-actions">
+            <a class="btn btn-outline" href="#book" data-enquire="one-day" data-i18n="cta.enquire">Enquire</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="tour reveal" style="--delay:.08s" aria-labelledby="t-bal">
+        <div class="tour-media">
+          <img src="assets/tours/big-almaty-lake-alma-arasan.jpg" alt="Guests waving with the Kazakh flag above Big Almaty Lake" data-i18n-attr="alt:tour.bal.alt" width="1280" height="720" style="object-position:45% 50%" loading="lazy" decoding="async" onerror="this.hidden=true">
+        </div>
+        <div class="tour-body">
+          <p class="bearing"><span class="dial" style="--bearing:170deg" aria-hidden="true"></span><span data-i18n="dir.south">South of Almaty</span></p>
+          <h3 id="t-bal" data-tour-title="bal" data-i18n="tour.bal.title">Big Almaty Lake &amp; Alma-Arasan</h3>
+          <p data-i18n="tour.bal.desc">A turquoise lake high in the mountains above the city, then the Alma-Arasan gorge. Choose it with or without lunch.</p>
+          <ul class="stops" aria-label="Stops" data-i18n-attr="aria-label:tours.stops">
+            <li data-i18n="place.bal">Big Almaty Lake</li>
+            <li data-i18n="place.almaArasan">Alma-Arasan gorge</li>
+          </ul>
+          <dl class="tour-facts">
+            <div><dt data-i18n="tours.duration">Duration</dt><dd data-i18n="tour.bal.duration">About 8 hours</dd></div>
+          </dl>
+          <div class="tour-price" data-price="bal-lunch bal" data-price-names="withLunch noLunch"></div>
+          <div class="tour-actions">
+            <a class="btn btn-outline" href="#book" data-enquire="bal" data-i18n="cta.enquire">Enquire</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="tour reveal" style="--delay:.16s" aria-labelledby="t-issyk">
+        <div class="tour-media">
+          <img src="assets/tours/issyk-lake-bear-waterfall.jpg" alt="A tour group with the Kazakh flag on the shore of Issyk Lake" data-i18n-attr="alt:tour.issyk.alt" width="1280" height="720" style="object-position:24% 50%" loading="lazy" decoding="async" onerror="this.hidden=true">
+        </div>
+        <div class="tour-body">
+          <p class="bearing"><span class="dial" style="--bearing:85deg" aria-hidden="true"></span><span data-i18n="dir.east">East of Almaty</span></p>
+          <h3 id="t-issyk" data-tour-title="issyk" data-i18n="tour.issyk.title">Issyk Lake &amp; Bear Waterfall</h3>
+          <p data-i18n="tour.issyk.desc">A calm mountain lake and a waterfall tucked away in a gorge, both within easy reach of the city.</p>
+          <dl class="tour-facts">
+            <div><dt data-i18n="tours.duration">Duration</dt><dd data-i18n="tour.issyk.duration">8 to 10 hours</dd></div>
+            <div><dt data-i18n="tours.price">Price</dt><dd data-i18n="tours.onRequest">On request</dd></div>
+          </dl>
+          <div class="tour-actions">
+            <a class="btn btn-outline" href="#book" data-enquire="issyk" data-i18n="cta.enquire">Enquire</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="tour reveal" aria-labelledby="t-city">
+        <div class="tour-media">
+          <img src="assets/tours/almaty-city-tour.jpg" alt="A traditional Kazakh meal of meat and potatoes served in wooden bowls" data-i18n-attr="alt:tour.city.alt" width="1280" height="960" style="object-position:50% 72%" loading="lazy" decoding="async" onerror="this.hidden=true">
+        </div>
+        <div class="tour-body">
+          <p class="bearing"><span class="dial dial--here" aria-hidden="true"></span><span data-i18n="dir.city">In the city</span></p>
+          <h3 id="t-city" data-tour-title="city" data-i18n="tour.city.title">Almaty City Tour</h3>
+          <p data-i18n="tour.city.desc">Almaty on foot and by metro, with a traditional Kazakh lunch along the way.</p>
+          <ul class="stops" aria-label="Stops" data-i18n-attr="aria-label:tours.stops">
+            <li data-i18n="place.terrenkur">Terrenkur Park</li>
+            <li data-i18n="place.lunch">Kazakh lunch</li>
+            <li data-i18n="place.arbat">Arbat Street</li>
+            <li data-i18n="place.metro">The metro</li>
+            <li data-i18n="place.panfilov">Panfilov Park</li>
+            <li data-i18n="place.bazaar">Green Bazaar</li>
+          </ul>
+          <dl class="tour-facts">
+            <div><dt data-i18n="tours.duration">Duration</dt><dd data-i18n="tour.city.duration">10 to 12 hours</dd></div>
+            <div><dt data-i18n="tours.food">Lunch</dt><dd data-i18n="tour.city.food">Vegetarian options on request</dd></div>
+          </dl>
+          <div class="tour-price" data-price="city"></div>
+          <div class="tour-actions">
+            <a class="btn btn-outline" href="#book" data-enquire="city" data-i18n="cta.enquire">Enquire</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="tour tour--custom reveal" style="--delay:.08s" aria-labelledby="t-custom">
+        <div class="tour-media">
+          <img src="assets/tours/custom-tours.jpg" alt="Two guests sitting on a rock above Big Almaty Lake" data-i18n-attr="alt:tour.custom.alt" width="1280" height="720" style="object-position:45% 50%" loading="lazy" decoding="async" onerror="this.hidden=true">
+        </div>
+        <div class="tour-body">
+          <p class="bearing"><span class="dial dial--any" aria-hidden="true"></span><span data-i18n="dir.any">Anywhere in Kazakhstan</span></p>
+          <h3 id="t-custom" data-tour-title="custom" data-i18n="tour.custom.title">Custom Tours</h3>
+          <p data-i18n="tour.custom.desc">Tell us where you'd like to go, and we'll plan the trip with you, anywhere inside Kazakhstan, around your dates, interests and group.</p>
+          <p class="custom-note" data-i18n="tour.custom.note">We don't run tours that cross into other countries.</p>
+          <p class="custom-price" data-i18n="tours.customPrice">The price depends on your route and group size; we'll send a quote.</p>
+          <div class="tour-actions">
+            <a class="btn btn-primary" href="#book" data-enquire="custom" data-i18n="cta.planCustom">Plan a custom tour</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     5. TWO-DAY ITINERARY
+     ========================================================= -->
+<section class="section dark" id="itinerary" aria-labelledby="itinerary-title">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <h2 id="itinerary-title" data-i18n="it.title">Two days, step by step</h2>
+      <p data-i18n="it.intro">Here's how the Two-Day Canyons &amp; Lakes trip usually runs. Times can shift a little with the season, the roads and the group.</p>
+    </div>
+
+    <div class="days">
+      <article class="day reveal" aria-labelledby="day1-title">
+        <h3 id="day1-title"><span class="day-num" data-i18n="it.day1">Day 1</span><span data-i18n="it.day1Title">Canyons and the yurt camp</span></h3>
+        <ol class="timeline">
+          <li><span class="tl-time" data-i18n="it.d1t1">06:00 winter<br>07:00 summer</span>
+            <div class="tl-body"><p class="tl-title" data-i18n="it.d1s1">Pickup in Almaty</p></div></li>
+          <li><span class="tl-time" data-i18n="it.d1t2">After ~1.5 h</span>
+            <div class="tl-body"><p class="tl-title" data-i18n="it.d1s2">Rest stop on the road</p></div></li>
+          <li><span class="tl-time" data-i18n="it.d1t3">After ~3 h</span>
+            <div class="tl-body"><p class="tl-title" data-i18n="it.d1s3">Charyn Canyon</p><p class="tl-text" data-i18n="it.d1s3t">Time to walk among the canyon walls and take photos.</p></div></li>
+          <li><span class="tl-time" data-i18n="it.d1t4">Then</span>
+            <div class="tl-body"><p class="tl-title" data-i18n="it.d1s4">Lunch</p></div></li>
+          <li><span class="tl-time" data-i18n="it.d1t5">After lunch</span>
+            <div class="tl-body"><p class="tl-title" data-i18n="it.d1s5">Black Canyon</p></div></li>
+          <li><span class="tl-time" data-i18n="it.d1t6">Later</span>
+            <div class="tl-body"><p class="tl-title" data-i18n="it.d1s6">Arrival at the yurt camp</p></div></li>
+          <li><span class="tl-time" data-i18n="it.d1t7">Evening</span>
+            <div class="tl-body"><p class="tl-title" data-i18n="it.d1s7">Bonfire, songs and dinner</p></div></li>
+        </ol>
+        <div class="overnight">
+          <svg class="icon" aria-hidden="true"><use href="#i-yurt"/></svg>
+          <p data-i18n="it.overnight">Overnight in modern yurts: traditional Kazakh on the outside, with a private toilet and shower inside.</p>
+        </div>
+      </article>
+
+      <article class="day reveal" style="--delay:.1s" aria-labelledby="day2-title">
+        <h3 id="day2-title"><span class="day-num" data-i18n="it.day2">Day 2</span><span data-i18n="it.day2Title">Mountain lakes and Moon Canyon</span></h3>
+        <ol class="timeline">
+          <li><span class="tl-time">08:00</span>
+            <div class="tl-body"><p class="tl-title" data-i18n="it.d2s1">Breakfast</p></div></li>
+          <li><span class="tl-time">09:30</span>
+            <div class="tl-body"><p class="tl-title" data-i18n="it.d2s2">Kolsai Lake</p><p class="tl-text" data-i18n="it.d2s2t">About 3 hours</p></div></li>
+          <li><span class="tl-time">12:30</span>
+            <div class="tl-body"><p class="tl-title" data-i18n="it.d2s3">Lunch</p></div></li>
+          <li><span class="tl-time">14:00</span>
+            <div class="tl-body"><p class="tl-title" data-i18n="it.d2s4">Kaindy Lake</p><p class="tl-text" data-i18n="it.d2s4t">About 1.5 hours</p></div></li>
+          <li><span class="tl-time">17:00</span>
+            <div class="tl-body"><p class="tl-title" data-i18n="it.d2s5">Moon Canyon</p><p class="tl-text" data-i18n="it.d2s5t">About 20 minutes</p></div></li>
+          <li><span class="tl-time">19:00–20:00</span>
+            <div class="tl-body"><p class="tl-title" data-i18n="it.d2s6">Back in Almaty</p><p class="tl-text" data-i18n="it.d2s6t">After a rest stop on the way</p></div></li>
+        </ol>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     6. FLEET
+     ========================================================= -->
+<section class="section" id="fleet" aria-labelledby="fleet-title">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <h2 id="fleet-title" data-i18n="fleet.title">A comfortable ride for any group</h2>
+      <p data-i18n="fleet.intro">We match the vehicle to the size of your group, up to 16 people, so everyone travels in comfort.</p>
+    </div>
+    <div class="fleet-card reveal">
+      <table class="fleet-table">
+        <caption class="sr-only" data-i18n="fleet.caption">Vehicles by group size</caption>
+        <thead>
+          <tr>
+            <th scope="col" data-i18n="fleet.colGroup">Group size</th>
+            <th scope="col" data-i18n="fleet.colVehicle">Vehicle</th>
+            <th scope="col" data-i18n="fleet.colFor">Good for</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row"><span class="seats" data-i18n="fleet.r1g">1 to 5 guests</span></th>
+            <td class="vehicle" data-label="Vehicle" data-i18n-attr="data-label:fleet.colVehicle">Toyota Alphard</td>
+            <td data-label="Good for" data-i18n-attr="data-label:fleet.colFor" data-i18n="fleet.r1f">Solo travellers, couples and families</td>
+          </tr>
+          <tr>
+            <th scope="row"><span class="seats" data-i18n="fleet.r2g">5 to 10 guests</span></th>
+            <td class="vehicle" data-label="Vehicle" data-i18n-attr="data-label:fleet.colVehicle" data-i18n="fleet.r2v">Toyota Hiace, top class</td>
+            <td data-label="Good for" data-i18n-attr="data-label:fleet.colFor" data-i18n="fleet.r2f">Families and groups of friends</td>
+          </tr>
+          <tr>
+            <th scope="row"><span class="seats" data-i18n="fleet.r3g">11 to 16 guests</span></th>
+            <td class="vehicle" data-label="Vehicle" data-i18n-attr="data-label:fleet.colVehicle">Mercedes-Benz Sprinter</td>
+            <td data-label="Good for" data-i18n-attr="data-label:fleet.colFor" data-i18n="fleet.r3f">Larger groups</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     7. YOUR GUIDE
+     ========================================================= -->
+<section class="section guide" id="guide" aria-labelledby="guide-title">
+  <div class="wrap guide-grid">
+    <div class="guide-intro reveal">
+      <h2 id="guide-title"><span class="guide-kicker" data-i18n="guide.title">Meet your guide</span> <span class="guide-name" data-i18n="guide.name">Serzhan</span></h2>
+      <p class="guide-role" data-i18n="guide.role">Founder and guide, Kazakh Compass</p>
+    </div>
+    <div class="guide-text reveal" style="--delay:.1s">
+      <p class="lead" data-i18n="guide.p1">I started Kazakh Compass to show travellers the Kazakhstan I love. I'm endlessly curious about Kazakh history and culture, and if a guest asks something I don't know, I look it up properly and come back with the answer.</p>
+      <p data-i18n="guide.p2">On the road I'm part travel buddy, part leader: relaxed, chatty and fun to be around, while keeping the group engaged and the day on track.</p>
+      <p class="guide-langs"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="guide.langs">Tours in English and Russian</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     8. REVIEWS (placeholders)
+     ========================================================= -->
+<section class="section" id="reviews" aria-labelledby="reviews-title">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <h2 id="reviews-title" data-i18n="reviews.title">Guest reviews</h2>
+      <p data-i18n="reviews.intro">Guests' reviews of tours Serzhan has guided for another tour company, from Google, TripAdvisor and GetYourGuide. “…” marks where a review has been shortened.</p>
+    </div>
+    <!-- REVIEWS: real guest reviews, quoted word for word; "…" marks cuts. The cut parts named the other
+         company and its vehicles. Reviews stay in English on the Russian page too (original language).
+         Never add star ratings that aren't in the real review. -->
+    <div class="review-grid">
+      <figure class="review reveal">
+        <blockquote lang="en"><p>This trip was incredibly memorable. Horseback riding, staying in a traditional yurt, and tasting authentic Kazakh cuisine were absolute highlights for me. The natural scenery is breathtaking! … our tour leader guide, the charming Serzhan. He was incredibly informative, sharing insights in a way that was both engaging and clear. I am completely satisfied with this experience and will definitely be back.</p></blockquote>
+        <figcaption>
+          <span class="review-source" data-i18n="reviews.google">Google review</span>
+          <a href="https://maps.app.goo.gl/rLzmWuUREisL4iAWA" target="_blank" rel="noopener"><span data-i18n="reviews.readFull">Read the full review</span><span class="sr-only" data-i18n="ui.newTab">(opens in a new tab)</span></a>
+        </figcaption>
+      </figure>
+      <figure class="review reveal" style="--delay:.08s">
+        <blockquote lang="en"><p>I'm so glad we joined this tour. The itinerary is perfect. … The meals and accommodations are all nice. Especially our tour guide, Sherzhan, he is very nice, reliable and well organized. You will not regret for joining this tour with Sherzhan being your guide.</p></blockquote>
+        <figcaption>
+          <span class="review-source" data-i18n="reviews.tripadvisor">TripAdvisor review</span>
+          <a href="https://www.tripadvisor.ru/Profile/557wongm" target="_blank" rel="noopener"><span data-i18n="reviews.seeTa">See the reviewer on TripAdvisor</span><span class="sr-only" data-i18n="ui.newTab">(opens in a new tab)</span></a>
+        </figcaption>
+      </figure>
+      <figure class="review reveal" style="--delay:.16s">
+        <blockquote lang="en"><p>A truly excellent activity! I did the tour with 3 friends from Germany. Our guide was Serzhan (or spelled something like that). We immediately got along well with him and he always shared a few details, fun facts and stories about the attractions. The tour was very well organized, and we felt we were in good hands at all times. Our guide spoke very good English and even knew some German. … we would gladly do it again!</p></blockquote>
+        <figcaption>
+          <span class="review-source" data-i18n="reviews.gyg">GetYourGuide review</span>
+          <span class="review-meta" data-i18n="reviews.germany">Guest from Germany</span>
+        </figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     9. SEASONS
+     ========================================================= -->
+<section class="section section--tint" id="seasons" aria-labelledby="seasons-title">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <h2 id="seasons-title" data-i18n="seasons.title">Beautiful in every season</h2>
+      <p data-i18n="seasons.intro">There's no wrong time to come. Each season shows you a different side of the country.</p>
+    </div>
+    <div class="season-grid">
+      <article class="season season--spring reveal">
+        <svg class="season-icon" aria-hidden="true"><use href="#i-spring"/></svg>
+        <h3 data-i18n="seasons.spring">Spring</h3>
+        <p class="season-months" data-i18n="seasons.springMonths">March to May</p>
+        <p data-i18n="seasons.springText">Wild tulips across the steppe, apple blossom in the foothills, and Nauryz, the spring new year, celebrated on 21–23 March.</p>
+      </article>
+      <article class="season season--summer reveal" style="--delay:.06s">
+        <svg class="season-icon" aria-hidden="true"><use href="#i-summer"/></svg>
+        <h3 data-i18n="seasons.summer">Summer</h3>
+        <p class="season-months" data-i18n="seasons.summerMonths">June to August</p>
+        <p data-i18n="seasons.summerText">Long, warm days, green valleys and the mountain lakes at their most turquoise. It's peak season, so it's worth booking early.</p>
+      </article>
+      <article class="season season--autumn reveal" style="--delay:.12s">
+        <svg class="season-icon" aria-hidden="true"><use href="#i-autumn"/></svg>
+        <h3 data-i18n="seasons.autumn">Autumn</h3>
+        <p class="season-months" data-i18n="seasons.autumnMonths">September to November</p>
+        <p data-i18n="seasons.autumnText">Golden forests, crisp, clear air and Almaty's apple harvest. The trails are quieter, and it's comfortable weather for walking.</p>
+      </article>
+      <article class="season season--winter reveal" style="--delay:.18s">
+        <svg class="season-icon" aria-hidden="true"><use href="#i-winter"/></svg>
+        <h3 data-i18n="seasons.winter">Winter</h3>
+        <p class="season-months" data-i18n="seasons.winterMonths">December to February</p>
+        <p data-i18n="seasons.winterText">Snowy canyons, frozen lakes and sparkling mountain air. On the two-day trip we set off earlier, at 6:00.</p>
+        <p class="season-note"><svg class="icon" aria-hidden="true"><use href="#i-snow"/></svg><span data-i18n="seasons.winterNote">Bring very warm clothes. It gets well below freezing in the mountains.</span></p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     10. GALLERY
+     ========================================================= -->
+<section class="section" id="gallery" aria-labelledby="gallery-title">
+  <div class="wrap" data-slider>
+    <div class="gallery-head reveal">
+      <div class="section-head">
+        <h2 id="gallery-title" data-i18n="gallery.title">Places we'll take you</h2>
+        <p data-i18n="gallery.intro">Canyons, mountain lakes and snowy peaks, in every season.</p>
+      </div>
+      <div class="gallery-tools">
+        <a class="text-link" href="https://www.instagram.com/kazakh.compass/" target="_blank" rel="noopener"><span data-i18n="gallery.more">More on Instagram</span><span class="sr-only" data-i18n="ui.newTab">(opens in a new tab)</span></a>
+        <div class="slider-btns">
+          <button type="button" class="slider-btn" data-slide="-1" aria-controls="gallery-track" aria-label="Previous photos" data-i18n-attr="aria-label:gallery.prev"><svg class="icon" aria-hidden="true"><use href="#i-prev"/></svg></button>
+          <button type="button" class="slider-btn" data-slide="1" aria-controls="gallery-track" aria-label="Next photos" data-i18n-attr="aria-label:gallery.next"><svg class="icon" aria-hidden="true"><use href="#i-next"/></svg></button>
+        </div>
+      </div>
+    </div>
+    <!-- GALLERY SLIDER: photos in assets/gallery/, photos with guests first. Swipe or use the arrow buttons;
+         clicking a photo opens it large in the photo viewer (the <dialog id="lightbox"> near the end of the page).
+         To add a photo, copy a <figure class="slide"> block: set --ar to the photo's shape (16/9 wide, 9/16 tall,
+         4/3 phone landscape), write an alt text and pick a caption key, and add the Russian alt text to the RU list. -->
+    <div class="slider-track reveal" id="gallery-track" tabindex="0" role="region" aria-label="Photo gallery, scroll sideways for more" data-i18n-attr="aria-label:gallery.region">
+      <figure class="slide" style="--ar:16/9"><img src="assets/gallery/kaindy-lake-group.jpg" alt="A tour group holding the Kazakh flag on the pier at Kaindy Lake" data-i18n-attr="alt:gallery.alt1" width="1280" height="720" style="object-position:30% 50%" loading="lazy" decoding="async" onerror="this.hidden=true"><figcaption data-i18n="place.kaindy">Kaindy Lake</figcaption></figure>
+      <figure class="slide" style="--ar:16/9"><img src="assets/gallery/big-almaty-lake-group.jpg" alt="Guests waving with the Kazakh flag above Big Almaty Lake" data-i18n-attr="alt:gallery.alt2" width="1280" height="720" style="object-position:45% 50%" loading="lazy" decoding="async" onerror="this.hidden=true"><figcaption data-i18n="place.bal">Big Almaty Lake</figcaption></figure>
+      <figure class="slide" style="--ar:16/9"><img src="assets/gallery/issyk-lake-group.jpg" alt="A tour group with the Kazakh flag on the shore of Issyk Lake" data-i18n-attr="alt:gallery.alt3" width="1280" height="720" style="object-position:25% 50%" loading="lazy" decoding="async" onerror="this.hidden=true"><figcaption data-i18n="place.issyk">Issyk Lake</figcaption></figure>
+      <figure class="slide" style="--ar:16/9"><img src="assets/gallery/big-almaty-lake-winter-group.jpg" alt="A group with the Kazakh flag in the snow by frozen Big Almaty Lake" data-i18n-attr="alt:gallery.alt4" width="1280" height="720" style="object-position:38% 50%" loading="lazy" decoding="async" onerror="this.hidden=true"><figcaption data-i18n="cap.balWinter">Big Almaty Lake in winter</figcaption></figure>
+      <figure class="slide" style="--ar:4/3"><img src="assets/gallery/issyk-lake-tour-group.jpg" alt="A group of guests with the Kazakh flag at a mountain viewpoint" data-i18n-attr="alt:gallery.altIssyk2" width="1280" height="960" style="object-position:48% 60%" loading="lazy" decoding="async" onerror="this.hidden=true"><figcaption data-i18n="cap.issykTour">Issyk Lake tour</figcaption></figure>
+      <figure class="slide" style="--ar:16/9"><img src="assets/gallery/black-canyon-swing.jpg" alt="A guest on a swing above Black Canyon" data-i18n-attr="alt:gallery.alt5" width="1280" height="720" style="object-position:62% 50%" loading="lazy" decoding="async" onerror="this.hidden=true"><figcaption data-i18n="place.black">Black Canyon</figcaption></figure>
+      <figure class="slide" style="--ar:16/9"><img src="assets/gallery/big-almaty-lake-couple.jpg" alt="Two guests sitting on a rock above Big Almaty Lake" data-i18n-attr="alt:gallery.alt6" width="1280" height="720" style="object-position:45% 50%" loading="lazy" decoding="async" onerror="this.hidden=true"><figcaption data-i18n="place.bal">Big Almaty Lake</figcaption></figure>
+      <figure class="slide" style="--ar:9/16"><img src="assets/gallery/kolsai-lake-boating.jpg" alt="Pedal boats on Kolsai Lake below spruce-covered hills" data-i18n-attr="alt:gallery.alt7" width="720" height="1280" loading="lazy" decoding="async" onerror="this.hidden=true"><figcaption data-i18n="place.kolsai">Kolsai Lake</figcaption></figure>
+      <figure class="slide" style="--ar:4/3"><img src="assets/gallery/kazakh-lunch-almaty.jpg" alt="A traditional Kazakh meal of meat and potatoes served in wooden bowls" data-i18n-attr="alt:gallery.altLunch" width="1280" height="960" style="object-position:50% 70%" loading="lazy" decoding="async" onerror="this.hidden=true"><figcaption data-i18n="cap.lunch">Kazakh lunch in Almaty</figcaption></figure>
+      <figure class="slide" style="--ar:3/2"><img src="assets/gallery/charyn-canyon-winter.jpg" alt="Charyn Canyon's red cliffs dusted with snow" data-i18n-attr="alt:gallery.alt8" width="1400" height="932" loading="lazy" decoding="async" onerror="this.hidden=true"><figcaption data-i18n="cap.charynWinter">Charyn Canyon in winter</figcaption></figure>
+      <figure class="slide" style="--ar:16/9"><img src="assets/gallery/big-almaty-lake-summer.jpg" alt="Turquoise Big Almaty Lake between snowy mountains" data-i18n-attr="alt:gallery.alt9" width="1280" height="720" loading="lazy" decoding="async" onerror="this.hidden=true"><figcaption data-i18n="place.bal">Big Almaty Lake</figcaption></figure>
+      <figure class="slide" style="--ar:4/3"><img src="assets/gallery/kaindy-lake-winter.jpg" alt="Kaindy Lake in winter, with sunken spruce trunks rising from the water" data-i18n-attr="alt:gallery.alt10" width="1320" height="990" loading="lazy" decoding="async" onerror="this.hidden=true"><figcaption data-i18n="cap.kaindyWinter">Kaindy Lake in winter</figcaption></figure>
+      <figure class="slide" style="--ar:9/16"><img src="assets/gallery/kolsai-lake-winter-view.jpg" alt="Frozen Kolsai Lake below snowy peaks" data-i18n-attr="alt:gallery.alt11" width="720" height="1280" loading="lazy" decoding="async" onerror="this.hidden=true"><figcaption data-i18n="cap.kolsaiWinter">Kolsai Lake in winter</figcaption></figure>
+      <figure class="slide" style="--ar:9/16"><img src="assets/gallery/charyn-canyon.jpg" alt="Red rock towers of Charyn Canyon" data-i18n-attr="alt:gallery.alt12" width="675" height="1200" loading="lazy" decoding="async" onerror="this.hidden=true"><figcaption data-i18n="place.charyn">Charyn Canyon</figcaption></figure>
+      <figure class="slide" style="--ar:9/16"><img src="assets/gallery/big-almaty-lake-winter.jpg" alt="Snow-covered Big Almaty Lake under a bright winter sun" data-i18n-attr="alt:gallery.alt13" width="720" height="1280" loading="lazy" decoding="async" onerror="this.hidden=true"><figcaption data-i18n="cap.balWinter">Big Almaty Lake in winter</figcaption></figure>
+      <figure class="slide" style="--ar:2/3"><img src="assets/gallery/kaindy-lake-summer.jpg" alt="Turquoise water of Kaindy Lake below spruce-covered slopes" data-i18n-attr="alt:gallery.alt14" width="800" height="1200" loading="lazy" decoding="async" onerror="this.hidden=true"><figcaption data-i18n="place.kaindy">Kaindy Lake</figcaption></figure>
+      <figure class="slide" style="--ar:2/3"><img src="assets/gallery/snowy-peaks.jpg" alt="Snowy peaks above a spruce forest" data-i18n-attr="alt:gallery.alt15" width="800" height="1200" loading="lazy" decoding="async" onerror="this.hidden=true"><figcaption data-i18n="cap.mountains">Mountains in winter</figcaption></figure>
+      <figure class="slide" style="--ar:9/16"><img src="assets/gallery/kolsai-lake-winter.jpg" alt="Frozen Kolsai Lake between forested mountains" data-i18n-attr="alt:gallery.alt16" width="675" height="1200" loading="lazy" decoding="async" onerror="this.hidden=true"><figcaption data-i18n="cap.kolsaiWinter">Kolsai Lake in winter</figcaption></figure>
+      <figure class="slide" style="--ar:2/3"><img src="assets/gallery/big-almaty-lake.jpg" alt="A traveller on a rock above turquoise Big Almaty Lake" data-i18n-attr="alt:gallery.alt17" width="800" height="1200" loading="lazy" decoding="async" onerror="this.hidden=true"><figcaption data-i18n="place.bal">Big Almaty Lake</figcaption></figure>
+      <figure class="slide" style="--ar:5/8"><img src="assets/gallery/shymbulak-skiing.jpg" alt="A skier on a steep snowy slope at Shymbulak" data-i18n-attr="alt:gallery.alt18" width="757" height="1200" loading="lazy" decoding="async" onerror="this.hidden=true"><figcaption data-i18n="place.shymbulak">Shymbulak</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     11. ROUTE MAPS
+     ========================================================= -->
+<section class="section section--tint" id="routes" aria-labelledby="routes-title">
+  <div class="wrap routes-grid">
+    <div class="routes-text reveal">
+      <h2 id="routes-title" data-i18n="routes.title">See your route before you go</h2>
+      <p data-i18n="routes.intro">We share a route map for each trip, so you know where you're heading and how the day fits together. Here's the loop for the Two-Day Canyons &amp; Lakes tour.</p>
+      <p class="route-start" data-i18n="routes.start">Start and finish: Almaty</p>
+      <ol class="route-stops">
+        <li data-i18n="place.charyn">Charyn Canyon</li>
+        <li data-i18n="place.black">Black Canyon</li>
+        <li><span><span data-i18n="routes.camp">Yurt camp</span> <small data-i18n="routes.overnight">(overnight)</small></span></li>
+        <li class="d2" data-i18n="place.kolsai">Kolsai Lake</li>
+        <li class="d2" data-i18n="place.kaindy">Kaindy Lake</li>
+        <li class="d2" data-i18n="place.moon">Moon Canyon</li>
+      </ol>
+    </div>
+
+    <!-- ROUTE MAP PLACEHOLDER: set routeMapEmbedUrl in OWNER SETTINGS (bottom of this file) to an embeddable map link,
+         for example a Google My Maps "Embed on my site" URL. The schematic below is then replaced by the live map. -->
+    <figure class="map-frame reveal" style="--delay:.1s" id="route-map" data-placeholder="route-map">
+      <svg viewBox="0 0 680 420" role="img" aria-labelledby="map-title">
+        <title id="map-title" data-i18n="routes.mapTitle">Schematic loop of the two-day route: Almaty, Charyn Canyon, Black Canyon, yurt camp, Kolsai Lake, Kaindy Lake, Moon Canyon, back to Almaty</title>
+        <rect width="680" height="420" fill="#FFFBF4"/>
+        <g fill="none" stroke="#173A2E" stroke-opacity=".07" stroke-width="1.5">
+          <ellipse cx="340" cy="210" rx="320" ry="190"/><ellipse cx="340" cy="210" rx="262" ry="150"/>
+          <ellipse cx="340" cy="210" rx="200" ry="110"/><ellipse cx="340" cy="210" rx="126" ry="64"/>
+        </g>
+        <path d="M0 420 74 362 128 384 200 332 264 372 340 320 418 372 482 334 550 378 614 344 680 372V420z" fill="#A9C1A0" fill-opacity=".28"/>
+        <!-- Day 1 -->
+        <path d="M84 210C84 150 124 120 180 120H500C556 120 596 150 596 210" fill="none" stroke="#B85A33" stroke-width="7" stroke-linecap="round"/>
+        <!-- Day 2 -->
+        <path d="M596 210C596 270 556 300 500 300H180C124 300 84 270 84 210" fill="none" stroke="#2E5E4E" stroke-width="7" stroke-linecap="round" stroke-dasharray="1 14"/>
+        <path d="M596 210C596 270 556 300 500 300H180C124 300 84 270 84 210" fill="none" stroke="#2E5E4E" stroke-width="3" stroke-opacity=".5"/>
+        <!-- Almaty -->
+        <circle cx="84" cy="210" r="24" fill="#173A2E"/>
+        <path d="M84 194 90 210 84 226 78 210z" fill="#E8B44A"/>
+        <text class="map-label" x="120" y="215" data-i18n="routes.almaty">Almaty</text>
+        <!-- Stops -->
+        <g stroke-width="5">
+          <circle cx="250" cy="120" r="20" fill="#FFFBF4" stroke="#B85A33"/>
+          <circle cx="430" cy="120" r="20" fill="#FFFBF4" stroke="#B85A33"/>
+          <circle cx="596" cy="210" r="20" fill="#FFFBF4" stroke="#B85A33"/>
+          <circle cx="490" cy="300" r="20" fill="#FFFBF4" stroke="#2E5E4E"/>
+          <circle cx="340" cy="300" r="20" fill="#FFFBF4" stroke="#2E5E4E"/>
+          <circle cx="190" cy="300" r="20" fill="#FFFBF4" stroke="#2E5E4E"/>
+        </g>
+        <g class="map-num">
+          <text x="250" y="121" fill="#9C4724">1</text><text x="430" y="121" fill="#9C4724">2</text><text x="596" y="211" fill="#9C4724">3</text>
+          <text x="490" y="301" fill="#2E5E4E">4</text><text x="340" y="301" fill="#2E5E4E">5</text><text x="190" y="301" fill="#2E5E4E">6</text>
+        </g>
+        <g class="map-label" text-anchor="middle">
+          <text x="250" y="84" data-i18n="place.charyn">Charyn Canyon</text>
+          <text x="430" y="84" data-i18n="place.black">Black Canyon</text>
+          <text x="490" y="350" data-i18n="place.kolsai">Kolsai Lake</text>
+          <text x="340" y="350" data-i18n="place.kaindy">Kaindy Lake</text>
+          <text x="190" y="350" data-i18n="place.moon">Moon Canyon</text>
+        </g>
+        <text class="map-label" x="562" y="215" text-anchor="end" data-i18n="routes.camp">Yurt camp</text>
+        <!-- Legend -->
+        <g class="map-legend">
+          <line x1="272" y1="196" x2="304" y2="196" stroke="#B85A33" stroke-width="7" stroke-linecap="round"/>
+          <text x="316" y="201" data-i18n="it.day1">Day 1</text>
+          <line x1="272" y1="228" x2="304" y2="228" stroke="#2E5E4E" stroke-width="3" stroke-opacity=".6"/>
+          <text x="316" y="233" data-i18n="it.day2">Day 2</text>
+        </g>
+      </svg>
+      <figcaption data-i18n="routes.note">Schematic route, not to scale.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- =========================================================
+     12. FAQ
+     ========================================================= -->
+<section class="section" id="faq" aria-labelledby="faq-title">
+  <div class="wrap faq-grid">
+    <div class="faq-aside reveal">
+      <h2 id="faq-title" data-i18n="faq.title">Good to know</h2>
+      <p data-i18n="faq.intro">Can't find your question here? Message us on WhatsApp and we'll be happy to help.</p>
+      <a class="btn btn-forest js-whatsapp" href="https://wa.me/" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-wa"/></svg><span data-i18n="faq.ask">Ask a question</span><span class="sr-only" data-i18n="ui.newTab">(opens in a new tab)</span></a>
+    </div>
+    <div class="faq-list reveal" style="--delay:.08s">
+      <details>
+        <summary data-i18n="faq.q1">What's included in the price?</summary>
+        <div class="faq-answer"><p data-i18n="faq.a1">Transport, accommodation on overnight trips, meals and your guide. The Big Almaty Lake tour can also be booked without lunch. Before you book, we'll confirm exactly what's included in your tour.</p></div>
+      </details>
+      <details>
+        <summary data-i18n="faq.q9">Will other travellers join our tour?</summary>
+        <div class="faq-answer"><p data-i18n="faq.a9">No. Every Kazakh Compass tour is private, so your group is only you and the people you bring. Coming with your family and don't want strangers along? Travelling with a friend and want it to be just the two of you? Travelling alone and don't want to join anyone else? Then it's just you and your guide. That's what a private tour is for. We don't run shared group tours.</p></div>
+      </details>
+      <details>
+        <summary data-i18n="faq.q8">Are your prices per person or per group?</summary>
+        <div class="faq-answer"><p data-i18n="faq.a8">Per group, since every tour is private. Each tour has one price for your whole group, in US dollars (USD), and it depends on how many of you are coming, up to 16. Choose your group size in the Tours section to see the price of each tour.</p></div>
+      </details>
+      <details>
+        <summary data-i18n="faq.q2">What should I bring?</summary>
+        <div class="faq-answer"><p data-i18n="faq.a2">Comfortable walking shoes, layers you can add or take off, a sun hat, sunglasses and sunscreen, a refillable water bottle, your passport and any personal medication. In winter, bring very warm clothes, a hat and gloves.</p></div>
+      </details>
+      <details>
+        <summary data-i18n="faq.q3">Is there an age or fitness requirement?</summary>
+        <div class="faq-answer"><p data-i18n="faq.a3">Our tours are made for ordinary travellers, not athletes. We walk at a relaxed pace, and you can take a break whenever you need one. Travelling with young children or older relatives, or have a health condition? Tell us before you book, and we'll suggest the right tour and plan around it.</p></div>
+      </details>
+      <details>
+        <summary data-i18n="faq.q4">Do your guides speak English?</summary>
+        <div class="faq-answer"><p data-i18n="faq.a4">Yes. Our tours are guided in English, and in Russian if you prefer.</p></div>
+      </details>
+      <details>
+        <summary data-i18n="faq.q5">Are vegetarian meals available?</summary>
+        <div class="faq-answer"><p data-i18n="faq.a5">Yes, vegetarian options are available on request. Let us know about any dietary needs when you book.</p></div>
+      </details>
+      <details>
+        <summary data-i18n="faq.q6">How does the deposit work?</summary>
+        <div class="faq-answer"><p data-i18n="faq.a6">A 30% deposit secures your booking. We'll share the full payment and cancellation terms with you before you pay anything.</p></div>
+      </details>
+      <details>
+        <summary data-i18n="faq.q7">Can you plan a custom tour?</summary>
+        <div class="faq-answer"><p data-i18n="faq.a7">Yes! We can plan a trip anywhere inside Kazakhstan around your dates, interests and group. We don't run tours that cross into other countries.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     13. BOOKING
+     ========================================================= -->
+<section class="section dark" id="book" aria-labelledby="book-title">
+  <div class="wrap book-grid">
+    <div class="book-intro reveal">
+      <h2 id="book-title" data-i18n="book.title">Let's plan your trip</h2>
+      <p data-i18n="book.intro">The quickest way to book is a WhatsApp message. Tell us your dates, group size and the tour you like, and we'll get back to you with the details.</p>
+      <p class="selected-tour" id="selected-tour" hidden>
+        <span data-i18n="book.selected">You're asking about:</span>
+        <strong id="selected-tour-name"></strong>
+        <button type="button" class="link-btn" id="clear-tour" data-i18n="book.clear">Clear</button>
+      </p>
+      <p class="book-checklist-title" data-i18n="book.listTitle">What to include in your message</p>
+      <ul class="checklist">
+        <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="book.l1">Your dates</span></li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="book.l2">How many people are coming</span></li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="book.l3">The tour you're interested in</span></li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="book.l4">Any dietary or health needs</span></li>
+      </ul>
+    </div>
+
+    <div class="contact-stack reveal" style="--delay:.1s">
+      <div class="contact-main">
+        <h3 data-i18n="book.waTitle">WhatsApp</h3>
+        <p data-i18n="book.waText">Our main contact for bookings and questions.</p>
+        <!-- The number is set once, in OWNER SETTINGS (whatsappNumber), and shown here as written there. -->
+        <p class="wa-number" id="wa-number" hidden></p>
+        <a class="btn js-whatsapp" href="https://wa.me/" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-wa"/></svg><span data-i18n="cta.whatsapp">Message us on WhatsApp</span><span class="sr-only" data-i18n="ui.newTab">(opens in a new tab)</span></a>
+      </div>
+      <div class="contact-alt">
+        <a class="contact-link" href="https://www.instagram.com/kazakh.compass/" target="_blank" rel="noopener">
+          <svg class="icon" aria-hidden="true"><use href="#i-ig"/></svg>
+          <span><span class="contact-name">Instagram</span><span class="contact-handle">@kazakh.compass</span><span class="sr-only" data-i18n="ui.newTab">(opens in a new tab)</span></span>
+        </a>
+        <a class="contact-link" href="https://www.tiktok.com/@kazakh.compass" target="_blank" rel="noopener">
+          <svg class="icon" aria-hidden="true"><use href="#i-tt"/></svg>
+          <span><span class="contact-name">TikTok</span><span class="contact-handle">@kazakh.compass</span><span class="sr-only" data-i18n="ui.newTab">(opens in a new tab)</span></span>
+        </a>
+      </div>
+      <div class="deposit">
+        <h3 data-i18n="book.depTitle">Deposit and payment</h3>
+        <p data-i18n-html="book.dep1"><strong>A 30% deposit</strong> secures your booking.</p>
+        <!-- CANCELLATION TERMS PLACEHOLDER: replace "to be shared before payment" once the terms are final. -->
+        <p data-i18n="book.dep2" data-placeholder="cancellation-terms">Full cancellation and payment terms: to be shared before payment.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- =========================================================
+     14. FOOTER
+     ========================================================= -->
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <p class="footer-brand"><img src="assets/brand/logo-horizontal-on-dark.svg" alt="Kazakh Compass" width="246" height="40"></p>
+      <p data-i18n="footer.tagline">Tours from Almaty to every corner of Kazakhstan.</p>
+    </div>
+    <nav class="footer-nav" aria-label="Footer" data-i18n-attr="aria-label:ui.footerNav">
+      <ul>
+        <li><a href="#about" data-i18n="nav.about">About</a></li>
+        <li><a href="#tours" data-i18n="nav.tours">Tours</a></li>
+        <li><a href="#itinerary" data-i18n="nav.itinerary">Itinerary</a></li>
+        <li><a href="#seasons" data-i18n="nav.seasons">Seasons</a></li>
+        <li><a href="#gallery" data-i18n="nav.gallery">Gallery</a></li>
+        <li><a href="#faq" data-i18n="nav.faq">FAQ</a></li>
+        <li><a href="#book" data-i18n="nav.book">Book</a></li>
+      </ul>
+    </nav>
+    <div class="footer-social">
+      <ul>
+        <li><a class="js-whatsapp" href="https://wa.me/" target="_blank" rel="noopener">WhatsApp<span class="sr-only" data-i18n="ui.newTab">(opens in a new tab)</span></a></li>
+        <li><a href="https://www.instagram.com/kazakh.compass/" target="_blank" rel="noopener">Instagram<span class="sr-only" data-i18n="ui.newTab">(opens in a new tab)</span></a></li>
+        <li><a href="https://www.tiktok.com/@kazakh.compass" target="_blank" rel="noopener">TikTok<span class="sr-only" data-i18n="ui.newTab">(opens in a new tab)</span></a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-base">
+    <p>© 2026 Kazakh Compass. <span data-i18n="footer.place">Almaty, Kazakhstan</span></p>
+  </div>
+</footer>
+
+<!-- PHOTO VIEWER: opens when a gallery photo is clicked. Arrow buttons, keyboard arrows or a swipe move
+     between photos; Esc, the close button or a click on the dark background closes it. -->
+<dialog class="lightbox" id="lightbox" aria-label="Photo viewer" data-i18n-attr="aria-label:lb.label">
+  <div class="lb-inner">
+    <button type="button" class="lb-btn lb-close" data-lb="close" aria-label="Close" data-i18n-attr="aria-label:lb.close"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+    <button type="button" class="lb-btn lb-prev" data-lb="-1" aria-label="Previous photo" data-i18n-attr="aria-label:lb.prev"><svg class="icon" aria-hidden="true"><use href="#i-prev"/></svg></button>
+    <figure class="lb-figure">
+      <img class="lb-img" alt="">
+      <figcaption class="lb-caption" aria-live="polite"><span class="lb-text"></span><span class="lb-count"></span></figcaption>
+    </figure>
+    <button type="button" class="lb-btn lb-next" data-lb="1" aria-label="Next photo" data-i18n-attr="aria-label:lb.next"><svg class="icon" aria-hidden="true"><use href="#i-next"/></svg></button>
+  </div>
+</dialog>
+
+<script>
+/* ==========================================================================
+   OWNER SETTINGS: edit these values. Everything else updates automatically.
+   ========================================================================== */
+const SITE = {
+  // Business WhatsApp number with the country code. Shown as written in the booking section;
+  // the links use the digits only (https://wa.me/77058054367).
+  whatsappNumber: '+7 705 805 4367',
+
+  // Largest group we take. The "How many people?" picker in Tours goes from 1 to this number.
+  maxGroupSize: 16,
+
+  // The group size the picker starts on.
+  defaultGroupSize: 2,
+
+  // Optional: an embeddable map URL for the route map (e.g. Google My Maps > Share > Embed on my site > the src link).
+  // Leave empty to show the built-in schematic.
+  routeMapEmbedUrl: '',
+};
+
+/* PRICES: whole-group prices in US dollars (USD), not per person.
+   Each line is [from, to, price]: the price for a group of "from" to "to" people.
+   Every group size from 1 to maxGroupSize needs a line. Write numbers without spaces, commas or $.
+   The names (two-day, one-day, ...) match data-price on the tour cards. A tour without a line here
+   (Issyk Lake, custom tours) shows its own text instead. */
+const PRICES = {
+  // Two-Day Canyons & Lakes (Charyn, Kolsai, Kaindy)
+  'two-day': [[1, 4, 1408], [5, 8, 1826], [9, 12, 2057], [13, 16, 2307]],
+
+  // Canyons & Lakes in One Day (Charyn, Kolsai, Kaindy)
+  'one-day': [[1, 4, 473], [5, 5, 779], [6, 6, 789], [7, 7, 800], [8, 8, 808],
+              [9, 9, 819], [10, 10, 829], [11, 11, 839], [12, 12, 845],
+              [13, 13, 852], [14, 14, 858], [15, 15, 864], [16, 16, 870]],
+
+  // Big Almaty Lake & Alma-Arasan, with lunch
+  'bal-lunch': [[1, 4, 483], [5, 5, 552], [6, 6, 577], [7, 7, 604], [8, 8, 631],
+                [9, 9, 756], [10, 10, 783], [11, 11, 808], [12, 12, 835],
+                [13, 13, 962], [14, 14, 987], [15, 15, 1014], [16, 16, 1039]],
+
+  // Big Almaty Lake & Alma-Arasan, without lunch
+  'bal': [[1, 4, 406], [5, 6, 477], [7, 7, 479], [8, 8, 481],
+          [9, 9, 581], [10, 10, 583], [11, 11, 585], [12, 12, 587],
+          [13, 14, 687], [15, 16, 691]],
+
+  // Almaty City Tour
+  'city': [[1, 4, 282], [5, 7, 682], [8, 10, 687], [11, 16, 696]],
+
+  // Shymbulak & Kok-Tobe: prices from the owner's list, but there is no tour card for it yet,
+  // so nothing on the page shows these. A card with data-price="shymbulak-koktobe" would.
+  'shymbulak-koktobe': [[1, 4, 317], [5, 6, 417], [7, 8, 419], [9, 10, 421],
+                        [11, 12, 423], [13, 14, 425], [15, 16, 427]],
+};
+
+/* ==========================================================================
+   Russian translations. English text lives in the HTML above; each key here
+   matches a data-i18n / data-i18n-html / data-i18n-attr key in the page.
+   ========================================================================== */
+const RU = {
+  'meta.title': 'Kazakh Compass | Частные туры из Алматы «всё включено»',
+  'meta.desc': 'Частные авторские туры из Алматы: Чарынский каньон, озёра Кольсай и Каинды, Большое Алматинское озеро и ночь в юрте. Без посторонних в группе. Всё включено: транспорт, проживание и питание.',
+  'meta.ogTitle': 'Kazakh Compass | Частные туры из Алматы «всё включено»',
+  'meta.ogDesc': 'Частные туры к каньонам и горным озёрам с ночёвкой в юрте и местным гидом. Транспорт, проживание и питание включены.',
+
+  'ui.skip': 'Перейти к содержанию',
+  'ui.home': 'Kazakh Compass, наверх страницы',
+  'ui.mainNav': 'Основное меню',
+  'ui.footerNav': 'Меню в подвале',
+  'ui.language': 'Язык',
+  'ui.newTab': '(откроется в новой вкладке)',
+
+  'nav.about': 'О нас',
+  'nav.tours': 'Туры',
+  'nav.itinerary': 'Программа',
+  'nav.seasons': 'Сезоны',
+  'nav.gallery': 'Галерея',
+  'nav.faq': 'Вопросы',
+  'nav.book': 'Бронь',
+
+  'hero.alt': 'Зелёная горная долина под заснеженными вершинами',
+  'hero.title': 'Казахстан глазами местного друга',
+  'hero.sub': 'Каньоны, горные озёра и ночь в юрте — с выездом из Алматы.',
+  'hero.private': 'Только частные туры — без посторонних в вашей группе',
+  'hero.note': 'Всё включено: транспорт, проживание и питание',
+  'cta.whatsapp': 'Написать в WhatsApp',
+  'cta.explore': 'Смотреть туры',
+  'cta.enquire': 'Оставить заявку',
+  'cta.planCustom': 'Спланировать свой тур',
+
+  'about.title': 'Компас для огромной страны',
+  'about.p1': 'Казахстан — девятая по площади страна мира, и он красив в любое время года: красные каньоны, ледниковые озёра, бескрайняя степь и город в окружении снежных вершин. Kazakh Compass поможет найти дорогу в любой его уголок.',
+  'about.p2': 'Мы — небольшая компания из Алматы, и туры ведёт сам основатель. В каждой поездке нам важно, чтобы вы чувствовали внимание к себе, тепло казахского гостеприимства и настоящую близость к культуре: её можно попробовать на вкус, услышать и обо всём расспросить.',
+  'about.statsLabel': 'Kazakh Compass в цифрах',
+  'about.stat1': 'гостей уже путешествовали с нами',
+  'about.stat2': 'проводим туры по Алматы и окрестностям',
+  'about.stat2Value': '2 года',
+  'about.pillar1Title': 'Знаток своего края',
+  'about.pillar1Text': 'Мы знаем дороги, лучшие смотровые площадки и истории, которые за ними стоят, — и к каждой поездке узнаём что-то новое.',
+  'about.pillar2Title': 'Дружелюбный лидер',
+  'about.pillar2Text': 'Лёгкий в общении, как друг в поездке, и собранный, как настоящий руководитель группы. Всем интересно, и день идёт по плану.',
+  'about.pillar3Title': 'Всё включено',
+  'about.pillar3Text': 'Транспорт, проживание и питание мы берём на себя, а вам остаётся просто наслаждаться поездкой.',
+
+  'tours.title': 'Туры из Алматы',
+  'tours.intro': 'Все туры частные: только вы и ваши спутники, никаких посторонних. Однодневные поездки и путешествия с ночёвкой на 1–16 человек — с семьёй, с другом или в одиночку.',
+  'tours.popular': 'Самый популярный',
+  'tours.stops': 'Остановки',
+  'tours.duration': 'Длительность',
+  'tours.stay': 'Ночёвка',
+  'tours.price': 'Стоимость',
+  'tours.onRequest': 'По запросу',
+  'tours.customPrice': 'Цена зависит от маршрута и размера группы — мы пришлём расчёт.',
+  'price.howMany': 'Сколько человек в вашей компании?',
+  'price.fewer': 'Меньше человек',
+  'price.more': 'Больше человек',
+  'price.note': 'Цены указаны за всю вашу группу, в долларах США (USD).',
+  'tours.food': 'Обед',
+  'tours.allIncl': 'Всё включено: транспорт, проживание и питание',
+  'tours.seePlan': 'Программа по дням',
+  'dir.east': 'К востоку от Алматы',
+  'dir.south': 'К югу от Алматы',
+  'dir.city': 'В городе',
+  'dir.any': 'В любой точке Казахстана',
+
+  'place.charyn': 'Чарынский каньон',
+  'place.black': 'Чёрный каньон',
+  'place.kolsai': 'Озеро Кольсай',
+  'place.kaindy': 'Озеро Каинды',
+  'place.moon': 'Лунный каньон',
+  'place.terrenkur': 'Парк Терренкур',
+  'place.lunch': 'Казахский обед',
+  'place.arbat': 'Арбат',
+  'place.metro': 'Метро',
+  'place.panfilov': 'Парк Панфиловцев',
+  'place.bazaar': 'Зелёный базар',
+  'place.bal': 'Большое Алматинское озеро',
+  'place.almaArasan': 'Ущелье Алма-Арасан',
+  'place.issyk': 'Озеро Иссык',
+  'place.shymbulak': 'Шымбулак',
+  'cap.balWinter': 'Большое Алматинское озеро зимой',
+  'cap.kolsaiWinter': 'Озеро Кольсай зимой',
+  'cap.charynWinter': 'Чарынский каньон зимой',
+  'cap.kaindyWinter': 'Озеро Каинды зимой',
+  'cap.mountains': 'Горы зимой',
+  'cap.issykTour': 'Тур на озеро Иссык',
+  'cap.lunch': 'Казахский обед в Алматы',
+  'lb.label': 'Просмотр фото',
+  'lb.close': 'Закрыть',
+  'lb.prev': 'Предыдущее фото',
+  'lb.next': 'Следующее фото',
+
+  'tour.twoDay.alt': 'Туристическая группа с флагом Казахстана на причале озера Каинды',
+  'tour.twoDay.title': 'Каньоны и озёра за два дня',
+  'tour.twoDay.desc': 'Наш главный маршрут: два дня среди каньонов и горных озёр юго-востока, с ночёвкой в современных юртах, вечерним костром и ужином в лагере.',
+  'tour.twoDay.duration': '2 дня, 1 ночь',
+  'tour.twoDay.stay': 'Современные юрты',
+  'tour.oneDay.alt': 'Красные скальные башни Чарынского каньона',
+  'tour.oneDay.title': 'Каньоны и озёра за один день',
+  'tour.oneDay.desc': 'Самое красивое на юго-востоке — за один долгий, но очень насыщенный день.',
+  'tour.oneDay.duration': 'Около 17 часов',
+  'tour.bal.alt': 'Гости с флагом Казахстана машут рукой над Большим Алматинским озером',
+  'tour.bal.title': 'Большое Алматинское озеро и Алма-Арасан',
+  'tour.bal.desc': 'Бирюзовое озеро высоко в горах над городом, а затем ущелье Алма-Арасан. Можно с обедом или без.',
+  'tour.bal.duration': 'Около 8 часов',
+  'tour.issyk.alt': 'Туристическая группа с флагом Казахстана на берегу озера Иссык',
+  'tour.issyk.title': 'Озеро Иссык и Медвежий водопад',
+  'tour.issyk.desc': 'Спокойное горное озеро и водопад в ущелье — и всё это недалеко от города.',
+  'tour.issyk.duration': '8–10 часов',
+  'tour.city.alt': 'Традиционный казахский обед: мясо с картофелем в деревянных блюдах',
+  'tour.city.title': 'Обзорная экскурсия по Алматы',
+  'tour.city.desc': 'Алматы пешком и на метро, с традиционным казахским обедом по пути.',
+  'tour.city.duration': '10–12 часов',
+  'tour.city.food': 'Вегетарианские блюда по запросу',
+  'tour.custom.alt': 'Двое гостей сидят на камне над Большим Алматинским озером',
+  'tour.custom.title': 'Индивидуальные туры',
+  'tour.custom.desc': 'Расскажите, куда хотите поехать, и мы вместе спланируем поездку в любую точку Казахстана — под ваши даты, интересы и компанию.',
+  'tour.custom.note': 'Туры с выездом в другие страны мы не проводим.',
+
+  'it.title': 'Два дня — шаг за шагом',
+  'it.intro': 'Так обычно проходит тур «Каньоны и озёра за два дня». Время может немного сдвигаться в зависимости от сезона, дорог и группы.',
+  'it.day1': 'День 1',
+  'it.day1Title': 'Каньоны и юрточный лагерь',
+  'it.d1t1': '06:00 зимой<br>07:00 летом',
+  'it.d1s1': 'Выезд из Алматы',
+  'it.d1t2': 'Через ~1,5 ч',
+  'it.d1s2': 'Остановка на отдых',
+  'it.d1t3': 'Через ~3 ч',
+  'it.d1s3': 'Чарынский каньон',
+  'it.d1s3t': 'Время прогуляться между стенами каньона и сделать фото.',
+  'it.d1t4': 'Затем',
+  'it.d1s4': 'Обед',
+  'it.d1t5': 'После обеда',
+  'it.d1s5': 'Чёрный каньон',
+  'it.d1t6': 'Далее',
+  'it.d1s6': 'Приезд в юрточный лагерь',
+  'it.d1t7': 'Вечером',
+  'it.d1s7': 'Костёр, песни и ужин',
+  'it.overnight': 'Ночёвка в современных юртах: снаружи — традиционная казахская юрта, внутри — собственный туалет и душ.',
+  'it.day2': 'День 2',
+  'it.day2Title': 'Горные озёра и Лунный каньон',
+  'it.d2s1': 'Завтрак',
+  'it.d2s2': 'Озеро Кольсай',
+  'it.d2s2t': 'Около 3 часов',
+  'it.d2s3': 'Обед',
+  'it.d2s4': 'Озеро Каинды',
+  'it.d2s4t': 'Около 1,5 часа',
+  'it.d2s5': 'Лунный каньон',
+  'it.d2s5t': 'Около 20 минут',
+  'it.d2s6': 'Возвращение в Алматы',
+  'it.d2s6t': 'С остановкой на отдых по дороге',
+
+  'fleet.title': 'Комфортный транспорт для любой группы',
+  'fleet.intro': 'Мы подбираем машину под размер группы (до 16 человек), чтобы в дороге всем было удобно.',
+  'fleet.caption': 'Транспорт в зависимости от размера группы',
+  'fleet.colGroup': 'Размер группы',
+  'fleet.colVehicle': 'Транспорт',
+  'fleet.colFor': 'Подходит для',
+  'fleet.r1g': '1–5 гостей',
+  'fleet.r1f': 'Путешественников-одиночек, пар и семей',
+  'fleet.r2g': '5–10 гостей',
+  'fleet.r2v': 'Toyota Hiace, премиум-класс',
+  'fleet.r2f': 'Семей и компаний друзей',
+  'fleet.r3g': '11–16 гостей',
+  'fleet.r3f': 'Больших групп',
+
+  'guide.title': 'Знакомьтесь, ваш гид',
+  'guide.name': 'Сержан',
+  'guide.langs': 'Туры на английском и русском',
+  'guide.p1': 'Я основал Kazakh Compass, чтобы показывать путешественникам тот Казахстан, который люблю сам. Мне бесконечно интересны казахская история и культура, и если гость спрашивает о том, чего я не знаю, я обязательно во всём разбираюсь и возвращаюсь с ответом.',
+  'guide.p2': 'В поездке я одновременно и попутчик, и руководитель группы: со мной легко и весело, но при этом всем интересно, а день идёт по плану.',
+  'guide.role': 'Основатель и гид Kazakh Compass',
+
+  'reviews.title': 'Отзывы гостей',
+  'reviews.intro': 'Отзывы гостей о турах, которые Сержан проводил в другой туристической компании, — с Google, TripAdvisor и GetYourGuide. Отзывы приведены на языке оригинала, «…» отмечает сокращения.',
+  'reviews.google': 'Отзыв на Google',
+  'reviews.tripadvisor': 'Отзыв на TripAdvisor',
+  'reviews.gyg': 'Отзыв на GetYourGuide',
+  'reviews.readFull': 'Читать отзыв целиком',
+  'reviews.seeTa': 'Профиль автора на TripAdvisor',
+  'reviews.germany': 'Гость из Германии',
+
+  'seasons.title': 'Красиво в любое время года',
+  'seasons.intro': 'Неудачного времени для поездки не бывает: каждый сезон открывает страну с новой стороны.',
+  'seasons.spring': 'Весна',
+  'seasons.springMonths': 'Март — май',
+  'seasons.springText': 'Степь покрывается дикими тюльпанами, в предгорьях цветут яблони, а 21–23 марта празднуют Наурыз — весенний Новый год.',
+  'seasons.summer': 'Лето',
+  'seasons.summerMonths': 'Июнь — август',
+  'seasons.summerText': 'Долгие тёплые дни, зелёные долины и горные озёра самого яркого бирюзового цвета. Это высокий сезон, поэтому бронировать лучше заранее.',
+  'seasons.autumn': 'Осень',
+  'seasons.autumnMonths': 'Сентябрь — ноябрь',
+  'seasons.autumnText': 'Золотые леса, свежий прозрачный воздух и сезон алматинских яблок. На тропах спокойнее, а гулять одно удовольствие.',
+  'seasons.winter': 'Зима',
+  'seasons.winterMonths': 'Декабрь — февраль',
+  'seasons.winterText': 'Заснеженные каньоны, замёрзшие озёра и искрящийся горный воздух. В двухдневный тур зимой выезжаем раньше — в 6:00.',
+  'seasons.winterNote': 'Возьмите очень тёплую одежду: в горах бывает намного ниже нуля.',
+
+  'gallery.title': 'Куда мы вас отвезём',
+  'gallery.intro': 'Каньоны, горные озёра и снежные вершины — в любое время года.',
+  'gallery.more': 'Больше в Instagram',
+  'gallery.region': 'Фотогалерея, листайте в сторону',
+  'gallery.prev': 'Предыдущие фото',
+  'gallery.next': 'Следующие фото',
+  'gallery.alt1': 'Туристическая группа с флагом Казахстана на причале озера Каинды',
+  'gallery.alt2': 'Гости с флагом Казахстана машут рукой над Большим Алматинским озером',
+  'gallery.alt3': 'Туристическая группа с флагом Казахстана на берегу озера Иссык',
+  'gallery.alt4': 'Группа с флагом Казахстана в снегу у замёрзшего Большого Алматинского озера',
+  'gallery.alt5': 'Гость на качелях над Чёрным каньоном',
+  'gallery.alt6': 'Двое гостей сидят на камне над Большим Алматинским озером',
+  'gallery.alt7': 'Катамараны на озере Кольсай у склонов, поросших елями',
+  'gallery.alt8': 'Красные скалы Чарынского каньона под снегом',
+  'gallery.alt9': 'Бирюзовое Большое Алматинское озеро среди снежных гор',
+  'gallery.alt10': 'Озеро Каинды зимой: из воды поднимаются стволы затопленных елей',
+  'gallery.alt11': 'Замёрзшее озеро Кольсай под снежными вершинами',
+  'gallery.alt12': 'Красные скальные башни Чарынского каньона',
+  'gallery.alt13': 'Заснеженное Большое Алматинское озеро под ярким зимним солнцем',
+  'gallery.alt14': 'Бирюзовая вода озера Каинды у склонов, покрытых елями',
+  'gallery.alt15': 'Снежные вершины над еловым лесом',
+  'gallery.alt16': 'Замёрзшее озеро Кольсай среди лесистых гор',
+  'gallery.alt17': 'Путешественник на скале над бирюзовым Большим Алматинским озером',
+  'gallery.alt18': 'Лыжник на крутом заснеженном склоне Шымбулака',
+  'gallery.altIssyk2': 'Группа гостей с флагом Казахстана на смотровой площадке в горах',
+  'gallery.altLunch': 'Традиционный казахский обед: мясо с картофелем в деревянных блюдах',
+
+  'routes.title': 'Маршрут — ещё до поездки',
+  'routes.intro': 'К каждой поездке мы готовим карту маршрута: вы заранее знаете, куда едете и как устроен день. Вот маршрут тура «Каньоны и озёра за два дня».',
+  'routes.start': 'Старт и финиш: Алматы',
+  'routes.camp': 'Юрточный лагерь',
+  'routes.overnight': '(ночёвка)',
+  'routes.almaty': 'Алматы',
+  'routes.mapTitle': 'Схема кольцевого маршрута на два дня: Алматы, Чарынский каньон, Чёрный каньон, юрточный лагерь, озеро Кольсай, озеро Каинды, Лунный каньон и обратно в Алматы',
+  'routes.note': 'Схема маршрута, без соблюдения масштаба.',
+
+  'faq.title': 'Полезно знать',
+  'faq.intro': 'Не нашли ответа на свой вопрос? Напишите нам в WhatsApp — с радостью поможем.',
+  'faq.ask': 'Задать вопрос',
+  'faq.q1': 'Что входит в стоимость?',
+  'faq.a1': 'Транспорт, проживание в турах с ночёвкой, питание и услуги гида. Тур на Большое Алматинское озеро можно заказать и без обеда. Перед бронированием мы подтвердим, что именно входит в ваш тур.',
+  'faq.q2': 'Что взять с собой?',
+  'faq.a2': 'Удобную обувь для ходьбы, одежду, которую легко надеть или снять по погоде, головной убор, солнцезащитные очки и крем, бутылку для воды, паспорт и личные лекарства. Зимой — очень тёплую одежду, шапку и перчатки.',
+  'faq.q3': 'Есть ли ограничения по возрасту и физической подготовке?',
+  'faq.a3': 'Наши туры рассчитаны на обычных путешественников, а не на спортсменов. Гуляем в спокойном темпе, и отдохнуть можно в любой момент. Едете с маленькими детьми или пожилыми родственниками, или есть особенности здоровья? Расскажите нам до бронирования — мы подберём подходящий тур и всё учтём.',
+  'faq.q4': 'Гиды говорят по-английски?',
+  'faq.a4': 'Да. Туры проходят на английском языке, а при желании — на русском.',
+  'faq.q5': 'Есть ли вегетарианское питание?',
+  'faq.a5': 'Да, вегетарианские блюда — по запросу. Сообщите нам об особенностях питания при бронировании.',
+  'faq.q6': 'Как работает предоплата?',
+  'faq.a6': 'Бронирование подтверждается предоплатой 30%. Полные условия оплаты и отмены мы пришлём до того, как вы что-либо оплатите.',
+  'faq.q9': 'К нам присоединятся другие туристы?',
+  'faq.a9': 'Нет. Все туры Kazakh Compass частные: в вашей группе только вы и те, с кем вы приехали. Едете с семьёй и не хотите посторонних рядом? Путешествуете с другом и хотите, чтобы были только вы вдвоём? Путешествуете в одиночку и не хотите ни к кому присоединяться? Тогда в поездке будете только вы и гид. Именно для этого и нужен частный тур. Сборных групповых туров мы не проводим.',
+  'faq.q8': 'Цены указаны за человека или за группу?',
+  'faq.a8': 'За всю группу, ведь все туры частные. У каждого тура одна цена на всю группу в долларах США (USD), и она зависит от количества человек (до 16). Выберите размер группы в разделе «Туры», чтобы увидеть цену каждого тура.',
+  'faq.q7': 'Можно ли составить индивидуальный тур?',
+  'faq.a7': 'Конечно! Спланируем поездку в любую точку Казахстана под ваши даты, интересы и компанию. Туры с выездом в другие страны мы не проводим.',
+
+  'book.title': 'Спланируем вашу поездку',
+  'book.intro': 'Быстрее всего забронировать тур через WhatsApp. Напишите даты, количество гостей и тур, который вам понравился, — мы ответим и всё подробно расскажем.',
+  'book.selected': 'Ваш запрос:',
+  'book.clear': 'Сбросить',
+  'book.listTitle': 'Что написать в сообщении',
+  'book.l1': 'Даты поездки',
+  'book.l2': 'Сколько человек едет',
+  'book.l3': 'Какой тур вам интересен',
+  'book.l4': 'Особенности питания или здоровья, если есть',
+  'book.waTitle': 'WhatsApp',
+  'book.waText': 'Основной канал для бронирования и вопросов.',
+  'book.depTitle': 'Предоплата и оплата',
+  'book.dep1': 'Для подтверждения брони нужна <strong>предоплата 30%</strong>.',
+  'book.dep2': 'Полные условия оплаты и отмены: будут предоставлены до оплаты.',
+
+  'footer.tagline': 'Туры из Алматы в любой уголок Казахстана.',
+  'footer.place': 'Алматы, Казахстан',
+};
+
+/* Text set by the script (menu button, WhatsApp greeting). */
+const UI = {
+  en: {
+    menuOpen: 'Open menu',
+    menuClose: 'Close menu',
+    waGreeting: "Hi Kazakh Compass! I'd like to ask about a tour.",
+    waTour: "Hi Kazakh Compass! I'd like to ask about the {tour} tour.",
+    waTourGroup: "Hi Kazakh Compass! I'd like to ask about the {tour} tour for {people}.",
+    waGroup: "Hi Kazakh Compass! I'd like to ask about a tour for {people}.",
+    openPhoto: 'Open larger photo',
+    people: function (n) { return n + (n === 1 ? ' person' : ' people'); },
+    priceFor: function (n) { return 'Price for ' + n + (n === 1 ? ' person' : ' people'); },
+    perPerson: 'about {x} per person',
+    withLunch: 'With lunch',
+    noLunch: 'Without lunch',
+    noPrice: 'On request',
+    colPeople: 'People',
+    colPrice: 'Price',
+    allPrices: 'All prices by group size',
+    shownFor: 'Prices shown for {n}',
+  },
+  ru: {
+    menuOpen: 'Открыть меню',
+    menuClose: 'Закрыть меню',
+    waGreeting: 'Здравствуйте! Хочу узнать о туре.',
+    waTour: 'Здравствуйте! Хочу узнать о туре «{tour}».',
+    waTourGroup: 'Здравствуйте! Хочу узнать о туре «{tour}». Группа: {people}.',
+    waGroup: 'Здравствуйте! Хочу узнать о туре. Группа: {people}.',
+    openPhoto: 'Открыть фото крупнее',
+    // 1 человек, 2–4 человека, 5–20 человек
+    people: function (n) {
+      const m10 = n % 10, m100 = n % 100;
+      return n + ' ' + (m10 >= 2 && m10 <= 4 && (m100 < 12 || m100 > 14) ? 'человека' : 'человек');
+    },
+    // для 1 человека, для 2 (5, 11…) человек
+    priceFor: function (n) { return 'Цена для ' + n + ' ' + (n % 10 === 1 && n % 100 !== 11 ? 'человека' : 'человек'); },
+    perPerson: '≈ {x} с человека',
+    withLunch: 'С обедом',
+    noLunch: 'Без обеда',
+    noPrice: 'По запросу',
+    colPeople: 'Человек',
+    colPrice: 'Цена',
+    allPrices: 'Все цены по размеру группы',
+    shownFor: 'Показаны цены для группы: {n}',
+  },
+};
+
+(function () {
+  'use strict';
+
+  const root = document.documentElement;
+  const LANGS = ['en', 'ru'];
+  const STORAGE_KEY = 'kc-lang';
+  let lang = 'en';
+  let selectedTour = null;
+  const maxGroup = Math.max(1, Number(SITE.maxGroupSize) || 16);
+  let groupSize = Math.min(maxGroup, Math.max(1, Number(SITE.defaultGroupSize) || 2));
+  let groupTouched = false;   // true once the visitor uses the "How many people?" picker
+
+  /* ---------- storage (may be blocked in private mode or embeds) ---------- */
+  function readLang() {
+    try { return localStorage.getItem(STORAGE_KEY); } catch (e) { return null; }
+  }
+  function saveLang(value) {
+    try { localStorage.setItem(STORAGE_KEY, value); } catch (e) { /* ignore */ }
+  }
+
+  /* ---------- capture the English originals from the HTML ---------- */
+  const textEls = Array.from(document.querySelectorAll('[data-i18n]'));
+  const htmlEls = Array.from(document.querySelectorAll('[data-i18n-html]'));
+  const attrEls = Array.from(document.querySelectorAll('[data-i18n-attr]'));
+  const original = new Map();      // element -> English innerHTML
+  const originalAttr = new Map();  // element -> { attribute: English value }
+
+  textEls.forEach(function (el) { original.set(el, el.innerHTML); });
+  htmlEls.forEach(function (el) { original.set(el, el.innerHTML); });
+  attrEls.forEach(function (el) {
+    const saved = {};
+    parseAttrPairs(el.getAttribute('data-i18n-attr')).forEach(function (p) { saved[p.attr] = el.getAttribute(p.attr); });
+    originalAttr.set(el, saved);
+  });
+
+  function parseAttrPairs(spec) {
+    return spec.split(';').map(function (s) { return s.trim(); }).filter(Boolean).map(function (s) {
+      const i = s.indexOf(':');
+      return { attr: s.slice(0, i).trim(), key: s.slice(i + 1).trim() };
+    });
+  }
+
+  function hasMarkup(str) { return /<[a-z][\s\S]*>/i.test(str); }
+
+  function applyLanguage(next) {
+    lang = LANGS.indexOf(next) > -1 ? next : 'en';
+    const ru = lang === 'ru';
+
+    textEls.forEach(function (el) {
+      const key = el.getAttribute('data-i18n');
+      const value = ru && RU[key] != null ? RU[key] : original.get(el);
+      // Only a few strings contain a <br>; everything else is set as plain text.
+      if (hasMarkup(value)) { el.innerHTML = value; } else { el.textContent = decodeEntities(value); }
+    });
+    htmlEls.forEach(function (el) {
+      const key = el.getAttribute('data-i18n-html');
+      el.innerHTML = ru && RU[key] != null ? RU[key] : original.get(el);
+    });
+    attrEls.forEach(function (el) {
+      const saved = originalAttr.get(el);
+      parseAttrPairs(el.getAttribute('data-i18n-attr')).forEach(function (p) {
+        const value = ru && RU[p.key] != null ? RU[p.key] : saved[p.attr];
+        if (value != null) el.setAttribute(p.attr, value);
+      });
+    });
+
+    root.setAttribute('lang', lang);
+    const mapFrame = document.querySelector('#route-map iframe');
+    if (mapFrame) mapFrame.title = ru ? 'Карта маршрута' : 'Route map';
+    const ogLocale = document.querySelector('meta[property="og:locale"]');
+    if (ogLocale) ogLocale.setAttribute('content', ru ? 'ru_RU' : 'en_GB');
+
+    document.querySelectorAll('.lang-switch button').forEach(function (btn) {
+      btn.setAttribute('aria-pressed', String(btn.getAttribute('data-lang') === lang));
+    });
+
+    applySettings();
+    updateMenuLabel();
+    renderPrices();
+    updateSelectedTour();
+    updateWhatsAppLinks();
+    updateSlideLabels();
+  }
+
+  // Original English is read via innerHTML, so entities like &amp; come back encoded.
+  const decoder = document.createElement('textarea');
+  function decodeEntities(str) { decoder.innerHTML = str; return decoder.value; }
+
+  /* ---------- owner settings ---------- */
+  function applySettings() {
+    const waEl = document.getElementById('wa-number');
+    const waText = String(SITE.whatsappNumber || '').trim();
+    if (waEl) { waEl.textContent = waText; waEl.hidden = !waText; }
+  }
+
+  function setupRouteMap() {
+    const url = (SITE.routeMapEmbedUrl || '').trim();
+    const frame = document.getElementById('route-map');
+    if (!url || !frame) return;
+    const iframe = document.createElement('iframe');
+    iframe.src = url;
+    iframe.title = 'Route map';
+    iframe.loading = 'lazy';
+    iframe.allowFullscreen = true;
+    iframe.referrerPolicy = 'no-referrer-when-downgrade';
+    const svg = frame.querySelector('svg');
+    if (svg) svg.replaceWith(iframe);
+  }
+
+  /* ---------- WhatsApp links ---------- */
+  function updateWhatsAppLinks() {
+    const number = String(SITE.whatsappNumber || '').replace(/\D/g, '');
+    const t = UI[lang];
+    // Mention the group size only once the visitor has actually picked one
+    const people = groupTouched ? t.people(groupSize) : '';
+    let message;
+    if (selectedTour) {
+      message = (people ? t.waTourGroup : t.waTour).replace('{tour}', tourName(selectedTour)).replace('{people}', people);
+    } else {
+      message = people ? t.waGroup.replace('{people}', people) : t.waGreeting;
+    }
+    const href = 'https://wa.me/' + number + '?text=' + encodeURIComponent(message);
+    document.querySelectorAll('.js-whatsapp').forEach(function (a) { a.href = href; });
+  }
+
+  /* ---------- tour enquiry ---------- */
+  function tourName(id) {
+    const el = document.querySelector('[data-tour-title="' + id + '"]');
+    return el ? el.textContent.trim() : '';
+  }
+  function updateSelectedTour() {
+    const box = document.getElementById('selected-tour');
+    const nameEl = document.getElementById('selected-tour-name');
+    if (!box || !nameEl) return;
+    if (selectedTour) {
+      nameEl.textContent = tourName(selectedTour) + (groupTouched ? ', ' + UI[lang].people(groupSize) : '');
+      box.hidden = false;
+    }
+    else { box.hidden = true; nameEl.textContent = ''; }
+  }
+  document.querySelectorAll('[data-enquire]').forEach(function (a) {
+    a.addEventListener('click', function () {
+      selectedTour = a.getAttribute('data-enquire');
+      updateSelectedTour();
+      updateWhatsAppLinks();
+    });
+  });
+  const clearBtn = document.getElementById('clear-tour');
+  if (clearBtn) clearBtn.addEventListener('click', function () {
+    selectedTour = null;
+    updateSelectedTour();
+    updateWhatsAppLinks();
+    const h = document.getElementById('book-title');
+    if (h) { h.setAttribute('tabindex', '-1'); h.focus(); }
+  });
+
+  /* ---------- language switch ---------- */
+  document.querySelectorAll('.lang-switch button').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      const next = btn.getAttribute('data-lang');
+      applyLanguage(next);
+      saveLang(next);
+    });
+  });
+
+  /* ---------- mobile menu ---------- */
+  const header = document.querySelector('.site-header');
+  const toggle = document.querySelector('.nav-toggle');
+  const nav = document.getElementById('site-nav');
+
+  function updateMenuLabel() {
+    const label = document.querySelector('.js-toggle-label');
+    if (!label || !toggle) return;
+    const open = toggle.getAttribute('aria-expanded') === 'true';
+    label.textContent = open ? UI[lang].menuClose : UI[lang].menuOpen;
+  }
+  function setMenu(open, returnFocus) {
+    header.classList.toggle('nav-open', open);
+    toggle.setAttribute('aria-expanded', String(open));
+    updateMenuLabel();
+    if (open) { const first = nav.querySelector('a'); if (first) first.focus(); }
+    else if (returnFocus) { toggle.focus(); }
+  }
+  toggle.addEventListener('click', function () {
+    setMenu(toggle.getAttribute('aria-expanded') !== 'true');
+  });
+  nav.addEventListener('click', function (e) {
+    if (e.target.closest('a') && header.classList.contains('nav-open')) setMenu(false);
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && header.classList.contains('nav-open')) setMenu(false, true);
+  });
+  document.addEventListener('click', function (e) {
+    if (header.classList.contains('nav-open') && !header.contains(e.target)) setMenu(false);
+  });
+  window.matchMedia('(min-width: 1100px)').addEventListener('change', function (mq) {
+    if (mq.matches && header.classList.contains('nav-open')) setMenu(false);
+  });
+
+  /* ---------- header shadow on scroll ---------- */
+  function onScroll() { header.classList.toggle('is-scrolled', window.scrollY > 8); }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  /* ---------- highlight the current section in the nav ---------- */
+  const navLinks = Array.from(nav.querySelectorAll('a[href^="#"]'));
+  const sections = navLinks.map(function (a) { return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if ('IntersectionObserver' in window) {
+    const spy = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        navLinks.forEach(function (a) {
+          if (a.getAttribute('href') === '#' + entry.target.id) a.setAttribute('aria-current', 'true');
+          else a.removeAttribute('aria-current');
+        });
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    sections.forEach(function (s) { spy.observe(s); });
+  }
+
+  /* ---------- reveal on scroll ---------- */
+  const reveals = document.querySelectorAll('.reveal');
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!reduceMotion && 'IntersectionObserver' in window) {
+    const io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) { entry.target.classList.add('is-visible'); io.unobserve(entry.target); }
+      });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+    reveals.forEach(function (el) { io.observe(el); });
+  } else {
+    reveals.forEach(function (el) { el.classList.add('is-visible'); });
+  }
+
+  /* ---------- gallery slider: arrow buttons scroll by most of a screen; disabled at the ends ---------- */
+  document.querySelectorAll('[data-slider]').forEach(function (slider) {
+    const track = slider.querySelector('.slider-track');
+    const buttons = slider.querySelectorAll('[data-slide]');
+    if (!track || !buttons.length) return;
+    function updateButtons() {
+      const max = track.scrollWidth - track.clientWidth - 2;
+      buttons.forEach(function (btn) {
+        const dir = Number(btn.getAttribute('data-slide'));
+        btn.disabled = dir < 0 ? track.scrollLeft <= 2 : track.scrollLeft >= max;
+      });
+    }
+    buttons.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        const dir = Number(btn.getAttribute('data-slide'));
+        track.scrollBy({ left: dir * track.clientWidth * 0.85, behavior: reduceMotion ? 'auto' : 'smooth' });
+      });
+    });
+    track.addEventListener('scroll', updateButtons, { passive: true });
+    window.addEventListener('resize', updateButtons);
+    updateButtons();
+  });
+
+  /* ---------- prices: group-size picker and the price on each tour card ---------- */
+  function priceFor(key, n) {
+    const rows = PRICES[key] || [];
+    for (let i = 0; i < rows.length; i++) {
+      if (n >= rows[i][0] && n <= rows[i][1]) return rows[i][2];
+    }
+    return null;
+  }
+  function money(value) {
+    return '$' + new Intl.NumberFormat(lang === 'ru' ? 'ru-RU' : 'en-US', { maximumFractionDigits: 0 }).format(value);
+  }
+  function esc(str) {
+    return String(str).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; });
+  }
+
+  function renderPrices() {
+    const t = UI[lang];
+    document.querySelectorAll('.tour-price[data-price]').forEach(function (box) {
+      const keys = box.getAttribute('data-price').trim().split(/\s+/);
+      const names = (box.getAttribute('data-price-names') || '').trim().split(/\s+/).filter(Boolean);
+      const oldDetails = box.querySelector('details');
+      const wasOpen = oldDetails ? oldDetails.open : false;
+
+      // The price for the chosen group size (and roughly what that is per person)
+      let html = '<p class="tp-label">' + esc(t.priceFor(groupSize)) + '</p>';
+      keys.forEach(function (key, i) {
+        const p = priceFor(key, groupSize);
+        html += '<p class="tp-line">';
+        if (names[i]) html += '<span class="tp-name">' + esc(t[names[i]]) + '</span>';
+        if (p == null) {
+          html += '<span class="tp-amount">' + esc(t.noPrice) + '</span>';
+        } else {
+          html += '<span class="tp-amount">' + money(p) + '</span>';
+          if (groupSize > 1) html += '<span class="tp-pp">' + esc(t.perPerson.replace('{x}', money(Math.round(p / groupSize)))) + '</span>';
+        }
+        html += '</p>';
+      });
+
+      // The full table: one row per run of group sizes that share the same price(s)
+      const rows = [];
+      for (let n = 1; n <= maxGroup; n++) {
+        const vals = keys.map(function (k) { return priceFor(k, n); });
+        const last = rows[rows.length - 1];
+        if (last && last.vals.join('|') === vals.join('|')) last.to = n;
+        else rows.push({ from: n, to: n, vals: vals });
+      }
+      html += '<details class="tp-all"' + (wasOpen ? ' open' : '') + '><summary>' + esc(t.allPrices) + '</summary>';
+      html += '<table class="tp-tbl"><thead><tr><th scope="col">' + esc(t.colPeople) + '</th>';
+      keys.forEach(function (k, i) { html += '<th scope="col">' + esc(names[i] ? t[names[i]] : t.colPrice) + '</th>'; });
+      html += '</tr></thead><tbody>';
+      rows.forEach(function (r) {
+        const current = groupSize >= r.from && groupSize <= r.to;
+        html += '<tr' + (current ? ' class="is-current"' : '') + '><th scope="row">' + (r.from === r.to ? r.from : r.from + '–' + r.to) + '</th>';
+        r.vals.forEach(function (v) { html += '<td>' + (v == null ? '—' : money(v)) + '</td>'; });
+        html += '</tr>';
+      });
+      html += '</tbody></table></details>';
+      box.innerHTML = html;
+    });
+
+    const out = document.getElementById('gp-value');
+    if (out) out.textContent = groupSize;
+    document.querySelectorAll('[data-gp]').forEach(function (btn) {
+      const dir = Number(btn.getAttribute('data-gp'));
+      // aria-disabled (not disabled) so keyboard focus stays on the button at 1 and at the maximum
+      btn.setAttribute('aria-disabled', String(dir < 0 ? groupSize <= 1 : groupSize >= maxGroup));
+    });
+  }
+
+  document.querySelectorAll('[data-gp]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      const next = Math.min(maxGroup, Math.max(1, groupSize + Number(btn.getAttribute('data-gp'))));
+      if (next === groupSize) return;
+      groupSize = next;
+      groupTouched = true;
+      renderPrices();
+      updateSelectedTour();
+      updateWhatsAppLinks();
+      const live = document.getElementById('gp-live');
+      if (live) live.textContent = UI[lang].shownFor.replace('{n}', UI[lang].people(groupSize));
+    });
+  });
+
+  /* ---------- photo viewer (lightbox) for the gallery ---------- */
+  const lightbox = document.getElementById('lightbox');
+  const gallerySlides = Array.from(document.querySelectorAll('#gallery-track .slide'));
+  let lbIndex = 0;
+  let lbSwiped = false;
+
+  function updateSlideLabels() {
+    document.querySelectorAll('.slide-open').forEach(function (btn) {
+      const img = btn.parentElement.querySelector('img');
+      btn.setAttribute('aria-label', UI[lang].openPhoto + (img && img.alt ? ': ' + img.alt : ''));
+    });
+  }
+
+  if (lightbox && typeof lightbox.showModal === 'function' && gallerySlides.length) {
+    const lbImg = lightbox.querySelector('.lb-img');
+    const lbText = lightbox.querySelector('.lb-text');
+    const lbCount = lightbox.querySelector('.lb-count');
+
+    function showPhoto(i) {
+      lbIndex = (i + gallerySlides.length) % gallerySlides.length;
+      const slide = gallerySlides[lbIndex];
+      const img = slide.querySelector('img');
+      const cap = slide.querySelector('figcaption');
+      lbImg.src = img.currentSrc || img.getAttribute('src');
+      lbImg.alt = img.alt;
+      lbText.textContent = cap ? cap.textContent : '';
+      lbCount.textContent = (lbIndex + 1) + ' / ' + gallerySlides.length;
+      lbImg.classList.remove('is-in');
+      void lbImg.offsetWidth;            // restart the fade-in
+      lbImg.classList.add('is-in');
+    }
+
+    gallerySlides.forEach(function (slide, i) {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'slide-open';
+      btn.addEventListener('click', function () {
+        showPhoto(i);
+        lightbox.showModal();
+        root.classList.add('lb-open');
+      });
+      slide.appendChild(btn);
+    });
+
+    lightbox.addEventListener('close', function () {
+      root.classList.remove('lb-open');
+      // Return to the photo the visitor ended on, in the slider
+      const btn = gallerySlides[lbIndex].querySelector('.slide-open');
+      gallerySlides[lbIndex].scrollIntoView({ block: 'nearest', inline: 'nearest' });
+      if (btn) btn.focus({ preventScroll: true });
+    });
+
+    lightbox.addEventListener('click', function (e) {
+      if (lbSwiped) { lbSwiped = false; return; }
+      const control = e.target.closest('[data-lb]');
+      if (control) {
+        const action = control.getAttribute('data-lb');
+        if (action === 'close') lightbox.close();
+        else showPhoto(lbIndex + Number(action));
+        return;
+      }
+      // A click on the dark background (anything but the photo and its caption) closes the viewer
+      if (!e.target.closest('.lb-img, .lb-caption')) lightbox.close();
+    });
+
+    lightbox.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowRight') { e.preventDefault(); showPhoto(lbIndex + 1); }
+      else if (e.key === 'ArrowLeft') { e.preventDefault(); showPhoto(lbIndex - 1); }
+    });
+
+    // Swipe left or right on touch screens
+    let swipeX = null;
+    lightbox.addEventListener('pointerdown', function (e) { swipeX = e.pointerType === 'mouse' ? null : e.clientX; });
+    lightbox.addEventListener('pointerup', function (e) {
+      if (swipeX === null) return;
+      const dx = e.clientX - swipeX;
+      swipeX = null;
+      if (Math.abs(dx) > 50) { lbSwiped = true; showPhoto(lbIndex + (dx < 0 ? 1 : -1)); setTimeout(function () { lbSwiped = false; }, 400); }
+    });
+  }
+
+  /* ---------- start ---------- */
+  const fromUrl = new URLSearchParams(location.search).get('lang');
+  setupRouteMap();
+  applyLanguage(LANGS.indexOf(fromUrl) > -1 ? fromUrl : (readLang() || 'en'));
+})();
+</script>
+</body>
+</html>

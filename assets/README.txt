@@ -1,0 +1,49 @@
+KAZAKH COMPASS WEBSITE: IMAGE FILES
+===================================
+
+To swap any image, replace the file with a new one of the SAME NAME (JPG, under
+~400 KB). If the new photo shows something different, also update its description
+(alt text) in index.html, in English and in the Russian list near the bottom.
+
+brand/  (final, from the logo pack)
+  logo.svg                     Symbol on its forest tile, used in the header at 40x40 px.
+  logo-horizontal-on-dark.svg  Full logo used in the footer.
+  logo-horizontal.svg          Full logo for light backgrounds (not used on the page yet).
+  favicon.svg                  Browser tab icon (../favicon.ico is the fallback for older browsers).
+  apple-touch-icon.png         Home-screen icon for phones, 180x180 px.
+
+hero/  (your photo)
+  hero-almaty-mountains.jpg        2000 px wide, for large screens.
+  hero-almaty-mountains-1280.jpg   1280 px wide, for phones. Replace both together.
+
+tours/
+  two-day-canyons-lakes.jpg          your photo (group with the flag at Kaindy Lake)
+  one-day-canyons-lakes.jpg          your photo (Charyn Canyon)
+  big-almaty-lake-alma-arasan.jpg    your photo (group with the flag at Big Almaty Lake)
+  issyk-lake-bear-waterfall.jpg      your photo (group with the flag at Issyk Lake)
+  custom-tours.jpg                   your photo (couple above Big Almaty Lake)
+  almaty-city-tour.jpg               your photo (Kazakh lunch in wooden bowls)
+
+gallery/  (your photos, shown in a swipeable slider; photos with guests come first;
+           clicking a photo opens it large, with arrows to move between photos)
+  kaindy-lake-group, big-almaty-lake-group, issyk-lake-group, big-almaty-lake-winter-group,
+  issyk-lake-tour-group, black-canyon-swing, big-almaty-lake-couple, kolsai-lake-boating,
+  kazakh-lunch-almaty, charyn-canyon-winter, big-almaty-lake-summer, kaindy-lake-winter,
+  kolsai-lake-winter-view, charyn-canyon, big-almaty-lake-winter, kaindy-lake-summer,
+  snowy-peaks, kolsai-lake-winter, big-almaty-lake, shymbulak-skiing   (all .jpg, 20 photos)
+  To add a photo, copy a <figure class="slide"> block in index.html (instructions are in the comment above it).
+
+social/  (final, from the logo pack)
+  og-image.jpg           The branded preview card shown when the site is shared (1200x630 px).
+
+SETTINGS (top of the <script> near the end of index.html, under "OWNER SETTINGS")
+  whatsappNumber     +7 705 805 4367 (shown in the booking section; links use the digits).
+  maxGroupSize       16 (the "How many people?" picker in Tours goes up to this).
+  defaultGroupSize   2 (where the picker starts).
+  routeMapEmbedUrl   Optional embed link for an interactive route map. Empty = the built-in diagram.
+
+PRICES (just below OWNER SETTINGS in index.html)
+  Whole-group prices in US dollars (USD), one list per tour: [from, to, price] for each group size.
+  Change a number there and every price on the site (cards and full tables) updates.
+
+All photos were resized for the web, and their camera and location data was removed.
