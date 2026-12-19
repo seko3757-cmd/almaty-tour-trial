@@ -33,6 +33,17 @@ gallery/  (your photos, shown in a swipeable slider; photos with guests come fir
   snowy-peaks, kolsai-lake-winter, big-almaty-lake, shymbulak-skiing   (all .jpg, 20 photos)
   To add a photo, copy a <figure class="slide"> block in index.html (instructions are in the comment above it).
 
+transport/  (your photos, in the "How we travel" section after the vehicle table; web-sized copies)
+  nissan-suv-snowy-hills, nissan-suv-mountain-road, nissan-suv-dry-hills (wide), suv-night-lights,
+  toyota-sequoia-valley, toyota-sequoia-roof-rack, toyota-sequoia-mountain-road,
+  toyota-suv-autumn-mountains, toyota-suv-roof-box, toyota-hiace (wide), toyota-hiace-inside,
+  toyota-hiace-seats, mercedes-sprinter, mercedes-sprinter-inside   (all .jpg, 14 photos)
+  Photos fill frames of one shared height; "wide" ones span two columns. Keep exactly two wide photos
+  so the rows come out even (4 per row on larger screens, 2 on phones).
+  Another tour company's logo was removed from three Nissan photos (web copies only): cropped off the
+  right edge of nissan-suv-dry-hills; painted over with the door colour on nissan-suv-snowy-hills and
+  nissan-suv-mountain-road. The owner's original photos are unchanged.
+
 social/  (final, from the logo pack)
   og-image.jpg           The branded preview card shown when the site is shared (1200x630 px).
 

@@ -485,6 +485,27 @@ tr:nth-child(4) .seats { --dot: var(--clay); }
 .fleet-foot { margin: 18px 0 0; color: var(--muted); font-size: .95rem; }
 
 /* =========================================================
+   Transport photos
+   ========================================================= */
+/* Every photo sits in a frame of one shared height, so rows line up; wide photos span two columns. */
+.transport-grid {
+  --tile-h: calc(62.5vw - 34px);
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 14px;
+}
+.transport-photo { margin: 0; min-width: 0; }
+.transport-photo--wide { grid-column: span 2; }
+.transport-media {
+  position: relative; height: var(--tile-h); overflow: hidden;
+  border-radius: var(--r); background: linear-gradient(160deg, var(--sky-l), var(--sage));
+}
+.transport-media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .5s ease; }
+.transport-photo:hover img { transform: scale(1.03); }
+.transport-photo figcaption { margin-top: 8px; font-size: .88rem; line-height: 1.4; color: var(--muted); }
+@media (min-width: 760px) {
+  .transport-grid { --tile-h: min(358px, calc(31.25vw - 42px)); grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 26px 18px; }
+}
+
+/* =========================================================
    Guide
    ========================================================= */
 .guide { background: var(--sage-l); }
@@ -1152,6 +1173,80 @@ html.lb-open { overflow: hidden; }
 </section>
 
 <!-- =========================================================
+     6b. TRANSPORT PHOTOS
+     ========================================================= -->
+<section class="section section--tint" id="transport" aria-labelledby="transport-title">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <h2 id="transport-title" data-i18n="transport.title">How we travel</h2>
+      <p data-i18n="transport.intro">A closer look at the SUVs and minibuses we travel in.</p>
+    </div>
+    <!-- TRANSPORT PHOTOS: files in assets/transport/ (web-sized copies; the originals are kept elsewhere).
+         Each photo fills a fixed frame; object-position keeps the vehicle in view. A "--wide" photo spans
+         two columns (use it for landscape photos; keep 2 of them so the rows come out even).
+         Captions describe only what the photo shows. Russian captions and alt texts: transport.* in the RU list. -->
+    <div class="transport-grid reveal">
+      <figure class="transport-photo">
+        <div class="transport-media"><img src="assets/transport/nissan-suv-snowy-hills.jpg" alt="Three people standing in front of a dark grey Nissan SUV, with snow-covered hills and a clear blue sky behind" data-i18n-attr="alt:transport.alt1" width="680" height="907" style="object-position:50% 80%" loading="lazy" decoding="async" onerror="this.hidden=true"></div>
+        <figcaption data-i18n="transport.cap1">Posing by a Nissan SUV in the snowy hills</figcaption>
+      </figure>
+      <figure class="transport-photo">
+        <div class="transport-media"><img src="assets/transport/nissan-suv-mountain-road.jpg" alt="A dark grey Nissan SUV parked on gravel beside a road that runs through dry, brown mountains" data-i18n-attr="alt:transport.alt2" width="680" height="1209" style="object-position:50% 90%" loading="lazy" decoding="async" onerror="this.hidden=true"></div>
+        <figcaption data-i18n="transport.cap2">Nissan SUV by a road through dry mountains</figcaption>
+      </figure>
+      <figure class="transport-photo transport-photo--wide">
+        <div class="transport-media"><img src="assets/transport/nissan-suv-dry-hills.jpg" alt="A dark grey Nissan V8 SUV below bare, eroded hills, with two people walking along the ridge" data-i18n-attr="alt:transport.alt3" width="1200" height="731" style="object-position:50% 50%" loading="lazy" decoding="async" onerror="this.hidden=true"></div>
+        <figcaption data-i18n="transport.cap3">Nissan V8 SUV below bare, eroded hills</figcaption>
+      </figure>
+      <figure class="transport-photo">
+        <div class="transport-media"><img src="assets/transport/suv-night-lights.jpg" alt="A grey SUV parked at night with its doors open, under strings of warm lights" data-i18n-attr="alt:transport.alt4" width="720" height="1280" style="object-position:50% 62%" loading="lazy" decoding="async" onerror="this.hidden=true"></div>
+        <figcaption data-i18n="transport.cap4">An SUV with its doors open under string lights</figcaption>
+      </figure>
+      <figure class="transport-photo">
+        <div class="transport-media"><img src="assets/transport/toyota-sequoia-valley.jpg" alt="A grey Toyota Sequoia on dry grass in a mountain valley, with yurts, houses and wooded hills behind" data-i18n-attr="alt:transport.alt5" width="680" height="1208" style="object-position:50% 88%" loading="lazy" decoding="async" onerror="this.hidden=true"></div>
+        <figcaption data-i18n="transport.cap5">Toyota Sequoia in a mountain valley, yurts behind</figcaption>
+      </figure>
+      <figure class="transport-photo">
+        <div class="transport-media"><img src="assets/transport/toyota-sequoia-roof-rack.jpg" alt="The grey Toyota Sequoia from behind, with a loaded roof rack, parked on dry grass between mountains" data-i18n-attr="alt:transport.alt6" width="680" height="1209" style="object-position:50% 68%" loading="lazy" decoding="async" onerror="this.hidden=true"></div>
+        <figcaption data-i18n="transport.cap6">Toyota Sequoia with a loaded roof rack</figcaption>
+      </figure>
+      <figure class="transport-photo">
+        <div class="transport-media"><img src="assets/transport/toyota-sequoia-mountain-road.jpg" alt="The grey Toyota Sequoia V8 4WD from behind on a mountain road, with autumn hills and blue sky beyond" data-i18n-attr="alt:transport.alt7" width="680" height="1209" style="object-position:50% 45%" loading="lazy" decoding="async" onerror="this.hidden=true"></div>
+        <figcaption data-i18n="transport.cap7">Toyota Sequoia V8 4WD on a mountain road</figcaption>
+      </figure>
+      <figure class="transport-photo">
+        <div class="transport-media"><img src="assets/transport/toyota-suv-autumn-mountains.jpg" alt="A silver Toyota SUV with a roof box on a grassy slope beside a mountain road, among red and gold autumn bushes and spruce forest" data-i18n-attr="alt:transport.alt8" width="680" height="841" style="object-position:50% 62%" loading="lazy" decoding="async" onerror="this.hidden=true"></div>
+        <figcaption data-i18n="transport.cap8">Toyota SUV with a roof box in the autumn mountains</figcaption>
+      </figure>
+      <figure class="transport-photo">
+        <div class="transport-media"><img src="assets/transport/toyota-suv-roof-box.jpg" alt="Side view of a silver Toyota SUV with a roof box and black off-road wheels, parked on a tree-lined street" data-i18n-attr="alt:transport.alt9" width="680" height="714" style="object-position:55% 50%" loading="lazy" decoding="async" onerror="this.hidden=true"></div>
+        <figcaption data-i18n="transport.cap9">Toyota SUV with a roof box and off-road tyres</figcaption>
+      </figure>
+      <figure class="transport-photo transport-photo--wide">
+        <div class="transport-media"><img src="assets/transport/toyota-hiace.jpg" alt="A silver Toyota Hiace high-roof minibus parked on a street lined with trees" data-i18n-attr="alt:transport.alt10" width="1200" height="675" style="object-position:40% 50%" loading="lazy" decoding="async" onerror="this.hidden=true"></div>
+        <figcaption data-i18n="transport.cap10">Toyota Hiace minibus</figcaption>
+      </figure>
+      <figure class="transport-photo">
+        <div class="transport-media"><img src="assets/transport/toyota-hiace-inside.jpg" alt="Inside the Toyota Hiace seen from the back door: an empty luggage area, then rows of seats with seat belts" data-i18n-attr="alt:transport.alt11" width="680" height="1209" style="object-position:50% 55%" loading="lazy" decoding="async" onerror="this.hidden=true"></div>
+        <figcaption data-i18n="transport.cap11">Inside the Hiace: seats and luggage space at the back</figcaption>
+      </figure>
+      <figure class="transport-photo">
+        <div class="transport-media"><img src="assets/transport/toyota-hiace-seats.jpg" alt="Rows of brown and black fabric seats with neck pillows inside the Toyota Hiace" data-i18n-attr="alt:transport.alt12" width="680" height="1209" style="object-position:50% 50%" loading="lazy" decoding="async" onerror="this.hidden=true"></div>
+        <figcaption data-i18n="transport.cap12">Hiace seats with neck pillows</figcaption>
+      </figure>
+      <figure class="transport-photo">
+        <div class="transport-media"><img src="assets/transport/mercedes-sprinter.jpg" alt="Front view of a white Mercedes-Benz Sprinter van parked among autumn trees" data-i18n-attr="alt:transport.alt13" width="680" height="907" style="object-position:50% 60%" loading="lazy" decoding="async" onerror="this.hidden=true"></div>
+        <figcaption data-i18n="transport.cap13">Mercedes-Benz Sprinter</figcaption>
+      </figure>
+      <figure class="transport-photo">
+        <div class="transport-media"><img src="assets/transport/mercedes-sprinter-inside.jpg" alt="Inside the Mercedes-Benz Sprinter: rows of black padded seats, wood-effect tables, curtains and blue and amber lighting" data-i18n-attr="alt:transport.alt14" width="680" height="907" style="object-position:50% 50%" loading="lazy" decoding="async" onerror="this.hidden=true"></div>
+        <figcaption data-i18n="transport.cap14">Inside the Sprinter: padded seats, tables and lighting</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
      7. YOUR GUIDE
      ========================================================= -->
 <section class="section guide" id="guide" aria-labelledby="guide-title">
@@ -1740,6 +1835,37 @@ const RU = {
   'fleet.r2f': 'Семей и компаний друзей',
   'fleet.r3g': '11–16 гостей',
   'fleet.r3f': 'Больших групп',
+
+  'transport.title': 'Как мы путешествуем',
+  'transport.intro': 'Поближе — внедорожники и микроавтобусы, на которых мы путешествуем.',
+  'transport.cap1': 'У внедорожника Nissan среди заснеженных холмов',
+  'transport.alt1': 'Три человека стоят у тёмно-серого внедорожника Nissan, позади заснеженные холмы и ясное голубое небо',
+  'transport.cap2': 'Внедорожник Nissan у дороги среди сухих гор',
+  'transport.alt2': 'Тёмно-серый внедорожник Nissan стоит на обочине дороги, ведущей через сухие бурые горы',
+  'transport.cap3': 'Nissan V8 у подножия голых выветренных холмов',
+  'transport.alt3': 'Тёмно-серый внедорожник Nissan V8 у подножия голых выветренных холмов, по гребню идут два человека',
+  'transport.cap4': 'Внедорожник с открытыми дверями под гирляндами',
+  'transport.alt4': 'Серый внедорожник ночью с открытыми дверями под гирляндами тёплых огней',
+  'transport.cap5': 'Toyota Sequoia в горной долине, позади юрты',
+  'transport.alt5': 'Серая Toyota Sequoia на сухой траве в горной долине, позади юрты, дома и холмы с лесом',
+  'transport.cap6': 'Toyota Sequoia с багажником на крыше',
+  'transport.alt6': 'Серая Toyota Sequoia сзади, с загруженным багажником на крыше, на сухой траве среди гор',
+  'transport.cap7': 'Toyota Sequoia V8 4WD на горной дороге',
+  'transport.alt7': 'Серая Toyota Sequoia V8 4WD сзади на горной дороге, вокруг осенние холмы и голубое небо',
+  'transport.cap8': 'Внедорожник Toyota с боксом на крыше в осенних горах',
+  'transport.alt8': 'Серебристый внедорожник Toyota с боксом на крыше на травянистом склоне у горной дороги, вокруг красно-золотые осенние кусты и ельник',
+  'transport.cap9': 'Внедорожник Toyota с боксом на крыше и внедорожными шинами',
+  'transport.alt9': 'Серебристый внедорожник Toyota сбоку: бокс на крыше и чёрные внедорожные колёса, стоит на улице с деревьями',
+  'transport.cap10': 'Микроавтобус Toyota Hiace',
+  'transport.alt10': 'Серебристый микроавтобус Toyota Hiace с высокой крышей на улице среди деревьев',
+  'transport.cap11': 'Салон Hiace: кресла и место для багажа сзади',
+  'transport.alt11': 'Салон Toyota Hiace со стороны задней двери: свободное место для багажа и ряды кресел с ремнями безопасности',
+  'transport.cap12': 'Кресла в Hiace с подушками под шею',
+  'transport.alt12': 'Ряды коричнево-чёрных тканевых кресел с подушками под шею в салоне Toyota Hiace',
+  'transport.cap13': 'Mercedes-Benz Sprinter',
+  'transport.alt13': 'Белый Mercedes-Benz Sprinter спереди, среди осенних деревьев',
+  'transport.cap14': 'Салон Sprinter: мягкие кресла, столики и подсветка',
+  'transport.alt14': 'Салон Mercedes-Benz Sprinter: ряды чёрных мягких кресел, столики под дерево, шторки и синяя с янтарной подсветка',
 
   'guide.title': 'Знакомьтесь, ваш гид',
   'guide.name': 'Сержан',
