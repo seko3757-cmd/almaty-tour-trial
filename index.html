@@ -148,6 +148,7 @@ button { font: inherit; color: inherit; }
 
 .section-head { max-width: 46rem; margin-bottom: clamp(36px, 5vw, 56px); }
 .section-head p { color: var(--muted); font-size: 1.1rem; margin: 0; }
+.section-head .price-note { margin-top: 10px; font-size: .92rem; }
 .dark .section-head p { color: var(--on-dark-muted); }
 
 .icon { width: 1.25em; height: 1.25em; flex: none; }
@@ -302,12 +303,16 @@ button { font: inherit; color: inherit; }
 }
 .pillars li:nth-child(2) .pillar-icon { background: var(--sky-l); color: var(--sky-d); }
 .pillars li:nth-child(3) .pillar-icon { background: var(--gold-l); color: var(--clay-d); }
+.pillars li:nth-child(4) .pillar-icon { background: var(--clay-l); color: var(--clay-d); }
 .pillar-icon .icon { width: 26px; height: 26px; }
 .pillars p { color: var(--muted); margin: 0; }
 
 @media (min-width: 900px) {
   .about-grid { grid-template-columns: 1.45fr 1fr; }
-  .pillars { grid-template-columns: repeat(3, 1fr); gap: 40px; }
+  .pillars { grid-template-columns: repeat(2, 1fr); gap: 40px; }
+}
+@media (min-width: 1100px) {
+  .pillars { grid-template-columns: repeat(4, 1fr); gap: 32px; }
 }
 
 /* =========================================================
@@ -366,25 +371,6 @@ button { font: inherit; color: inherit; }
 .incl .icon { margin-top: .2em; color: var(--pine); }
 .tour-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 22px; margin-top: auto; padding-top: 6px; }
 
-/* Group-size picker (above the tour cards) */
-.group-picker {
-  display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px;
-  margin: calc(clamp(36px, 5vw, 56px) * -0.45) 0 clamp(28px, 4vw, 40px); padding: 16px 20px;
-  background: var(--paper); border: 1px solid var(--line); border-radius: var(--r); box-shadow: var(--shadow);
-}
-.gp-label { margin: 0; font-family: var(--f-display); font-weight: 500; font-size: .95rem; color: var(--forest); }
-.gp-control { display: inline-flex; align-items: center; gap: 8px; }
-.gp-btn {
-  width: 44px; height: 44px; border-radius: 50%; border: 1.5px solid var(--forest); background: transparent; color: var(--forest);
-  font-family: var(--f-display); font-size: 1.35rem; line-height: 1; display: inline-grid; place-items: center; cursor: pointer;
-  transition: background-color .2s ease, color .2s ease, opacity .2s ease;
-}
-.gp-btn:hover:not([aria-disabled="true"]) { background: var(--forest); color: var(--on-dark); }
-.gp-btn[aria-disabled="true"] { opacity: .35; cursor: default; }
-.gp-value { min-width: 2ch; text-align: center; font-family: var(--f-display); font-weight: 600; font-size: 1.6rem; color: var(--forest); font-variant-numeric: tabular-nums; }
-.gp-note { flex-basis: 100%; margin: 0; font-size: .92rem; color: var(--muted); }
-.no-js .group-picker { display: none; }
-
 /* Price block on each tour card (filled in by the script from PRICES) */
 .tour-price { margin: 0 0 18px; padding: 14px 16px; border-radius: var(--r); background: var(--sand); border: 1px solid var(--line); }
 .tp-label { margin: 0 0 4px; font-size: .85rem; color: var(--muted); }
@@ -392,25 +378,18 @@ button { font: inherit; color: inherit; }
 .tp-line + .tp-line { margin-top: 6px; }
 .tp-name { flex-basis: 100%; font-size: .85rem; color: var(--ink); font-weight: 600; }
 .tp-amount { font-family: var(--f-display); font-weight: 600; font-size: 1.3rem; color: var(--forest); letter-spacing: -0.01em; font-variant-numeric: tabular-nums; }
-.tp-pp { font-size: .88rem; color: var(--muted); }
-.tp-all { margin-top: 10px; }
-.tp-all summary {
-  display: inline-flex; align-items: center; gap: 6px; cursor: pointer; list-style: none;
-  font-family: var(--f-display); font-size: .78rem; font-weight: 500; color: var(--sky-d);
-  text-decoration: underline; text-underline-offset: .25em; padding: 4px 0;
-}
-.tp-all summary::-webkit-details-marker { display: none; }
-.tp-all summary::after {
-  content: ""; width: 7px; height: 7px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor;
-  transform: rotate(45deg) translateY(-2px); transition: transform .2s ease;
-}
-.tp-all[open] summary::after { transform: rotate(-135deg) translateY(-2px); }
-.tp-tbl { width: 100%; border-collapse: collapse; margin-top: 8px; font-size: .88rem; }
-.tp-tbl th, .tp-tbl td { text-align: left; padding: 6px 8px; border-top: 1px solid var(--line); }
-.tp-tbl thead th { border-top: 0; font-size: .76rem; font-weight: 500; color: var(--muted); padding-top: 2px; }
-.tp-tbl tbody th { font-weight: 600; white-space: nowrap; }
-.tp-tbl td { font-variant-numeric: tabular-nums; white-space: nowrap; }
-.tp-tbl tr.is-current > * { background: var(--gold-l); }
+.tp-sizes { margin-top: 12px; padding-top: 10px; border-top: 1px solid var(--line); }
+.tp-sizes .tp-label { margin-bottom: 2px; font-size: .8rem; }
+.tp-cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(112px, 1fr)); gap: 0 18px; align-items: start; }
+.tp-tbl { width: 100%; border-collapse: collapse; font-size: .82rem; line-height: 1.25; }
+.tp-tbl th, .tp-tbl td { text-align: left; padding: 3px 4px; border-top: 1px solid var(--line); }
+.tp-tbl thead th { border-top: 0; padding: 0 4px 2px; font-size: .7rem; font-weight: 500; color: var(--muted); }
+.tp-tbl tbody th { width: 2.4em; font-weight: 600; white-space: nowrap; color: var(--muted); }
+.tp-tbl td { font-variant-numeric: tabular-nums; white-space: nowrap; color: var(--ink); }
+.tp-tbl td.tp-td-text { white-space: normal; }
+.tp-amount-pending { font-size: 1.15rem; }
+.tp-custom { margin: 8px 0 0; font-size: .82rem; color: var(--muted); max-width: 34em; }
+.tp-wa { color: var(--pine); font-weight: 600; text-underline-offset: 2px; }
 .custom-price { font-size: .95rem; }
 
 .tour--custom { background: var(--forest); color: var(--on-dark); border-color: transparent; }
@@ -518,6 +497,7 @@ tr:nth-child(4) .seats { --dot: var(--clay); }
 .guide-text p { max-width: 36rem; }
 .guide-langs { display: flex; align-items: center; gap: .5em; margin: 22px 0 0; font-family: var(--f-display); font-size: .85rem; font-weight: 500; color: var(--forest); }
 .guide-langs .icon { color: var(--pine); }
+.guide-langs + .guide-langs { margin-top: 10px; }
 @media (min-width: 860px) { .guide-grid { grid-template-columns: .85fr 1.15fr; } }
 
 /* =========================================================
@@ -799,6 +779,7 @@ html.lb-open { overflow: hidden; }
   <symbol id="i-compass" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></g></symbol>
   <symbol id="i-flag" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M5 21V4M5 4h11l-2 4 2 4H5"/></symbol>
   <symbol id="i-included" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12.3l2.8 2.8L16.2 9.6"/></g></symbol>
+  <symbol id="i-drone" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 6h7M14.5 6h7M6 6v3M18 6v3M6 9h12"/><path d="M9 9l1 4h4l1-4"/><circle cx="12" cy="15.6" r="1.6"/><path d="M8.2 12.5 6.5 17M15.8 12.5l1.7 4.5"/></g></symbol>
   <symbol id="i-yurt" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 26V17l12-8 12 8v9z"/><path d="M4 17h24M13 26v-6a3 3 0 0 1 6 0v6M16 9V5"/></g></symbol>
   <symbol id="i-snow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" d="M12 3v18M4.2 7.5l15.6 9M4.2 16.5l15.6-9M9.5 4.5 12 7l2.5-2.5M9.5 19.5 12 17l2.5 2.5"/></symbol>
   <symbol id="i-spring" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M24 42V24"/><path d="M24 24c-6 0-10-5-10-12 5 0 8 2 10 5 2-3 5-5 10-5 0 7-4 12-10 12z"/><path d="M24 34c-4-4-9-4-12-2M24 34c4-4 9-4 12-2"/></g></symbol>
@@ -910,6 +891,11 @@ html.lb-open { overflow: hidden; }
         <h3 data-i18n="about.pillar3Title">Fully included</h3>
         <p data-i18n="about.pillar3Text">Transport, accommodation and meals are taken care of, so all you have to do is enjoy the trip.</p>
       </li>
+      <li class="reveal" style="--delay:.24s">
+        <span class="pillar-icon"><svg class="icon" aria-hidden="true"><use href="#i-drone"/></svg></span>
+        <h3 data-i18n="about.pillar4Title">Free drone footage</h3>
+        <p data-i18n="about.pillar4Text">Our guide flies a drone, and drone footage for guests is free.</p>
+      </li>
     </ul>
   </div>
 </section>
@@ -922,19 +908,7 @@ html.lb-open { overflow: hidden; }
     <div class="section-head reveal">
       <h2 id="tours-title" data-i18n="tours.title">Tours from Almaty</h2>
       <p data-i18n="tours.intro">Every tour is private: only you and the people you bring, never strangers. Day trips and overnight trips for 1 to 16 people, whether you're coming as a family, with a friend or on your own.</p>
-    </div>
-
-    <!-- GROUP-SIZE PICKER: every tour price below updates to the chosen group size.
-         The prices themselves are set in PRICES in the script at the bottom of this file. -->
-    <div class="group-picker reveal" id="group-picker">
-      <p class="gp-label" id="gp-label" data-i18n="price.howMany">How many of you are travelling?</p>
-      <div class="gp-control" role="group" aria-labelledby="gp-label">
-        <button type="button" class="gp-btn" data-gp="-1" aria-label="Fewer people" data-i18n-attr="aria-label:price.fewer"><span aria-hidden="true">−</span></button>
-        <output class="gp-value" id="gp-value">2</output>
-        <button type="button" class="gp-btn" data-gp="1" aria-label="More people" data-i18n-attr="aria-label:price.more"><span aria-hidden="true">+</span></button>
-      </div>
-      <p class="gp-note" data-i18n="price.note">Prices are for your whole private group, in US dollars (USD).</p>
-      <span class="sr-only" id="gp-live" aria-live="polite"></span>
+      <p class="price-note" data-i18n="price.note">Prices are for your whole private group, in US dollars (USD).</p>
     </div>
 
     <!-- TOUR PHOTOS: files in assets/tours/ (keep the names). To swap one, drop in a photo with the same name
@@ -1001,7 +975,7 @@ html.lb-open { overflow: hidden; }
         <div class="tour-body">
           <p class="bearing"><span class="dial" style="--bearing:170deg" aria-hidden="true"></span><span data-i18n="dir.south">South of Almaty</span></p>
           <h3 id="t-bal" data-tour-title="bal" data-i18n="tour.bal.title">Big Almaty Lake &amp; Alma-Arasan</h3>
-          <p data-i18n="tour.bal.desc">A turquoise lake high in the mountains above the city, then the Alma-Arasan gorge. Choose it with or without lunch.</p>
+          <p data-i18n="tour.bal.desc">A turquoise lake high in the mountains above the city, then the Alma-Arasan gorge.</p>
           <ul class="stops" aria-label="Stops" data-i18n-attr="aria-label:tours.stops">
             <li data-i18n="place.bal">Big Almaty Lake</li>
             <li data-i18n="place.almaArasan">Alma-Arasan gorge</li>
@@ -1009,7 +983,7 @@ html.lb-open { overflow: hidden; }
           <dl class="tour-facts">
             <div><dt data-i18n="tours.duration">Duration</dt><dd data-i18n="tour.bal.duration">About 8 hours</dd></div>
           </dl>
-          <div class="tour-price" data-price="bal-lunch bal" data-price-names="withLunch noLunch"></div>
+          <div class="tour-price" data-price="bal"></div>
           <div class="tour-actions">
             <a class="btn btn-outline" href="#book" data-enquire="bal" data-i18n="cta.enquire">Enquire</a>
           </div>
@@ -1026,8 +1000,8 @@ html.lb-open { overflow: hidden; }
           <p data-i18n="tour.issyk.desc">A calm mountain lake and a waterfall tucked away in a gorge, both within easy reach of the city.</p>
           <dl class="tour-facts">
             <div><dt data-i18n="tours.duration">Duration</dt><dd data-i18n="tour.issyk.duration">8 to 10 hours</dd></div>
-            <div><dt data-i18n="tours.price">Price</dt><dd data-i18n="tours.onRequest">On request</dd></div>
           </dl>
+          <div class="tour-price" data-price="issyk"></div>
           <div class="tour-actions">
             <a class="btn btn-outline" href="#book" data-enquire="issyk" data-i18n="cta.enquire">Enquire</a>
           </div>
@@ -1190,6 +1164,7 @@ html.lb-open { overflow: hidden; }
       <p class="lead" data-i18n="guide.p1">I started Kazakh Compass to show travellers the Kazakhstan I love. I'm endlessly curious about Kazakh history and culture, and if a guest asks something I don't know, I look it up properly and come back with the answer.</p>
       <p data-i18n="guide.p2">On the road I'm part travel buddy, part leader: relaxed, chatty and fun to be around, while keeping the group engaged and the day on track.</p>
       <p class="guide-langs"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="guide.langs">Tours in English and Russian</span></p>
+      <p class="guide-langs"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="guide.drone">Our guide flies a drone, and drone footage for guests is free.</span></p>
     </div>
   </div>
 </section>
@@ -1404,7 +1379,7 @@ html.lb-open { overflow: hidden; }
     <div class="faq-list reveal" style="--delay:.08s">
       <details>
         <summary data-i18n="faq.q1">What's included in the price?</summary>
-        <div class="faq-answer"><p data-i18n="faq.a1">Transport, accommodation on overnight trips, meals and your guide. The Big Almaty Lake tour can also be booked without lunch. Before you book, we'll confirm exactly what's included in your tour.</p></div>
+        <div class="faq-answer"><p data-i18n="faq.a1">Transport, accommodation on overnight trips, meals and your guide. The Big Almaty Lake tour doesn't include lunch. Before you book, we'll confirm exactly what's included in your tour.</p></div>
       </details>
       <details>
         <summary data-i18n="faq.q9">Will other travellers join our tour?</summary>
@@ -1412,7 +1387,7 @@ html.lb-open { overflow: hidden; }
       </details>
       <details>
         <summary data-i18n="faq.q8">Are your prices per person or per group?</summary>
-        <div class="faq-answer"><p data-i18n="faq.a8">Per group, since every tour is private. Each tour has one price for your whole group, in US dollars (USD), and it depends on how many of you are coming, up to 16. Choose your group size in the Tours section to see the price of each tour.</p></div>
+        <div class="faq-answer"><p data-i18n="faq.a8">Per group, since every tour is private. Each tour has one price for your whole group, in US dollars (USD), and it depends on how many of you are coming, up to 16. Each tour card shows the price for 1 person and a table of prices for 2 to 16 people.</p></div>
       </details>
       <details>
         <summary data-i18n="faq.q2">What should I bring?</summary>
@@ -1550,11 +1525,8 @@ const SITE = {
   // the links use the digits only (https://wa.me/77058054367).
   whatsappNumber: '+7 705 805 4367',
 
-  // Largest group we take. The "How many people?" picker in Tours goes from 1 to this number.
+  // Largest group we take. The price tables on the tour cards go up to this number.
   maxGroupSize: 16,
-
-  // The group size the picker starts on.
-  defaultGroupSize: 2,
 
   // Optional: an embeddable map URL for the route map (e.g. Google My Maps > Share > Embed on my site > the src link).
   // Leave empty to show the built-in schematic.
@@ -1563,27 +1535,34 @@ const SITE = {
 
 /* PRICES: whole-group prices in US dollars (USD), not per person.
    Each line is [from, to, price]: the price for a group of "from" to "to" people.
-   Every group size from 1 to maxGroupSize needs a line. Write numbers without spaces, commas or $.
+   Each tour card shows the price for 1 person and, below it, a compact table with one row for each
+   group size from 2 to maxGroupSize.
+   Write numbers without spaces, commas or $. Instead of a number you can write:
+     'custom'  - no fixed price: the card says groups of that size agree the price with you on WhatsApp
+     'pending' - the price isn't ready yet: the card and table say "Price pending"
+   A size with no line at all shows "Contact us on WhatsApp".
    The names (two-day, one-day, ...) match data-price on the tour cards. A tour without a line here
-   (Issyk Lake, custom tours) shows its own text instead. */
+   (custom tours) shows its own text instead. */
 const PRICES = {
-  // Two-Day Canyons & Lakes (Charyn, Kolsai, Kaindy)
-  'two-day': [[1, 4, 1408], [5, 8, 1826], [9, 12, 2057], [13, 16, 2307]],
+  // Two-Day Canyons & Lakes (Charyn, Kolsai, Kaindy). Above 10 people: custom price on WhatsApp.
+  'two-day': [[1, 1, 625], [2, 2, 666], [3, 3, 719], [4, 4, 758], [5, 5, 1195],
+              [6, 6, 1250], [7, 7, 1300], [8, 8, 1354], [9, 9, 1406], [10, 10, 1458],
+              [11, 16, 'custom']],
 
   // Canyons & Lakes in One Day (Charyn, Kolsai, Kaindy)
   'one-day': [[1, 4, 473], [5, 5, 779], [6, 6, 789], [7, 7, 800], [8, 8, 808],
               [9, 9, 819], [10, 10, 829], [11, 11, 839], [12, 12, 845],
               [13, 13, 852], [14, 14, 858], [15, 15, 864], [16, 16, 870]],
 
-  // Big Almaty Lake & Alma-Arasan, with lunch
-  'bal-lunch': [[1, 4, 483], [5, 5, 552], [6, 6, 577], [7, 7, 604], [8, 8, 631],
-                [9, 9, 756], [10, 10, 783], [11, 11, 808], [12, 12, 835],
-                [13, 13, 962], [14, 14, 987], [15, 15, 1014], [16, 16, 1039]],
-
-  // Big Almaty Lake & Alma-Arasan, without lunch
+  // Big Almaty Lake & Alma-Arasan (lunch not included)
   'bal': [[1, 4, 406], [5, 6, 477], [7, 7, 479], [8, 8, 481],
           [9, 9, 581], [10, 10, 583], [11, 11, 585], [12, 12, 587],
           [13, 14, 687], [15, 16, 691]],
+
+  // Issyk Lake & Bear Waterfall. No prices for 15-16 people yet: those rows say "Contact us on WhatsApp".
+  'issyk': [[1, 1, 302], [2, 2, 304], [3, 3, 306], [4, 4, 306], [5, 5, 356],
+            [6, 6, 358], [7, 7, 360], [8, 8, 360], [9, 10, 362], [11, 12, 364],
+            [13, 14, 366]],
 
   // Almaty City Tour
   'city': [[1, 4, 282], [5, 7, 682], [8, 10, 687], [11, 16, 696]],
@@ -1642,6 +1621,8 @@ const RU = {
   'about.pillar2Text': 'Лёгкий в общении, как друг в поездке, и собранный, как настоящий руководитель группы. Всем интересно, и день идёт по плану.',
   'about.pillar3Title': 'Всё включено',
   'about.pillar3Text': 'Транспорт, проживание и питание мы берём на себя, а вам остаётся просто наслаждаться поездкой.',
+  'about.pillar4Title': 'Бесплатная съёмка с дрона',
+  'about.pillar4Text': 'Наш гид снимает на дрон, а съёмка с дрона для гостей бесплатна.',
 
   'tours.title': 'Туры из Алматы',
   'tours.intro': 'Все туры частные: только вы и ваши спутники, никаких посторонних. Однодневные поездки и путешествия с ночёвкой на 1–16 человек — с семьёй, с другом или в одиночку.',
@@ -1649,12 +1630,7 @@ const RU = {
   'tours.stops': 'Остановки',
   'tours.duration': 'Длительность',
   'tours.stay': 'Ночёвка',
-  'tours.price': 'Стоимость',
-  'tours.onRequest': 'По запросу',
   'tours.customPrice': 'Цена зависит от маршрута и размера группы — мы пришлём расчёт.',
-  'price.howMany': 'Сколько человек в вашей компании?',
-  'price.fewer': 'Меньше человек',
-  'price.more': 'Больше человек',
   'price.note': 'Цены указаны за всю вашу группу, в долларах США (USD).',
   'tours.food': 'Обед',
   'tours.allIncl': 'Всё включено: транспорт, проживание и питание',
@@ -1702,7 +1678,7 @@ const RU = {
   'tour.oneDay.duration': 'Около 17 часов',
   'tour.bal.alt': 'Гости с флагом Казахстана машут рукой над Большим Алматинским озером',
   'tour.bal.title': 'Большое Алматинское озеро и Алма-Арасан',
-  'tour.bal.desc': 'Бирюзовое озеро высоко в горах над городом, а затем ущелье Алма-Арасан. Можно с обедом или без.',
+  'tour.bal.desc': 'Бирюзовое озеро высоко в горах над городом, а затем ущелье Алма-Арасан.',
   'tour.bal.duration': 'Около 8 часов',
   'tour.issyk.alt': 'Туристическая группа с флагом Казахстана на берегу озера Иссык',
   'tour.issyk.title': 'Озеро Иссык и Медвежий водопад',
@@ -1768,6 +1744,7 @@ const RU = {
   'guide.title': 'Знакомьтесь, ваш гид',
   'guide.name': 'Сержан',
   'guide.langs': 'Туры на английском и русском',
+  'guide.drone': 'Наш гид снимает на дрон, а съёмка с дрона для гостей бесплатна.',
   'guide.p1': 'Я основал Kazakh Compass, чтобы показывать путешественникам тот Казахстан, который люблю сам. Мне бесконечно интересны казахская история и культура, и если гость спрашивает о том, чего я не знаю, я обязательно во всём разбираюсь и возвращаюсь с ответом.',
   'guide.p2': 'В поездке я одновременно и попутчик, и руководитель группы: со мной легко и весело, но при этом всем интересно, а день идёт по плану.',
   'guide.role': 'Основатель и гид Kazakh Compass',
@@ -1837,7 +1814,7 @@ const RU = {
   'faq.intro': 'Не нашли ответа на свой вопрос? Напишите нам в WhatsApp — с радостью поможем.',
   'faq.ask': 'Задать вопрос',
   'faq.q1': 'Что входит в стоимость?',
-  'faq.a1': 'Транспорт, проживание в турах с ночёвкой, питание и услуги гида. Тур на Большое Алматинское озеро можно заказать и без обеда. Перед бронированием мы подтвердим, что именно входит в ваш тур.',
+  'faq.a1': 'Транспорт, проживание в турах с ночёвкой, питание и услуги гида. Обед в тур на Большое Алматинское озеро не входит. Перед бронированием мы подтвердим, что именно входит в ваш тур.',
   'faq.q2': 'Что взять с собой?',
   'faq.a2': 'Удобную обувь для ходьбы, одежду, которую легко надеть или снять по погоде, головной убор, солнцезащитные очки и крем, бутылку для воды, паспорт и личные лекарства. Зимой — очень тёплую одежду, шапку и перчатки.',
   'faq.q3': 'Есть ли ограничения по возрасту и физической подготовке?',
@@ -1851,7 +1828,7 @@ const RU = {
   'faq.q9': 'К нам присоединятся другие туристы?',
   'faq.a9': 'Нет. Все туры Kazakh Compass частные: в вашей группе только вы и те, с кем вы приехали. Едете с семьёй и не хотите посторонних рядом? Путешествуете с другом и хотите, чтобы были только вы вдвоём? Путешествуете в одиночку и не хотите ни к кому присоединяться? Тогда в поездке будете только вы и гид. Именно для этого и нужен частный тур. Сборных групповых туров мы не проводим.',
   'faq.q8': 'Цены указаны за человека или за группу?',
-  'faq.a8': 'За всю группу, ведь все туры частные. У каждого тура одна цена на всю группу в долларах США (USD), и она зависит от количества человек (до 16). Выберите размер группы в разделе «Туры», чтобы увидеть цену каждого тура.',
+  'faq.a8': 'За всю группу, ведь все туры частные. У каждого тура одна цена на всю группу в долларах США (USD), и она зависит от количества человек (до 16). На карточке тура указана цена для 1 человека и таблица цен для групп от 2 до 16 человек.',
   'faq.q7': 'Можно ли составить индивидуальный тур?',
   'faq.a7': 'Конечно! Спланируем поездку в любую точку Казахстана под ваши даты, интересы и компанию. Туры с выездом в другие страны мы не проводим.',
 
@@ -1881,43 +1858,39 @@ const UI = {
     menuClose: 'Close menu',
     waGreeting: "Hi Kazakh Compass! I'd like to ask about a tour.",
     waTour: "Hi Kazakh Compass! I'd like to ask about the {tour} tour.",
-    waTourGroup: "Hi Kazakh Compass! I'd like to ask about the {tour} tour for {people}.",
-    waGroup: "Hi Kazakh Compass! I'd like to ask about a tour for {people}.",
     openPhoto: 'Open larger photo',
-    people: function (n) { return n + (n === 1 ? ' person' : ' people'); },
     priceFor: function (n) { return 'Price for ' + n + (n === 1 ? ' person' : ' people'); },
-    perPerson: 'about {x} per person',
-    withLunch: 'With lunch',
-    noLunch: 'Without lunch',
-    noPrice: 'On request',
+    tableLabel: 'Prices for {a}–{b} people',
+    tableCols: 'Prices for {a}–{b} people',
     colPeople: 'People',
     colPrice: 'Price',
-    allPrices: 'All prices by group size',
-    shownFor: 'Prices shown for {n}',
+    pending: 'Price pending',
+    contactWa: 'Contact us on WhatsApp',
+    customNote: 'For groups of more than {n}, we agree the price with you.',
+    customLink: 'Message us on WhatsApp',
+    waTourBig: "Hi Kazakh Compass! I'd like to ask about the {tour} tour for a group of more than {n} people.",
+    waTourSize: "Hi Kazakh Compass! I'd like to ask about the {tour} tour for a group of {n} people.",
+    newTab: '(opens in a new tab)',
   },
   ru: {
     menuOpen: 'Открыть меню',
     menuClose: 'Закрыть меню',
     waGreeting: 'Здравствуйте! Хочу узнать о туре.',
     waTour: 'Здравствуйте! Хочу узнать о туре «{tour}».',
-    waTourGroup: 'Здравствуйте! Хочу узнать о туре «{tour}». Группа: {people}.',
-    waGroup: 'Здравствуйте! Хочу узнать о туре. Группа: {people}.',
     openPhoto: 'Открыть фото крупнее',
-    // 1 человек, 2–4 человека, 5–20 человек
-    people: function (n) {
-      const m10 = n % 10, m100 = n % 100;
-      return n + ' ' + (m10 >= 2 && m10 <= 4 && (m100 < 12 || m100 > 14) ? 'человека' : 'человек');
-    },
     // для 1 человека, для 2 (5, 11…) человек
     priceFor: function (n) { return 'Цена для ' + n + ' ' + (n % 10 === 1 && n % 100 !== 11 ? 'человека' : 'человек'); },
-    perPerson: '≈ {x} с человека',
-    withLunch: 'С обедом',
-    noLunch: 'Без обеда',
-    noPrice: 'По запросу',
+    tableLabel: 'Цены для {a}–{b} человек',
+    tableCols: 'Цены для {a}–{b} человек',
     colPeople: 'Человек',
     colPrice: 'Цена',
-    allPrices: 'Все цены по размеру группы',
-    shownFor: 'Показаны цены для группы: {n}',
+    pending: 'Цена уточняется',
+    contactWa: 'Напишите нам в WhatsApp',
+    customNote: 'Для групп больше {n} человек цену согласуем с вами отдельно.',
+    customLink: 'Напишите нам в WhatsApp',
+    waTourBig: 'Здравствуйте! Хочу узнать о туре «{tour}» для группы больше {n} человек.',
+    waTourSize: 'Здравствуйте! Хочу узнать о туре «{tour}» для группы из {n} человек.',
+    newTab: '(откроется в новой вкладке)',
   },
 };
 
@@ -1930,8 +1903,6 @@ const UI = {
   let lang = 'en';
   let selectedTour = null;
   const maxGroup = Math.max(1, Number(SITE.maxGroupSize) || 16);
-  let groupSize = Math.min(maxGroup, Math.max(1, Number(SITE.defaultGroupSize) || 2));
-  let groupTouched = false;   // true once the visitor uses the "How many people?" picker
 
   /* ---------- storage (may be blocked in private mode or embeds) ---------- */
   function readLang() {
@@ -2034,14 +2005,7 @@ const UI = {
   function updateWhatsAppLinks() {
     const number = String(SITE.whatsappNumber || '').replace(/\D/g, '');
     const t = UI[lang];
-    // Mention the group size only once the visitor has actually picked one
-    const people = groupTouched ? t.people(groupSize) : '';
-    let message;
-    if (selectedTour) {
-      message = (people ? t.waTourGroup : t.waTour).replace('{tour}', tourName(selectedTour)).replace('{people}', people);
-    } else {
-      message = people ? t.waGroup.replace('{people}', people) : t.waGreeting;
-    }
+    const message = selectedTour ? t.waTour.replace('{tour}', tourName(selectedTour)) : t.waGreeting;
     const href = 'https://wa.me/' + number + '?text=' + encodeURIComponent(message);
     document.querySelectorAll('.js-whatsapp').forEach(function (a) { a.href = href; });
   }
@@ -2056,7 +2020,7 @@ const UI = {
     const nameEl = document.getElementById('selected-tour-name');
     if (!box || !nameEl) return;
     if (selectedTour) {
-      nameEl.textContent = tourName(selectedTour) + (groupTouched ? ', ' + UI[lang].people(groupSize) : '');
+      nameEl.textContent = tourName(selectedTour);
       box.hidden = false;
     }
     else { box.hidden = true; nameEl.textContent = ''; }
@@ -2178,7 +2142,7 @@ const UI = {
     updateButtons();
   });
 
-  /* ---------- prices: group-size picker and the price on each tour card ---------- */
+  /* ---------- prices: the 1-person price on each tour card, plus a table for 2+ people ---------- */
   function priceFor(key, n) {
     const rows = PRICES[key] || [];
     for (let i = 0; i < rows.length; i++) {
@@ -2189,8 +2153,38 @@ const UI = {
   function money(value) {
     return '$' + new Intl.NumberFormat(lang === 'ru' ? 'ru-RU' : 'en-US', { maximumFractionDigits: 0 }).format(value);
   }
+  // Largest group size with a fixed price, before the 'custom' sizes start
+  function lastFixed(key) {
+    const rows = PRICES[key] || [];
+    for (let i = 0; i < rows.length; i++) if (rows[i][2] === 'custom') return rows[i][0] - 1;
+    return maxGroup;
+  }
+  // WhatsApp link about one tour ("…for a group of more than N people" when big is true,
+  // "…for a group of N people" when a size is given)
+  function waTourHref(key, big, size) {
+    const number = String(SITE.whatsappNumber || '').replace(/\D/g, '');
+    if (!number) return '';
+    const t = UI[lang];
+    const msg = big ? t.waTourBig.replace('{tour}', tourName(key)).replace('{n}', lastFixed(key))
+              : size ? t.waTourSize.replace('{tour}', tourName(key)).replace('{n}', size)
+                     : t.waTour.replace('{tour}', tourName(key));
+    return 'https://wa.me/' + number + '?text=' + encodeURIComponent(msg);
+  }
+  function waLink(href, text, cls) {
+    if (!href) return esc(text);
+    return '<a class="' + cls + '" href="' + esc(href) + '" target="_blank" rel="noopener">' + esc(text) +
+           '<span class="sr-only"> ' + esc(UI[lang].newTab) + '</span></a>';
+  }
   function esc(str) {
     return String(str).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; });
+  }
+  // One price (or its stand-in text) for a tour and group size
+  function priceHtml(key, n) {
+    const p = priceFor(key, n);
+    if (typeof p === 'number') return money(p);
+    if (p === 'pending') return esc(UI[lang].pending);
+    if (p === 'custom') return waLink(waTourHref(key, true), UI[lang].customLink, 'tp-wa');
+    return waLink(waTourHref(key, false, n), UI[lang].contactWa, 'tp-wa');   // no price for this size
   }
 
   function renderPrices() {
@@ -2198,68 +2192,59 @@ const UI = {
     document.querySelectorAll('.tour-price[data-price]').forEach(function (box) {
       const keys = box.getAttribute('data-price').trim().split(/\s+/);
       const names = (box.getAttribute('data-price-names') || '').trim().split(/\s+/).filter(Boolean);
-      const oldDetails = box.querySelector('details');
-      const wasOpen = oldDetails ? oldDetails.open : false;
-
-      // The price for the chosen group size (and roughly what that is per person)
-      let html = '<p class="tp-label">' + esc(t.priceFor(groupSize)) + '</p>';
+      // The price for 1 person
+      let html = '<p class="tp-label">' + esc(t.priceFor(1)) + '</p>';
       keys.forEach(function (key, i) {
-        const p = priceFor(key, groupSize);
+        const p = priceFor(key, 1);
         html += '<p class="tp-line">';
         if (names[i]) html += '<span class="tp-name">' + esc(t[names[i]]) + '</span>';
-        if (p == null) {
-          html += '<span class="tp-amount">' + esc(t.noPrice) + '</span>';
-        } else {
-          html += '<span class="tp-amount">' + money(p) + '</span>';
-          if (groupSize > 1) html += '<span class="tp-pp">' + esc(t.perPerson.replace('{x}', money(Math.round(p / groupSize)))) + '</span>';
-        }
+        html += '<span class="tp-amount' + (typeof p === 'number' ? '' : ' tp-amount-pending') + '">' + priceHtml(key, 1) + '</span>';
         html += '</p>';
       });
 
-      // The full table: one row per run of group sizes that share the same price(s)
-      const rows = [];
-      for (let n = 1; n <= maxGroup; n++) {
-        const vals = keys.map(function (k) { return priceFor(k, n); });
-        const last = rows[rows.length - 1];
-        if (last && last.vals.join('|') === vals.join('|')) last.to = n;
-        else rows.push({ from: n, to: n, vals: vals });
+      // Always-visible compact table for 2 to maxGroup people: one row per group size,
+      // in two side-by-side columns when it's long. Sizes that are 'pending' for every option
+      // share one row; 'custom' sizes are left out and covered by the WhatsApp note.
+      if (maxGroup > 1) {
+        const rows = [];
+        for (let n = 2; n <= maxGroup; n++) {
+          if (keys.every(function (k) { return priceFor(k, n) === 'custom'; })) continue;
+          const pending = keys.every(function (k) { return priceFor(k, n) === 'pending'; });
+          const last = rows[rows.length - 1];
+          if (pending && last && last.pending && last.to === n - 1) last.to = n;
+          else rows.push({ from: n, to: n, pending: pending });
+        }
+        const groups = rows.length > 5 ? [rows.slice(0, Math.ceil(rows.length / 2)), rows.slice(Math.ceil(rows.length / 2))] : [rows];
+        const head = '<thead><tr><th scope="col">' + esc(t.colPeople) + '</th>' +
+          keys.map(function (k, i) { return '<th scope="col">' + esc(names[i] ? t[names[i]] : t.colPrice) + '</th>'; }).join('') + '</tr></thead>';
+        const span = function (r) { return r.from === r.to ? String(r.from) : r.from + '–' + r.to; };
+        html += '<div class="tp-sizes"><p class="tp-label">' + esc(t.tableLabel.replace('{a}', 2).replace('{b}', maxGroup)) + '</p><div class="tp-cols">';
+        groups.forEach(function (g) {
+          if (!g.length) return;
+          html += '<table class="tp-tbl"><caption class="sr-only">' +
+                  esc(t.tableCols.replace('{a}', g[0].from).replace('{b}', g[g.length - 1].to)) + '</caption>' + head + '<tbody>';
+          g.forEach(function (r) {
+            html += '<tr><th scope="row">' + span(r) + '</th>';
+            keys.forEach(function (k) {
+              const text = typeof priceFor(k, r.from) !== 'number';
+              html += '<td' + (text ? ' class="tp-td-text"' : '') + '>' + priceHtml(k, r.from) + '</td>';
+            });
+            html += '</tr>';
+          });
+          html += '</tbody></table>';
+        });
+        html += '</div>';
+        keys.forEach(function (k) {
+          if (priceFor(k, maxGroup) === 'custom') {
+            html += '<p class="tp-custom">' + esc(t.customNote.replace('{n}', lastFixed(k))) + ' ' +
+                    waLink(waTourHref(k, true), t.customLink, 'tp-wa') + '</p>';
+          }
+        });
+        html += '</div>';
       }
-      html += '<details class="tp-all"' + (wasOpen ? ' open' : '') + '><summary>' + esc(t.allPrices) + '</summary>';
-      html += '<table class="tp-tbl"><thead><tr><th scope="col">' + esc(t.colPeople) + '</th>';
-      keys.forEach(function (k, i) { html += '<th scope="col">' + esc(names[i] ? t[names[i]] : t.colPrice) + '</th>'; });
-      html += '</tr></thead><tbody>';
-      rows.forEach(function (r) {
-        const current = groupSize >= r.from && groupSize <= r.to;
-        html += '<tr' + (current ? ' class="is-current"' : '') + '><th scope="row">' + (r.from === r.to ? r.from : r.from + '–' + r.to) + '</th>';
-        r.vals.forEach(function (v) { html += '<td>' + (v == null ? '—' : money(v)) + '</td>'; });
-        html += '</tr>';
-      });
-      html += '</tbody></table></details>';
       box.innerHTML = html;
     });
-
-    const out = document.getElementById('gp-value');
-    if (out) out.textContent = groupSize;
-    document.querySelectorAll('[data-gp]').forEach(function (btn) {
-      const dir = Number(btn.getAttribute('data-gp'));
-      // aria-disabled (not disabled) so keyboard focus stays on the button at 1 and at the maximum
-      btn.setAttribute('aria-disabled', String(dir < 0 ? groupSize <= 1 : groupSize >= maxGroup));
-    });
   }
-
-  document.querySelectorAll('[data-gp]').forEach(function (btn) {
-    btn.addEventListener('click', function () {
-      const next = Math.min(maxGroup, Math.max(1, groupSize + Number(btn.getAttribute('data-gp'))));
-      if (next === groupSize) return;
-      groupSize = next;
-      groupTouched = true;
-      renderPrices();
-      updateSelectedTour();
-      updateWhatsAppLinks();
-      const live = document.getElementById('gp-live');
-      if (live) live.textContent = UI[lang].shownFor.replace('{n}', UI[lang].people(groupSize));
-    });
-  });
 
   /* ---------- photo viewer (lightbox) for the gallery ---------- */
   const lightbox = document.getElementById('lightbox');

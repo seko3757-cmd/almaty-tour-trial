@@ -38,12 +38,15 @@ social/  (final, from the logo pack)
 
 SETTINGS (top of the <script> near the end of index.html, under "OWNER SETTINGS")
   whatsappNumber     +7 705 805 4367 (shown in the booking section; links use the digits).
-  maxGroupSize       16 (the "How many people?" picker in Tours goes up to this).
-  defaultGroupSize   2 (where the picker starts).
+  maxGroupSize       16 (the price tables on the tour cards go up to this many people).
   routeMapEmbedUrl   Optional embed link for an interactive route map. Empty = the built-in diagram.
 
 PRICES (just below OWNER SETTINGS in index.html)
-  Whole-group prices in US dollars (USD), one list per tour: [from, to, price] for each group size.
-  Change a number there and every price on the site (cards and full tables) updates.
+  Whole-group prices in US dollars, one list per tour: [from, to, price] for each group size.
+  Each tour card shows the price for 1 person and, under it, a compact table of prices for 2-16
+  people (one row per group size). Change a number in PRICES and the cards and tables update.
+  Instead of a number: 'custom' = price agreed on WhatsApp (Two-Day Canyons & Lakes above
+  10 people); 'pending' = shows "Price pending" (not used at the moment).
+  A group size with no price at all shows "Contact us on WhatsApp" (Issyk Lake, 15-16 people).
 
 All photos were resized for the web, and their camera and location data was removed.
